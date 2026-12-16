@@ -1,0 +1,145 @@
+{
+  "schema_version": "english_personalization_v3",
+  "minimum_a1_a2_items": 6,
+  "scenarios": [
+    {
+      "id": "scenario:ordering_at_a_cafe",
+      "label": "ordering at a cafe",
+      "items": [
+        "lex:cafe.n",
+        "lex:menu.n",
+        "lex:coffee.n",
+        "lex:order.v",
+        "lex:receipt.n",
+        "lex:customer.n",
+        "lex:serve.v",
+        "lex:drink.n",
+        "lex:food.n",
+        "lex:bill.n"
+      ]
+    },
+    {
+      "id": "scenario:asking_for_directions",
+      "label": "asking for directions",
+      "items": [
+        "lex:direction.n",
+        "lex:map.n",
+        "lex:street.n",
+        "lex:turn.v",
+        "lex:road.n",
+        "lex:station.n",
+        "lex:straight.adv",
+        "lex:right.adv"
+      ]
+    },
+    {
+      "id": "scenario:checking_into_a_hotel",
+      "label": "checking into a hotel",
+      "items": [
+        "lex:hotel.n",
+        "lex:room.n",
+        "lex:key.n",
+        "lex:guest.n",
+        "lex:check.v",
+        "lex:bedroom.n",
+        "lex:bathroom.n"
+      ]
+    },
+    {
+      "id": "scenario:a_job_interview_small_talk",
+      "label": "a job interview small-talk",
+      "items": [
+        "lex:job.n",
+        "lex:interview.n",
+        "lex:company.n",
+        "lex:experience.n",
+        "lex:manager.n",
+        "lex:skill.n",
+        "lex:question.n",
+        "lex:work.n"
+      ]
+    },
+    {
+      "id": "scenario:renting_an_apartment",
+      "label": "renting an apartment",
+      "items": [
+        "lex:apartment.n",
+        "lex:rent.v",
+        "lex:bedroom.n",
+        "lex:kitchen.n",
+        "lex:bathroom.n",
+        "lex:room.n",
+        "lex:home.n"
+      ]
+    },
+    {
+      "id": "scenario:buying_or_returning_an_item",
+      "label": "buying or returning an item",
+      "items": [
+        "lex:buy.v",
+        "lex:item.n",
+        "lex:return.v",
+        "lex:price.n",
+        "lex:shop.n",
+        "lex:size.n",
+        "lex:cash.n",
+        "lex:card.n",
+        "lex:receipt.n"
+      ]
+    },
+    {
+      "id": "scenario:attending_a_medical_appointment",
+      "label": "attending a medical appointment",
+      "items": [
+        "lex:doctor.n",
+        "lex:medicine.n",
+        "lex:appointment.n",
+        "lex:health.n",
+        "lex:medical.adj",
+        "lex:sick.adj",
+        "lex:hospital.n"
+      ]
+    },
+    {
+      "id": "scenario:handling_a_public_transport_delay",
+      "label": "handling a public-transport delay",
+      "items": [
+        "lex:bus.n",
+        "lex:delay.n",
+        "lex:train.n",
+        "lex:ticket.n",
+        "lex:late.adj",
+        "lex:late.adv",
+        "lex:station.n",
+        "lex:change.v"
+      ]
+    },
+    {
+      "id": "scenario:planning_a_weekend",
+      "label": "planning a weekend",
+      "items": [
+        "lex:weekend.n",
+        "lex:plan.n",
+        "lex:friend.n",
+        "lex:movie.n",
+        "lex:visit.v",
+        "lex:park.n",
+        "lex:trip.n"
+      ]
+    },
+    {
+      "id": "scenario:scheduling_a_workplace_meeting",
+      "label": "scheduling a workplace meeting",
+      "items": [
+        "lex:meeting.n",
+        "lex:schedule.n",
+        "lex:office.n",
+        "lex:email.n",
+        "lex:time.n",
+        "lex:work.n",
+        "lex:change.v",
+        "lex:manager.n"
+      ]
+    }
+  ]
+}

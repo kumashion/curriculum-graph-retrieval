@@ -1,0 +1,20 @@
+{
+  "schema_version": 1,
+  "status": "locked",
+  "model_selection_record_status": "LOCKED",
+  "experiment_id": "deepseek_mode_selection_v1",
+  "generator_model": "deepseek-v4-pro",
+  "endpoint": "https://api.deepseek.com",
+  "mode_selection_config_sha256": "3a5ec9e7a56900ab847b96acefb7141f916994701798fea26d3d63c96ede331f",
+  "model_selection_record_sha256": "079b7dd9d79962c7490fef0650389b122eaf5bce15ba78bf216125359966b287",
+  "selected_mode": "thinking",
+  "selected_generation": {
+    "thinking": "enabled",
+    "reasoning_effort": "high",
+    "temperature": null,
+    "top_p": null,
+    "max_tokens": 8192,
+    "timeout_seconds": 300,
+    "max_attempts": 5
+  }
+}

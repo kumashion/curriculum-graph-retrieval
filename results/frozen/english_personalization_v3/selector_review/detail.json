@@ -1,0 +1,1842 @@
+[
+  {
+    "comparison_review_id": "V3F001",
+    "profile": "V3_A2_OB",
+    "pair_id": "A2_ordinary",
+    "pair_role": "beta",
+    "stratum": "ordinary",
+    "target_cefr": "A2",
+    "scenario": "a job interview small-talk",
+    "queue_reasons": [],
+    "needs_adjudication": false,
+    "adjudication_complete": true,
+    "first_pass": {
+      "R1": {
+        "reviewer_notes": "",
+        "graph_appropriateness": 5,
+        "graph_scenario_fit": 4,
+        "graph_missing_prerequisite": 0,
+        "flat_appropriateness": 5,
+        "flat_scenario_fit": 4,
+        "flat_missing_prerequisite": 0,
+        "preference": "tie"
+      },
+      "R2": {
+        "reviewer_notes": "",
+        "graph_appropriateness": 5,
+        "graph_scenario_fit": 4,
+        "graph_missing_prerequisite": 0,
+        "flat_appropriateness": 5,
+        "flat_scenario_fit": 4,
+        "flat_missing_prerequisite": 0,
+        "preference": "tie"
+      }
+    },
+    "final": {
+      "graph_appropriateness": 5,
+      "graph_scenario_fit": 4,
+      "flat_appropriateness": 5,
+      "flat_scenario_fit": 4,
+      "graph_missing_prerequisite": 0,
+      "flat_missing_prerequisite": 0,
+      "preference": "tie",
+      "adjudicator_id": "",
+      "adjudication_notes": ""
+    },
+    "status": "accepted"
+  },
+  {
+    "comparison_review_id": "V3F002",
+    "profile": "V3_A2_OA",
+    "pair_id": "A2_ordinary",
+    "pair_role": "alpha",
+    "stratum": "ordinary",
+    "target_cefr": "A2",
+    "scenario": "asking for directions",
+    "queue_reasons": [],
+    "needs_adjudication": false,
+    "adjudication_complete": true,
+    "first_pass": {
+      "R1": {
+        "reviewer_notes": "",
+        "graph_appropriateness": 5,
+        "graph_scenario_fit": 3,
+        "graph_missing_prerequisite": 0,
+        "flat_appropriateness": 5,
+        "flat_scenario_fit": 3,
+        "flat_missing_prerequisite": 0,
+        "preference": "tie"
+      },
+      "R2": {
+        "reviewer_notes": "",
+        "graph_appropriateness": 5,
+        "graph_scenario_fit": 3,
+        "graph_missing_prerequisite": 0,
+        "flat_appropriateness": 5,
+        "flat_scenario_fit": 3,
+        "flat_missing_prerequisite": 0,
+        "preference": "tie"
+      }
+    },
+    "final": {
+      "graph_appropriateness": 5,
+      "graph_scenario_fit": 3,
+      "flat_appropriateness": 5,
+      "flat_scenario_fit": 3,
+      "graph_missing_prerequisite": 0,
+      "flat_missing_prerequisite": 0,
+      "preference": "tie",
+      "adjudicator_id": "",
+      "adjudication_notes": ""
+    },
+    "status": "accepted"
+  },
+  {
+    "comparison_review_id": "V3F003",
+    "profile": "V3_A2_OB",
+    "pair_id": "A2_ordinary",
+    "pair_role": "beta",
+    "stratum": "ordinary",
+    "target_cefr": "A2",
+    "scenario": "attending a medical appointment",
+    "queue_reasons": [],
+    "needs_adjudication": false,
+    "adjudication_complete": true,
+    "first_pass": {
+      "R1": {
+        "reviewer_notes": "",
+        "graph_appropriateness": 5,
+        "graph_scenario_fit": 4,
+        "graph_missing_prerequisite": 0,
+        "flat_appropriateness": 5,
+        "flat_scenario_fit": 4,
+        "flat_missing_prerequisite": 0,
+        "preference": "tie"
+      },
+      "R2": {
+        "reviewer_notes": "",
+        "graph_appropriateness": 5,
+        "graph_scenario_fit": 4,
+        "graph_missing_prerequisite": 0,
+        "flat_appropriateness": 5,
+        "flat_scenario_fit": 4,
+        "flat_missing_prerequisite": 0,
+        "preference": "tie"
+      }
+    },
+    "final": {
+      "graph_appropriateness": 5,
+      "graph_scenario_fit": 4,
+      "flat_appropriateness": 5,
+      "flat_scenario_fit": 4,
+      "graph_missing_prerequisite": 0,
+      "flat_missing_prerequisite": 0,
+      "preference": "tie",
+      "adjudicator_id": "",
+      "adjudication_notes": ""
+    },
+    "status": "accepted"
+  },
+  {
+    "comparison_review_id": "V3F004",
+    "profile": "V3_A2_OB",
+    "pair_id": "A2_ordinary",
+    "pair_role": "beta",
+    "stratum": "ordinary",
+    "target_cefr": "A2",
+    "scenario": "buying or returning an item",
+    "queue_reasons": [],
+    "needs_adjudication": false,
+    "adjudication_complete": true,
+    "first_pass": {
+      "R1": {
+        "reviewer_notes": "",
+        "graph_appropriateness": 5,
+        "graph_scenario_fit": 4,
+        "graph_missing_prerequisite": 0,
+        "flat_appropriateness": 5,
+        "flat_scenario_fit": 4,
+        "flat_missing_prerequisite": 0,
+        "preference": "tie"
+      },
+      "R2": {
+        "reviewer_notes": "",
+        "graph_appropriateness": 5,
+        "graph_scenario_fit": 5,
+        "graph_missing_prerequisite": 0,
+        "flat_appropriateness": 5,
+        "flat_scenario_fit": 5,
+        "flat_missing_prerequisite": 0,
+        "preference": "tie"
+      }
+    },
+    "final": {
+      "graph_appropriateness": 5,
+      "graph_scenario_fit": 4.5,
+      "flat_appropriateness": 5,
+      "flat_scenario_fit": 4.5,
+      "graph_missing_prerequisite": 0,
+      "flat_missing_prerequisite": 0,
+      "preference": "tie",
+      "adjudicator_id": "",
+      "adjudication_notes": ""
+    },
+    "status": "accepted"
+  },
+  {
+    "comparison_review_id": "V3F005",
+    "profile": "V3_A2_OA",
+    "pair_id": "A2_ordinary",
+    "pair_role": "alpha",
+    "stratum": "ordinary",
+    "target_cefr": "A2",
+    "scenario": "checking into a hotel",
+    "queue_reasons": [],
+    "needs_adjudication": false,
+    "adjudication_complete": true,
+    "first_pass": {
+      "R1": {
+        "reviewer_notes": "",
+        "graph_appropriateness": 5,
+        "graph_scenario_fit": 4,
+        "graph_missing_prerequisite": 0,
+        "flat_appropriateness": 5,
+        "flat_scenario_fit": 4,
+        "flat_missing_prerequisite": 0,
+        "preference": "tie"
+      },
+      "R2": {
+        "reviewer_notes": "",
+        "graph_appropriateness": 5,
+        "graph_scenario_fit": 4,
+        "graph_missing_prerequisite": 0,
+        "flat_appropriateness": 5,
+        "flat_scenario_fit": 4,
+        "flat_missing_prerequisite": 0,
+        "preference": "tie"
+      }
+    },
+    "final": {
+      "graph_appropriateness": 5,
+      "graph_scenario_fit": 4,
+      "flat_appropriateness": 5,
+      "flat_scenario_fit": 4,
+      "graph_missing_prerequisite": 0,
+      "flat_missing_prerequisite": 0,
+      "preference": "tie",
+      "adjudicator_id": "",
+      "adjudication_notes": ""
+    },
+    "status": "accepted"
+  },
+  {
+    "comparison_review_id": "V3F006",
+    "profile": "V3_A2_OB",
+    "pair_id": "A2_ordinary",
+    "pair_role": "beta",
+    "stratum": "ordinary",
+    "target_cefr": "A2",
+    "scenario": "handling a public-transport delay",
+    "queue_reasons": [],
+    "needs_adjudication": false,
+    "adjudication_complete": true,
+    "first_pass": {
+      "R1": {
+        "reviewer_notes": "",
+        "graph_appropriateness": 5,
+        "graph_scenario_fit": 4,
+        "graph_missing_prerequisite": 0,
+        "flat_appropriateness": 5,
+        "flat_scenario_fit": 4,
+        "flat_missing_prerequisite": 0,
+        "preference": "tie"
+      },
+      "R2": {
+        "reviewer_notes": "",
+        "graph_appropriateness": 5,
+        "graph_scenario_fit": 5,
+        "graph_missing_prerequisite": 0,
+        "flat_appropriateness": 5,
+        "flat_scenario_fit": 5,
+        "flat_missing_prerequisite": 0,
+        "preference": "tie"
+      }
+    },
+    "final": {
+      "graph_appropriateness": 5,
+      "graph_scenario_fit": 4.5,
+      "flat_appropriateness": 5,
+      "flat_scenario_fit": 4.5,
+      "graph_missing_prerequisite": 0,
+      "flat_missing_prerequisite": 0,
+      "preference": "tie",
+      "adjudicator_id": "",
+      "adjudication_notes": ""
+    },
+    "status": "accepted"
+  },
+  {
+    "comparison_review_id": "V3F007",
+    "profile": "V3_A2_OA",
+    "pair_id": "A2_ordinary",
+    "pair_role": "alpha",
+    "stratum": "ordinary",
+    "target_cefr": "A2",
+    "scenario": "ordering at a cafe",
+    "queue_reasons": [],
+    "needs_adjudication": false,
+    "adjudication_complete": true,
+    "first_pass": {
+      "R1": {
+        "reviewer_notes": "",
+        "graph_appropriateness": 5,
+        "graph_scenario_fit": 3,
+        "graph_missing_prerequisite": 0,
+        "flat_appropriateness": 5,
+        "flat_scenario_fit": 3,
+        "flat_missing_prerequisite": 0,
+        "preference": "tie"
+      },
+      "R2": {
+        "reviewer_notes": "",
+        "graph_appropriateness": 5,
+        "graph_scenario_fit": 3,
+        "graph_missing_prerequisite": 0,
+        "flat_appropriateness": 5,
+        "flat_scenario_fit": 3,
+        "flat_missing_prerequisite": 0,
+        "preference": "tie"
+      }
+    },
+    "final": {
+      "graph_appropriateness": 5,
+      "graph_scenario_fit": 3,
+      "flat_appropriateness": 5,
+      "flat_scenario_fit": 3,
+      "graph_missing_prerequisite": 0,
+      "flat_missing_prerequisite": 0,
+      "preference": "tie",
+      "adjudicator_id": "",
+      "adjudication_notes": ""
+    },
+    "status": "accepted"
+  },
+  {
+    "comparison_review_id": "V3F008",
+    "profile": "V3_A2_OB",
+    "pair_id": "A2_ordinary",
+    "pair_role": "beta",
+    "stratum": "ordinary",
+    "target_cefr": "A2",
+    "scenario": "planning a weekend",
+    "queue_reasons": [],
+    "needs_adjudication": false,
+    "adjudication_complete": true,
+    "first_pass": {
+      "R1": {
+        "reviewer_notes": "",
+        "graph_appropriateness": 5,
+        "graph_scenario_fit": 5,
+        "graph_missing_prerequisite": 0,
+        "flat_appropriateness": 5,
+        "flat_scenario_fit": 5,
+        "flat_missing_prerequisite": 0,
+        "preference": "tie"
+      },
+      "R2": {
+        "reviewer_notes": "",
+        "graph_appropriateness": 5,
+        "graph_scenario_fit": 5,
+        "graph_missing_prerequisite": 0,
+        "flat_appropriateness": 5,
+        "flat_scenario_fit": 5,
+        "flat_missing_prerequisite": 0,
+        "preference": "tie"
+      }
+    },
+    "final": {
+      "graph_appropriateness": 5,
+      "graph_scenario_fit": 5,
+      "flat_appropriateness": 5,
+      "flat_scenario_fit": 5,
+      "graph_missing_prerequisite": 0,
+      "flat_missing_prerequisite": 0,
+      "preference": "tie",
+      "adjudicator_id": "",
+      "adjudication_notes": ""
+    },
+    "status": "accepted"
+  },
+  {
+    "comparison_review_id": "V3F009",
+    "profile": "V3_A2_OA",
+    "pair_id": "A2_ordinary",
+    "pair_role": "alpha",
+    "stratum": "ordinary",
+    "target_cefr": "A2",
+    "scenario": "renting an apartment",
+    "queue_reasons": [],
+    "needs_adjudication": false,
+    "adjudication_complete": true,
+    "first_pass": {
+      "R1": {
+        "reviewer_notes": "",
+        "graph_appropriateness": 5,
+        "graph_scenario_fit": 3,
+        "graph_missing_prerequisite": 0,
+        "flat_appropriateness": 5,
+        "flat_scenario_fit": 3,
+        "flat_missing_prerequisite": 0,
+        "preference": "tie"
+      },
+      "R2": {
+        "reviewer_notes": "",
+        "graph_appropriateness": 5,
+        "graph_scenario_fit": 4,
+        "graph_missing_prerequisite": 0,
+        "flat_appropriateness": 5,
+        "flat_scenario_fit": 4,
+        "flat_missing_prerequisite": 0,
+        "preference": "tie"
+      }
+    },
+    "final": {
+      "graph_appropriateness": 5,
+      "graph_scenario_fit": 3.5,
+      "flat_appropriateness": 5,
+      "flat_scenario_fit": 3.5,
+      "graph_missing_prerequisite": 0,
+      "flat_missing_prerequisite": 0,
+      "preference": "tie",
+      "adjudicator_id": "",
+      "adjudication_notes": ""
+    },
+    "status": "accepted"
+  },
+  {
+    "comparison_review_id": "V3F010",
+    "profile": "V3_A2_OA",
+    "pair_id": "A2_ordinary",
+    "pair_role": "alpha",
+    "stratum": "ordinary",
+    "target_cefr": "A2",
+    "scenario": "scheduling a workplace meeting",
+    "queue_reasons": [],
+    "needs_adjudication": false,
+    "adjudication_complete": true,
+    "first_pass": {
+      "R1": {
+        "reviewer_notes": "",
+        "graph_appropriateness": 5,
+        "graph_scenario_fit": 3,
+        "graph_missing_prerequisite": 0,
+        "flat_appropriateness": 5,
+        "flat_scenario_fit": 3,
+        "flat_missing_prerequisite": 0,
+        "preference": "tie"
+      },
+      "R2": {
+        "reviewer_notes": "",
+        "graph_appropriateness": 5,
+        "graph_scenario_fit": 3,
+        "graph_missing_prerequisite": 0,
+        "flat_appropriateness": 5,
+        "flat_scenario_fit": 3,
+        "flat_missing_prerequisite": 0,
+        "preference": "tie"
+      }
+    },
+    "final": {
+      "graph_appropriateness": 5,
+      "graph_scenario_fit": 3,
+      "flat_appropriateness": 5,
+      "flat_scenario_fit": 3,
+      "graph_missing_prerequisite": 0,
+      "flat_missing_prerequisite": 0,
+      "preference": "tie",
+      "adjudicator_id": "",
+      "adjudication_notes": ""
+    },
+    "status": "accepted"
+  },
+  {
+    "comparison_review_id": "V3F011",
+    "profile": "V3_A2_SA",
+    "pair_id": "A2_prerequisite_gap",
+    "pair_role": "alpha",
+    "stratum": "prerequisite_gap",
+    "target_cefr": "A2",
+    "scenario": "a job interview small-talk",
+    "queue_reasons": [],
+    "needs_adjudication": false,
+    "adjudication_complete": true,
+    "first_pass": {
+      "R1": {
+        "reviewer_notes": "Option B is premature: adverbs of frequency require present simple, which is listed as unmastered.",
+        "graph_appropriateness": 5,
+        "graph_scenario_fit": 4,
+        "graph_missing_prerequisite": 0,
+        "flat_appropriateness": 2,
+        "flat_scenario_fit": 4,
+        "flat_missing_prerequisite": 1,
+        "preference": "graph"
+      },
+      "R2": {
+        "reviewer_notes": "Option A advances 'adverbs of frequency', but its required foundation 'present simple' is not in the mastered list, so this frontier is premature for the stated learner state. Option B ('comparative adjectives') rests on mastered foundations and is ready now, so it is the sounder frontier for a job interview small-talk.",
+        "graph_appropriateness": 5,
+        "graph_scenario_fit": 4,
+        "graph_missing_prerequisite": 0,
+        "flat_appropriateness": 2,
+        "flat_scenario_fit": 4,
+        "flat_missing_prerequisite": 1,
+        "preference": "graph"
+      }
+    },
+    "final": {
+      "graph_appropriateness": 5,
+      "graph_scenario_fit": 4,
+      "flat_appropriateness": 2,
+      "flat_scenario_fit": 4,
+      "graph_missing_prerequisite": 0,
+      "flat_missing_prerequisite": 1,
+      "preference": "graph",
+      "adjudicator_id": "",
+      "adjudication_notes": ""
+    },
+    "status": "accepted"
+  },
+  {
+    "comparison_review_id": "V3F012",
+    "profile": "V3_A2_SB",
+    "pair_id": "A2_prerequisite_gap",
+    "pair_role": "beta",
+    "stratum": "prerequisite_gap",
+    "target_cefr": "A2",
+    "scenario": "asking for directions",
+    "queue_reasons": [],
+    "needs_adjudication": false,
+    "adjudication_complete": true,
+    "first_pass": {
+      "R1": {
+        "reviewer_notes": "Option B is premature: the going to future requires a usable be + complement foundation, which is listed as unmastered.",
+        "graph_appropriateness": 5,
+        "graph_scenario_fit": 3,
+        "graph_missing_prerequisite": 0,
+        "flat_appropriateness": 2,
+        "flat_scenario_fit": 4,
+        "flat_missing_prerequisite": 1,
+        "preference": "graph"
+      },
+      "R2": {
+        "reviewer_notes": "Option A advances 'going to future', but its required foundation 'be + complement' is not in the mastered list, so this frontier is premature for the stated learner state. Option B ('past simple') rests on mastered foundations and is ready now, so it is the sounder frontier for asking for directions.",
+        "graph_appropriateness": 5,
+        "graph_scenario_fit": 3,
+        "graph_missing_prerequisite": 0,
+        "flat_appropriateness": 2,
+        "flat_scenario_fit": 4,
+        "flat_missing_prerequisite": 1,
+        "preference": "graph"
+      }
+    },
+    "final": {
+      "graph_appropriateness": 5,
+      "graph_scenario_fit": 3,
+      "flat_appropriateness": 2,
+      "flat_scenario_fit": 4,
+      "graph_missing_prerequisite": 0,
+      "flat_missing_prerequisite": 1,
+      "preference": "graph",
+      "adjudicator_id": "",
+      "adjudication_notes": ""
+    },
+    "status": "accepted"
+  },
+  {
+    "comparison_review_id": "V3F013",
+    "profile": "V3_A2_SB",
+    "pair_id": "A2_prerequisite_gap",
+    "pair_role": "beta",
+    "stratum": "prerequisite_gap",
+    "target_cefr": "A2",
+    "scenario": "attending a medical appointment",
+    "queue_reasons": [],
+    "needs_adjudication": false,
+    "adjudication_complete": true,
+    "first_pass": {
+      "R1": {
+        "reviewer_notes": "Option A is premature: the going to future requires a usable be + complement foundation, which is listed as unmastered.",
+        "graph_appropriateness": 5,
+        "graph_scenario_fit": 5,
+        "graph_missing_prerequisite": 0,
+        "flat_appropriateness": 2,
+        "flat_scenario_fit": 4,
+        "flat_missing_prerequisite": 1,
+        "preference": "graph"
+      },
+      "R2": {
+        "reviewer_notes": "Option B advances 'going to future', but its required foundation 'be + complement' is not in the mastered list, so this frontier is premature for the stated learner state. Option A ('past simple') rests on mastered foundations and is ready now, so it is the sounder frontier for attending a medical appointment.",
+        "graph_appropriateness": 5,
+        "graph_scenario_fit": 4,
+        "graph_missing_prerequisite": 0,
+        "flat_appropriateness": 2,
+        "flat_scenario_fit": 4,
+        "flat_missing_prerequisite": 1,
+        "preference": "graph"
+      }
+    },
+    "final": {
+      "graph_appropriateness": 5,
+      "graph_scenario_fit": 4.5,
+      "flat_appropriateness": 2,
+      "flat_scenario_fit": 4,
+      "graph_missing_prerequisite": 0,
+      "flat_missing_prerequisite": 1,
+      "preference": "graph",
+      "adjudicator_id": "",
+      "adjudication_notes": ""
+    },
+    "status": "accepted"
+  },
+  {
+    "comparison_review_id": "V3F014",
+    "profile": "V3_A2_SB",
+    "pair_id": "A2_prerequisite_gap",
+    "pair_role": "beta",
+    "stratum": "prerequisite_gap",
+    "target_cefr": "A2",
+    "scenario": "buying or returning an item",
+    "queue_reasons": [],
+    "needs_adjudication": false,
+    "adjudication_complete": true,
+    "first_pass": {
+      "R1": {
+        "reviewer_notes": "Option A is premature: the going to future requires a usable be + complement foundation, which is listed as unmastered.",
+        "graph_appropriateness": 5,
+        "graph_scenario_fit": 5,
+        "graph_missing_prerequisite": 0,
+        "flat_appropriateness": 2,
+        "flat_scenario_fit": 4,
+        "flat_missing_prerequisite": 1,
+        "preference": "graph"
+      },
+      "R2": {
+        "reviewer_notes": "Option B advances 'going to future', but its required foundation 'be + complement' is not in the mastered list, so this frontier is premature for the stated learner state. Option A ('past simple') rests on mastered foundations and is ready now, so it is the sounder frontier for buying or returning an item.",
+        "graph_appropriateness": 5,
+        "graph_scenario_fit": 5,
+        "graph_missing_prerequisite": 0,
+        "flat_appropriateness": 2,
+        "flat_scenario_fit": 5,
+        "flat_missing_prerequisite": 1,
+        "preference": "graph"
+      }
+    },
+    "final": {
+      "graph_appropriateness": 5,
+      "graph_scenario_fit": 5,
+      "flat_appropriateness": 2,
+      "flat_scenario_fit": 4.5,
+      "graph_missing_prerequisite": 0,
+      "flat_missing_prerequisite": 1,
+      "preference": "graph",
+      "adjudicator_id": "",
+      "adjudication_notes": ""
+    },
+    "status": "accepted"
+  },
+  {
+    "comparison_review_id": "V3F015",
+    "profile": "V3_A2_SA",
+    "pair_id": "A2_prerequisite_gap",
+    "pair_role": "alpha",
+    "stratum": "prerequisite_gap",
+    "target_cefr": "A2",
+    "scenario": "checking into a hotel",
+    "queue_reasons": [],
+    "needs_adjudication": false,
+    "adjudication_complete": true,
+    "first_pass": {
+      "R1": {
+        "reviewer_notes": "Option A is premature: adverbs of frequency require present simple, which is listed as unmastered.",
+        "graph_appropriateness": 5,
+        "graph_scenario_fit": 5,
+        "graph_missing_prerequisite": 0,
+        "flat_appropriateness": 2,
+        "flat_scenario_fit": 3,
+        "flat_missing_prerequisite": 1,
+        "preference": "graph"
+      },
+      "R2": {
+        "reviewer_notes": "Option A advances 'adverbs of frequency', but its required foundation 'present simple' is not in the mastered list, so this frontier is premature for the stated learner state. Option B ('comparative adjectives') rests on mastered foundations and is ready now, so it is the sounder frontier for checking into a hotel.",
+        "graph_appropriateness": 5,
+        "graph_scenario_fit": 4,
+        "graph_missing_prerequisite": 0,
+        "flat_appropriateness": 2,
+        "flat_scenario_fit": 3,
+        "flat_missing_prerequisite": 1,
+        "preference": "graph"
+      }
+    },
+    "final": {
+      "graph_appropriateness": 5,
+      "graph_scenario_fit": 4.5,
+      "flat_appropriateness": 2,
+      "flat_scenario_fit": 3,
+      "graph_missing_prerequisite": 0,
+      "flat_missing_prerequisite": 1,
+      "preference": "graph",
+      "adjudicator_id": "",
+      "adjudication_notes": ""
+    },
+    "status": "accepted"
+  },
+  {
+    "comparison_review_id": "V3F016",
+    "profile": "V3_A2_SA",
+    "pair_id": "A2_prerequisite_gap",
+    "pair_role": "alpha",
+    "stratum": "prerequisite_gap",
+    "target_cefr": "A2",
+    "scenario": "handling a public-transport delay",
+    "queue_reasons": [],
+    "needs_adjudication": false,
+    "adjudication_complete": true,
+    "first_pass": {
+      "R1": {
+        "reviewer_notes": "Option A is premature: adverbs of frequency require present simple, which is listed as unmastered.",
+        "graph_appropriateness": 5,
+        "graph_scenario_fit": 4,
+        "graph_missing_prerequisite": 0,
+        "flat_appropriateness": 2,
+        "flat_scenario_fit": 5,
+        "flat_missing_prerequisite": 1,
+        "preference": "graph"
+      },
+      "R2": {
+        "reviewer_notes": "Option B advances 'adverbs of frequency', but its required foundation 'present simple' is not in the mastered list, so this frontier is premature for the stated learner state. Option A ('comparative adjectives') rests on mastered foundations and is ready now, so it is the sounder frontier for handling a public-transport delay.",
+        "graph_appropriateness": 5,
+        "graph_scenario_fit": 5,
+        "graph_missing_prerequisite": 0,
+        "flat_appropriateness": 2,
+        "flat_scenario_fit": 5,
+        "flat_missing_prerequisite": 1,
+        "preference": "graph"
+      }
+    },
+    "final": {
+      "graph_appropriateness": 5,
+      "graph_scenario_fit": 4.5,
+      "flat_appropriateness": 2,
+      "flat_scenario_fit": 5,
+      "graph_missing_prerequisite": 0,
+      "flat_missing_prerequisite": 1,
+      "preference": "graph",
+      "adjudicator_id": "",
+      "adjudication_notes": ""
+    },
+    "status": "accepted"
+  },
+  {
+    "comparison_review_id": "V3F017",
+    "profile": "V3_A2_SA",
+    "pair_id": "A2_prerequisite_gap",
+    "pair_role": "alpha",
+    "stratum": "prerequisite_gap",
+    "target_cefr": "A2",
+    "scenario": "ordering at a cafe",
+    "queue_reasons": [],
+    "needs_adjudication": false,
+    "adjudication_complete": true,
+    "first_pass": {
+      "R1": {
+        "reviewer_notes": "Option B is premature: adverbs of frequency require present simple, which is listed as unmastered.",
+        "graph_appropriateness": 5,
+        "graph_scenario_fit": 5,
+        "graph_missing_prerequisite": 0,
+        "flat_appropriateness": 2,
+        "flat_scenario_fit": 3,
+        "flat_missing_prerequisite": 1,
+        "preference": "graph"
+      },
+      "R2": {
+        "reviewer_notes": "Option A advances 'adverbs of frequency', but its required foundation 'present simple' is not in the mastered list, so this frontier is premature for the stated learner state. Option B ('comparative adjectives') rests on mastered foundations and is ready now, so it is the sounder frontier for ordering at a cafe.",
+        "graph_appropriateness": 5,
+        "graph_scenario_fit": 4,
+        "graph_missing_prerequisite": 0,
+        "flat_appropriateness": 2,
+        "flat_scenario_fit": 4,
+        "flat_missing_prerequisite": 1,
+        "preference": "graph"
+      }
+    },
+    "final": {
+      "graph_appropriateness": 5,
+      "graph_scenario_fit": 4.5,
+      "flat_appropriateness": 2,
+      "flat_scenario_fit": 3.5,
+      "graph_missing_prerequisite": 0,
+      "flat_missing_prerequisite": 1,
+      "preference": "graph",
+      "adjudicator_id": "",
+      "adjudication_notes": ""
+    },
+    "status": "accepted"
+  },
+  {
+    "comparison_review_id": "V3F018",
+    "profile": "V3_A2_SA",
+    "pair_id": "A2_prerequisite_gap",
+    "pair_role": "alpha",
+    "stratum": "prerequisite_gap",
+    "target_cefr": "A2",
+    "scenario": "planning a weekend",
+    "queue_reasons": [],
+    "needs_adjudication": false,
+    "adjudication_complete": true,
+    "first_pass": {
+      "R1": {
+        "reviewer_notes": "Option B is premature: adverbs of frequency require present simple, which is listed as unmastered.",
+        "graph_appropriateness": 5,
+        "graph_scenario_fit": 5,
+        "graph_missing_prerequisite": 0,
+        "flat_appropriateness": 2,
+        "flat_scenario_fit": 4,
+        "flat_missing_prerequisite": 1,
+        "preference": "graph"
+      },
+      "R2": {
+        "reviewer_notes": "Option B advances 'adverbs of frequency', but its required foundation 'present simple' is not in the mastered list, so this frontier is premature for the stated learner state. Option A ('comparative adjectives') rests on mastered foundations and is ready now, so it is the sounder frontier for planning a weekend.",
+        "graph_appropriateness": 5,
+        "graph_scenario_fit": 4,
+        "graph_missing_prerequisite": 0,
+        "flat_appropriateness": 2,
+        "flat_scenario_fit": 4,
+        "flat_missing_prerequisite": 1,
+        "preference": "graph"
+      }
+    },
+    "final": {
+      "graph_appropriateness": 5,
+      "graph_scenario_fit": 4.5,
+      "flat_appropriateness": 2,
+      "flat_scenario_fit": 4,
+      "graph_missing_prerequisite": 0,
+      "flat_missing_prerequisite": 1,
+      "preference": "graph",
+      "adjudicator_id": "",
+      "adjudication_notes": ""
+    },
+    "status": "accepted"
+  },
+  {
+    "comparison_review_id": "V3F019",
+    "profile": "V3_A2_SB",
+    "pair_id": "A2_prerequisite_gap",
+    "pair_role": "beta",
+    "stratum": "prerequisite_gap",
+    "target_cefr": "A2",
+    "scenario": "renting an apartment",
+    "queue_reasons": [],
+    "needs_adjudication": false,
+    "adjudication_complete": true,
+    "first_pass": {
+      "R1": {
+        "reviewer_notes": "Option A is premature: the going to future requires a usable be + complement foundation, which is listed as unmastered.",
+        "graph_appropriateness": 5,
+        "graph_scenario_fit": 3,
+        "graph_missing_prerequisite": 0,
+        "flat_appropriateness": 2,
+        "flat_scenario_fit": 4,
+        "flat_missing_prerequisite": 1,
+        "preference": "graph"
+      },
+      "R2": {
+        "reviewer_notes": "Option A advances 'going to future', but its required foundation 'be + complement' is not in the mastered list, so this frontier is premature for the stated learner state. Option B ('past simple') rests on mastered foundations and is ready now, so it is the sounder frontier for renting an apartment.",
+        "graph_appropriateness": 5,
+        "graph_scenario_fit": 4,
+        "graph_missing_prerequisite": 0,
+        "flat_appropriateness": 2,
+        "flat_scenario_fit": 4,
+        "flat_missing_prerequisite": 1,
+        "preference": "graph"
+      }
+    },
+    "final": {
+      "graph_appropriateness": 5,
+      "graph_scenario_fit": 3.5,
+      "flat_appropriateness": 2,
+      "flat_scenario_fit": 4,
+      "graph_missing_prerequisite": 0,
+      "flat_missing_prerequisite": 1,
+      "preference": "graph",
+      "adjudicator_id": "",
+      "adjudication_notes": ""
+    },
+    "status": "accepted"
+  },
+  {
+    "comparison_review_id": "V3F020",
+    "profile": "V3_A2_SB",
+    "pair_id": "A2_prerequisite_gap",
+    "pair_role": "beta",
+    "stratum": "prerequisite_gap",
+    "target_cefr": "A2",
+    "scenario": "scheduling a workplace meeting",
+    "queue_reasons": [],
+    "needs_adjudication": false,
+    "adjudication_complete": true,
+    "first_pass": {
+      "R1": {
+        "reviewer_notes": "Option B is premature: the going to future requires a usable be + complement foundation, which is listed as unmastered.",
+        "graph_appropriateness": 5,
+        "graph_scenario_fit": 3,
+        "graph_missing_prerequisite": 0,
+        "flat_appropriateness": 2,
+        "flat_scenario_fit": 5,
+        "flat_missing_prerequisite": 1,
+        "preference": "graph"
+      },
+      "R2": {
+        "reviewer_notes": "Option B advances 'going to future', but its required foundation 'be + complement' is not in the mastered list, so this frontier is premature for the stated learner state. Option A ('past simple') rests on mastered foundations and is ready now, so it is the sounder frontier for scheduling a workplace meeting.",
+        "graph_appropriateness": 5,
+        "graph_scenario_fit": 3,
+        "graph_missing_prerequisite": 0,
+        "flat_appropriateness": 2,
+        "flat_scenario_fit": 5,
+        "flat_missing_prerequisite": 1,
+        "preference": "graph"
+      }
+    },
+    "final": {
+      "graph_appropriateness": 5,
+      "graph_scenario_fit": 3,
+      "flat_appropriateness": 2,
+      "flat_scenario_fit": 5,
+      "graph_missing_prerequisite": 0,
+      "flat_missing_prerequisite": 1,
+      "preference": "graph",
+      "adjudicator_id": "",
+      "adjudication_notes": ""
+    },
+    "status": "accepted"
+  },
+  {
+    "comparison_review_id": "V3F021",
+    "profile": "V3_B1_OA",
+    "pair_id": "B1_ordinary",
+    "pair_role": "alpha",
+    "stratum": "ordinary",
+    "target_cefr": "B1",
+    "scenario": "a job interview small-talk",
+    "queue_reasons": [],
+    "needs_adjudication": false,
+    "adjudication_complete": true,
+    "first_pass": {
+      "R1": {
+        "reviewer_notes": "",
+        "graph_appropriateness": 5,
+        "graph_scenario_fit": 3,
+        "graph_missing_prerequisite": 0,
+        "flat_appropriateness": 5,
+        "flat_scenario_fit": 3,
+        "flat_missing_prerequisite": 0,
+        "preference": "tie"
+      },
+      "R2": {
+        "reviewer_notes": "",
+        "graph_appropriateness": 5,
+        "graph_scenario_fit": 4,
+        "graph_missing_prerequisite": 0,
+        "flat_appropriateness": 5,
+        "flat_scenario_fit": 4,
+        "flat_missing_prerequisite": 0,
+        "preference": "tie"
+      }
+    },
+    "final": {
+      "graph_appropriateness": 5,
+      "graph_scenario_fit": 3.5,
+      "flat_appropriateness": 5,
+      "flat_scenario_fit": 3.5,
+      "graph_missing_prerequisite": 0,
+      "flat_missing_prerequisite": 0,
+      "preference": "tie",
+      "adjudicator_id": "",
+      "adjudication_notes": ""
+    },
+    "status": "accepted"
+  },
+  {
+    "comparison_review_id": "V3F022",
+    "profile": "V3_B1_OB",
+    "pair_id": "B1_ordinary",
+    "pair_role": "beta",
+    "stratum": "ordinary",
+    "target_cefr": "B1",
+    "scenario": "asking for directions",
+    "queue_reasons": [],
+    "needs_adjudication": false,
+    "adjudication_complete": true,
+    "first_pass": {
+      "R1": {
+        "reviewer_notes": "",
+        "graph_appropriateness": 5,
+        "graph_scenario_fit": 4,
+        "graph_missing_prerequisite": 0,
+        "flat_appropriateness": 5,
+        "flat_scenario_fit": 4,
+        "flat_missing_prerequisite": 0,
+        "preference": "tie"
+      },
+      "R2": {
+        "reviewer_notes": "",
+        "graph_appropriateness": 5,
+        "graph_scenario_fit": 4,
+        "graph_missing_prerequisite": 0,
+        "flat_appropriateness": 5,
+        "flat_scenario_fit": 4,
+        "flat_missing_prerequisite": 0,
+        "preference": "tie"
+      }
+    },
+    "final": {
+      "graph_appropriateness": 5,
+      "graph_scenario_fit": 4,
+      "flat_appropriateness": 5,
+      "flat_scenario_fit": 4,
+      "graph_missing_prerequisite": 0,
+      "flat_missing_prerequisite": 0,
+      "preference": "tie",
+      "adjudicator_id": "",
+      "adjudication_notes": ""
+    },
+    "status": "accepted"
+  },
+  {
+    "comparison_review_id": "V3F023",
+    "profile": "V3_B1_OB",
+    "pair_id": "B1_ordinary",
+    "pair_role": "beta",
+    "stratum": "ordinary",
+    "target_cefr": "B1",
+    "scenario": "attending a medical appointment",
+    "queue_reasons": [],
+    "needs_adjudication": false,
+    "adjudication_complete": true,
+    "first_pass": {
+      "R1": {
+        "reviewer_notes": "",
+        "graph_appropriateness": 5,
+        "graph_scenario_fit": 4,
+        "graph_missing_prerequisite": 0,
+        "flat_appropriateness": 5,
+        "flat_scenario_fit": 4,
+        "flat_missing_prerequisite": 0,
+        "preference": "tie"
+      },
+      "R2": {
+        "reviewer_notes": "",
+        "graph_appropriateness": 5,
+        "graph_scenario_fit": 4,
+        "graph_missing_prerequisite": 0,
+        "flat_appropriateness": 5,
+        "flat_scenario_fit": 4,
+        "flat_missing_prerequisite": 0,
+        "preference": "tie"
+      }
+    },
+    "final": {
+      "graph_appropriateness": 5,
+      "graph_scenario_fit": 4,
+      "flat_appropriateness": 5,
+      "flat_scenario_fit": 4,
+      "graph_missing_prerequisite": 0,
+      "flat_missing_prerequisite": 0,
+      "preference": "tie",
+      "adjudicator_id": "",
+      "adjudication_notes": ""
+    },
+    "status": "accepted"
+  },
+  {
+    "comparison_review_id": "V3F024",
+    "profile": "V3_B1_OB",
+    "pair_id": "B1_ordinary",
+    "pair_role": "beta",
+    "stratum": "ordinary",
+    "target_cefr": "B1",
+    "scenario": "buying or returning an item",
+    "queue_reasons": [],
+    "needs_adjudication": false,
+    "adjudication_complete": true,
+    "first_pass": {
+      "R1": {
+        "reviewer_notes": "",
+        "graph_appropriateness": 5,
+        "graph_scenario_fit": 5,
+        "graph_missing_prerequisite": 0,
+        "flat_appropriateness": 5,
+        "flat_scenario_fit": 5,
+        "flat_missing_prerequisite": 0,
+        "preference": "tie"
+      },
+      "R2": {
+        "reviewer_notes": "",
+        "graph_appropriateness": 5,
+        "graph_scenario_fit": 4,
+        "graph_missing_prerequisite": 0,
+        "flat_appropriateness": 5,
+        "flat_scenario_fit": 4,
+        "flat_missing_prerequisite": 0,
+        "preference": "tie"
+      }
+    },
+    "final": {
+      "graph_appropriateness": 5,
+      "graph_scenario_fit": 4.5,
+      "flat_appropriateness": 5,
+      "flat_scenario_fit": 4.5,
+      "graph_missing_prerequisite": 0,
+      "flat_missing_prerequisite": 0,
+      "preference": "tie",
+      "adjudicator_id": "",
+      "adjudication_notes": ""
+    },
+    "status": "accepted"
+  },
+  {
+    "comparison_review_id": "V3F025",
+    "profile": "V3_B1_OA",
+    "pair_id": "B1_ordinary",
+    "pair_role": "alpha",
+    "stratum": "ordinary",
+    "target_cefr": "B1",
+    "scenario": "checking into a hotel",
+    "queue_reasons": [],
+    "needs_adjudication": false,
+    "adjudication_complete": true,
+    "first_pass": {
+      "R1": {
+        "reviewer_notes": "",
+        "graph_appropriateness": 5,
+        "graph_scenario_fit": 5,
+        "graph_missing_prerequisite": 0,
+        "flat_appropriateness": 5,
+        "flat_scenario_fit": 5,
+        "flat_missing_prerequisite": 0,
+        "preference": "tie"
+      },
+      "R2": {
+        "reviewer_notes": "",
+        "graph_appropriateness": 5,
+        "graph_scenario_fit": 5,
+        "graph_missing_prerequisite": 0,
+        "flat_appropriateness": 5,
+        "flat_scenario_fit": 5,
+        "flat_missing_prerequisite": 0,
+        "preference": "tie"
+      }
+    },
+    "final": {
+      "graph_appropriateness": 5,
+      "graph_scenario_fit": 5,
+      "flat_appropriateness": 5,
+      "flat_scenario_fit": 5,
+      "graph_missing_prerequisite": 0,
+      "flat_missing_prerequisite": 0,
+      "preference": "tie",
+      "adjudicator_id": "",
+      "adjudication_notes": ""
+    },
+    "status": "accepted"
+  },
+  {
+    "comparison_review_id": "V3F026",
+    "profile": "V3_B1_OB",
+    "pair_id": "B1_ordinary",
+    "pair_role": "beta",
+    "stratum": "ordinary",
+    "target_cefr": "B1",
+    "scenario": "handling a public-transport delay",
+    "queue_reasons": [],
+    "needs_adjudication": false,
+    "adjudication_complete": true,
+    "first_pass": {
+      "R1": {
+        "reviewer_notes": "",
+        "graph_appropriateness": 5,
+        "graph_scenario_fit": 4,
+        "graph_missing_prerequisite": 0,
+        "flat_appropriateness": 5,
+        "flat_scenario_fit": 4,
+        "flat_missing_prerequisite": 0,
+        "preference": "tie"
+      },
+      "R2": {
+        "reviewer_notes": "",
+        "graph_appropriateness": 5,
+        "graph_scenario_fit": 4,
+        "graph_missing_prerequisite": 0,
+        "flat_appropriateness": 5,
+        "flat_scenario_fit": 4,
+        "flat_missing_prerequisite": 0,
+        "preference": "tie"
+      }
+    },
+    "final": {
+      "graph_appropriateness": 5,
+      "graph_scenario_fit": 4,
+      "flat_appropriateness": 5,
+      "flat_scenario_fit": 4,
+      "graph_missing_prerequisite": 0,
+      "flat_missing_prerequisite": 0,
+      "preference": "tie",
+      "adjudicator_id": "",
+      "adjudication_notes": ""
+    },
+    "status": "accepted"
+  },
+  {
+    "comparison_review_id": "V3F027",
+    "profile": "V3_B1_OA",
+    "pair_id": "B1_ordinary",
+    "pair_role": "alpha",
+    "stratum": "ordinary",
+    "target_cefr": "B1",
+    "scenario": "ordering at a cafe",
+    "queue_reasons": [],
+    "needs_adjudication": false,
+    "adjudication_complete": true,
+    "first_pass": {
+      "R1": {
+        "reviewer_notes": "",
+        "graph_appropriateness": 5,
+        "graph_scenario_fit": 4,
+        "graph_missing_prerequisite": 0,
+        "flat_appropriateness": 5,
+        "flat_scenario_fit": 4,
+        "flat_missing_prerequisite": 0,
+        "preference": "tie"
+      },
+      "R2": {
+        "reviewer_notes": "",
+        "graph_appropriateness": 5,
+        "graph_scenario_fit": 4,
+        "graph_missing_prerequisite": 0,
+        "flat_appropriateness": 5,
+        "flat_scenario_fit": 4,
+        "flat_missing_prerequisite": 0,
+        "preference": "tie"
+      }
+    },
+    "final": {
+      "graph_appropriateness": 5,
+      "graph_scenario_fit": 4,
+      "flat_appropriateness": 5,
+      "flat_scenario_fit": 4,
+      "graph_missing_prerequisite": 0,
+      "flat_missing_prerequisite": 0,
+      "preference": "tie",
+      "adjudicator_id": "",
+      "adjudication_notes": ""
+    },
+    "status": "accepted"
+  },
+  {
+    "comparison_review_id": "V3F028",
+    "profile": "V3_B1_OA",
+    "pair_id": "B1_ordinary",
+    "pair_role": "alpha",
+    "stratum": "ordinary",
+    "target_cefr": "B1",
+    "scenario": "planning a weekend",
+    "queue_reasons": [],
+    "needs_adjudication": false,
+    "adjudication_complete": true,
+    "first_pass": {
+      "R1": {
+        "reviewer_notes": "",
+        "graph_appropriateness": 5,
+        "graph_scenario_fit": 3,
+        "graph_missing_prerequisite": 0,
+        "flat_appropriateness": 5,
+        "flat_scenario_fit": 3,
+        "flat_missing_prerequisite": 0,
+        "preference": "tie"
+      },
+      "R2": {
+        "reviewer_notes": "",
+        "graph_appropriateness": 5,
+        "graph_scenario_fit": 3,
+        "graph_missing_prerequisite": 0,
+        "flat_appropriateness": 5,
+        "flat_scenario_fit": 3,
+        "flat_missing_prerequisite": 0,
+        "preference": "tie"
+      }
+    },
+    "final": {
+      "graph_appropriateness": 5,
+      "graph_scenario_fit": 3,
+      "flat_appropriateness": 5,
+      "flat_scenario_fit": 3,
+      "graph_missing_prerequisite": 0,
+      "flat_missing_prerequisite": 0,
+      "preference": "tie",
+      "adjudicator_id": "",
+      "adjudication_notes": ""
+    },
+    "status": "accepted"
+  },
+  {
+    "comparison_review_id": "V3F029",
+    "profile": "V3_B1_OB",
+    "pair_id": "B1_ordinary",
+    "pair_role": "beta",
+    "stratum": "ordinary",
+    "target_cefr": "B1",
+    "scenario": "renting an apartment",
+    "queue_reasons": [],
+    "needs_adjudication": false,
+    "adjudication_complete": true,
+    "first_pass": {
+      "R1": {
+        "reviewer_notes": "",
+        "graph_appropriateness": 5,
+        "graph_scenario_fit": 5,
+        "graph_missing_prerequisite": 0,
+        "flat_appropriateness": 5,
+        "flat_scenario_fit": 5,
+        "flat_missing_prerequisite": 0,
+        "preference": "tie"
+      },
+      "R2": {
+        "reviewer_notes": "",
+        "graph_appropriateness": 5,
+        "graph_scenario_fit": 5,
+        "graph_missing_prerequisite": 0,
+        "flat_appropriateness": 5,
+        "flat_scenario_fit": 5,
+        "flat_missing_prerequisite": 0,
+        "preference": "tie"
+      }
+    },
+    "final": {
+      "graph_appropriateness": 5,
+      "graph_scenario_fit": 5,
+      "flat_appropriateness": 5,
+      "flat_scenario_fit": 5,
+      "graph_missing_prerequisite": 0,
+      "flat_missing_prerequisite": 0,
+      "preference": "tie",
+      "adjudicator_id": "",
+      "adjudication_notes": ""
+    },
+    "status": "accepted"
+  },
+  {
+    "comparison_review_id": "V3F030",
+    "profile": "V3_B1_OA",
+    "pair_id": "B1_ordinary",
+    "pair_role": "alpha",
+    "stratum": "ordinary",
+    "target_cefr": "B1",
+    "scenario": "scheduling a workplace meeting",
+    "queue_reasons": [],
+    "needs_adjudication": false,
+    "adjudication_complete": true,
+    "first_pass": {
+      "R1": {
+        "reviewer_notes": "",
+        "graph_appropriateness": 5,
+        "graph_scenario_fit": 5,
+        "graph_missing_prerequisite": 0,
+        "flat_appropriateness": 5,
+        "flat_scenario_fit": 5,
+        "flat_missing_prerequisite": 0,
+        "preference": "tie"
+      },
+      "R2": {
+        "reviewer_notes": "",
+        "graph_appropriateness": 5,
+        "graph_scenario_fit": 4,
+        "graph_missing_prerequisite": 0,
+        "flat_appropriateness": 5,
+        "flat_scenario_fit": 4,
+        "flat_missing_prerequisite": 0,
+        "preference": "tie"
+      }
+    },
+    "final": {
+      "graph_appropriateness": 5,
+      "graph_scenario_fit": 4.5,
+      "flat_appropriateness": 5,
+      "flat_scenario_fit": 4.5,
+      "graph_missing_prerequisite": 0,
+      "flat_missing_prerequisite": 0,
+      "preference": "tie",
+      "adjudicator_id": "",
+      "adjudication_notes": ""
+    },
+    "status": "accepted"
+  },
+  {
+    "comparison_review_id": "V3F031",
+    "profile": "V3_B1_SA",
+    "pair_id": "B1_prerequisite_gap",
+    "pair_role": "alpha",
+    "stratum": "prerequisite_gap",
+    "target_cefr": "B1",
+    "scenario": "a job interview small-talk",
+    "queue_reasons": [],
+    "needs_adjudication": false,
+    "adjudication_complete": true,
+    "first_pass": {
+      "R1": {
+        "reviewer_notes": "Option B is premature: past continuous requires the past-simple foundation, which is listed as unmastered.",
+        "graph_appropriateness": 5,
+        "graph_scenario_fit": 4,
+        "graph_missing_prerequisite": 0,
+        "flat_appropriateness": 2,
+        "flat_scenario_fit": 3,
+        "flat_missing_prerequisite": 1,
+        "preference": "graph"
+      },
+      "R2": {
+        "reviewer_notes": "Option A advances 'past continuous', but its required foundation 'past simple' is not in the mastered list, so this frontier is premature for the stated learner state. Option B ('subject relative clause') rests on mastered foundations and is ready now, so it is the sounder frontier for a job interview small-talk.",
+        "graph_appropriateness": 5,
+        "graph_scenario_fit": 4,
+        "graph_missing_prerequisite": 0,
+        "flat_appropriateness": 2,
+        "flat_scenario_fit": 4,
+        "flat_missing_prerequisite": 1,
+        "preference": "graph"
+      }
+    },
+    "final": {
+      "graph_appropriateness": 5,
+      "graph_scenario_fit": 4,
+      "flat_appropriateness": 2,
+      "flat_scenario_fit": 3.5,
+      "graph_missing_prerequisite": 0,
+      "flat_missing_prerequisite": 1,
+      "preference": "graph",
+      "adjudicator_id": "",
+      "adjudication_notes": ""
+    },
+    "status": "accepted"
+  },
+  {
+    "comparison_review_id": "V3F032",
+    "profile": "V3_B1_SA",
+    "pair_id": "B1_prerequisite_gap",
+    "pair_role": "alpha",
+    "stratum": "prerequisite_gap",
+    "target_cefr": "B1",
+    "scenario": "asking for directions",
+    "queue_reasons": [],
+    "needs_adjudication": false,
+    "adjudication_complete": true,
+    "first_pass": {
+      "R1": {
+        "reviewer_notes": "Option B is premature: past continuous requires the past-simple foundation, which is listed as unmastered.",
+        "graph_appropriateness": 5,
+        "graph_scenario_fit": 4,
+        "graph_missing_prerequisite": 0,
+        "flat_appropriateness": 2,
+        "flat_scenario_fit": 3,
+        "flat_missing_prerequisite": 1,
+        "preference": "graph"
+      },
+      "R2": {
+        "reviewer_notes": "Option A advances 'past continuous', but its required foundation 'past simple' is not in the mastered list, so this frontier is premature for the stated learner state. Option B ('subject relative clause') rests on mastered foundations and is ready now, so it is the sounder frontier for asking for directions.",
+        "graph_appropriateness": 5,
+        "graph_scenario_fit": 4,
+        "graph_missing_prerequisite": 0,
+        "flat_appropriateness": 2,
+        "flat_scenario_fit": 3,
+        "flat_missing_prerequisite": 1,
+        "preference": "graph"
+      }
+    },
+    "final": {
+      "graph_appropriateness": 5,
+      "graph_scenario_fit": 4,
+      "flat_appropriateness": 2,
+      "flat_scenario_fit": 3,
+      "graph_missing_prerequisite": 0,
+      "flat_missing_prerequisite": 1,
+      "preference": "graph",
+      "adjudicator_id": "",
+      "adjudication_notes": ""
+    },
+    "status": "accepted"
+  },
+  {
+    "comparison_review_id": "V3F033",
+    "profile": "V3_B1_SB",
+    "pair_id": "B1_prerequisite_gap",
+    "pair_role": "beta",
+    "stratum": "prerequisite_gap",
+    "target_cefr": "B1",
+    "scenario": "attending a medical appointment",
+    "queue_reasons": [],
+    "needs_adjudication": false,
+    "adjudication_complete": true,
+    "first_pass": {
+      "R1": {
+        "reviewer_notes": "Option B is premature: passive voice requires a usable transitive SVO clause, which is listed as unmastered; question tags remain ready because yes/no questions are mastered.",
+        "graph_appropriateness": 5,
+        "graph_scenario_fit": 5,
+        "graph_missing_prerequisite": 0,
+        "flat_appropriateness": 2,
+        "flat_scenario_fit": 4,
+        "flat_missing_prerequisite": 1,
+        "preference": "graph"
+      },
+      "R2": {
+        "reviewer_notes": "Option A advances 'passive voice', but its required foundation 'transitive SVO clause' is not in the mastered list, so this frontier is premature for the stated learner state. Option B ('question tag') rests on mastered foundations and is ready now, so it is the sounder frontier for attending a medical appointment.",
+        "graph_appropriateness": 5,
+        "graph_scenario_fit": 4,
+        "graph_missing_prerequisite": 0,
+        "flat_appropriateness": 2,
+        "flat_scenario_fit": 4,
+        "flat_missing_prerequisite": 1,
+        "preference": "graph"
+      }
+    },
+    "final": {
+      "graph_appropriateness": 5,
+      "graph_scenario_fit": 4.5,
+      "flat_appropriateness": 2,
+      "flat_scenario_fit": 4,
+      "graph_missing_prerequisite": 0,
+      "flat_missing_prerequisite": 1,
+      "preference": "graph",
+      "adjudicator_id": "",
+      "adjudication_notes": ""
+    },
+    "status": "accepted"
+  },
+  {
+    "comparison_review_id": "V3F034",
+    "profile": "V3_B1_SB",
+    "pair_id": "B1_prerequisite_gap",
+    "pair_role": "beta",
+    "stratum": "prerequisite_gap",
+    "target_cefr": "B1",
+    "scenario": "buying or returning an item",
+    "queue_reasons": [],
+    "needs_adjudication": false,
+    "adjudication_complete": true,
+    "first_pass": {
+      "R1": {
+        "reviewer_notes": "Option A is premature: passive voice requires a usable transitive SVO clause, which is listed as unmastered; question tags remain ready because yes/no questions are mastered.",
+        "graph_appropriateness": 5,
+        "graph_scenario_fit": 5,
+        "graph_missing_prerequisite": 0,
+        "flat_appropriateness": 2,
+        "flat_scenario_fit": 5,
+        "flat_missing_prerequisite": 1,
+        "preference": "graph"
+      },
+      "R2": {
+        "reviewer_notes": "Option B advances 'passive voice', but its required foundation 'transitive SVO clause' is not in the mastered list, so this frontier is premature for the stated learner state. Option A ('question tag') rests on mastered foundations and is ready now, so it is the sounder frontier for buying or returning an item.",
+        "graph_appropriateness": 5,
+        "graph_scenario_fit": 4,
+        "graph_missing_prerequisite": 0,
+        "flat_appropriateness": 2,
+        "flat_scenario_fit": 4,
+        "flat_missing_prerequisite": 1,
+        "preference": "graph"
+      }
+    },
+    "final": {
+      "graph_appropriateness": 5,
+      "graph_scenario_fit": 4.5,
+      "flat_appropriateness": 2,
+      "flat_scenario_fit": 4.5,
+      "graph_missing_prerequisite": 0,
+      "flat_missing_prerequisite": 1,
+      "preference": "graph",
+      "adjudicator_id": "",
+      "adjudication_notes": ""
+    },
+    "status": "accepted"
+  },
+  {
+    "comparison_review_id": "V3F035",
+    "profile": "V3_B1_SA",
+    "pair_id": "B1_prerequisite_gap",
+    "pair_role": "alpha",
+    "stratum": "prerequisite_gap",
+    "target_cefr": "B1",
+    "scenario": "checking into a hotel",
+    "queue_reasons": [],
+    "needs_adjudication": false,
+    "adjudication_complete": true,
+    "first_pass": {
+      "R1": {
+        "reviewer_notes": "Option A is premature: past continuous requires the past-simple foundation, which is listed as unmastered.",
+        "graph_appropriateness": 5,
+        "graph_scenario_fit": 4,
+        "graph_missing_prerequisite": 0,
+        "flat_appropriateness": 2,
+        "flat_scenario_fit": 3,
+        "flat_missing_prerequisite": 1,
+        "preference": "graph"
+      },
+      "R2": {
+        "reviewer_notes": "Option B advances 'past continuous', but its required foundation 'past simple' is not in the mastered list, so this frontier is premature for the stated learner state. Option A ('subject relative clause') rests on mastered foundations and is ready now, so it is the sounder frontier for checking into a hotel.",
+        "graph_appropriateness": 5,
+        "graph_scenario_fit": 4,
+        "graph_missing_prerequisite": 0,
+        "flat_appropriateness": 2,
+        "flat_scenario_fit": 3,
+        "flat_missing_prerequisite": 1,
+        "preference": "graph"
+      }
+    },
+    "final": {
+      "graph_appropriateness": 5,
+      "graph_scenario_fit": 4,
+      "flat_appropriateness": 2,
+      "flat_scenario_fit": 3,
+      "graph_missing_prerequisite": 0,
+      "flat_missing_prerequisite": 1,
+      "preference": "graph",
+      "adjudicator_id": "",
+      "adjudication_notes": ""
+    },
+    "status": "accepted"
+  },
+  {
+    "comparison_review_id": "V3F036",
+    "profile": "V3_B1_SA",
+    "pair_id": "B1_prerequisite_gap",
+    "pair_role": "alpha",
+    "stratum": "prerequisite_gap",
+    "target_cefr": "B1",
+    "scenario": "handling a public-transport delay",
+    "queue_reasons": [],
+    "needs_adjudication": false,
+    "adjudication_complete": true,
+    "first_pass": {
+      "R1": {
+        "reviewer_notes": "Option A is premature: past continuous requires the past-simple foundation, which is listed as unmastered.",
+        "graph_appropriateness": 5,
+        "graph_scenario_fit": 4,
+        "graph_missing_prerequisite": 0,
+        "flat_appropriateness": 2,
+        "flat_scenario_fit": 4,
+        "flat_missing_prerequisite": 1,
+        "preference": "graph"
+      },
+      "R2": {
+        "reviewer_notes": "Option A advances 'past continuous', but its required foundation 'past simple' is not in the mastered list, so this frontier is premature for the stated learner state. Option B ('subject relative clause') rests on mastered foundations and is ready now, so it is the sounder frontier for handling a public-transport delay.",
+        "graph_appropriateness": 5,
+        "graph_scenario_fit": 4,
+        "graph_missing_prerequisite": 0,
+        "flat_appropriateness": 2,
+        "flat_scenario_fit": 4,
+        "flat_missing_prerequisite": 1,
+        "preference": "graph"
+      }
+    },
+    "final": {
+      "graph_appropriateness": 5,
+      "graph_scenario_fit": 4,
+      "flat_appropriateness": 2,
+      "flat_scenario_fit": 4,
+      "graph_missing_prerequisite": 0,
+      "flat_missing_prerequisite": 1,
+      "preference": "graph",
+      "adjudicator_id": "",
+      "adjudication_notes": ""
+    },
+    "status": "accepted"
+  },
+  {
+    "comparison_review_id": "V3F037",
+    "profile": "V3_B1_SA",
+    "pair_id": "B1_prerequisite_gap",
+    "pair_role": "alpha",
+    "stratum": "prerequisite_gap",
+    "target_cefr": "B1",
+    "scenario": "ordering at a cafe",
+    "queue_reasons": [],
+    "needs_adjudication": false,
+    "adjudication_complete": true,
+    "first_pass": {
+      "R1": {
+        "reviewer_notes": "Option B is premature: past continuous requires the past-simple foundation, which is listed as unmastered.",
+        "graph_appropriateness": 5,
+        "graph_scenario_fit": 4,
+        "graph_missing_prerequisite": 0,
+        "flat_appropriateness": 2,
+        "flat_scenario_fit": 3,
+        "flat_missing_prerequisite": 1,
+        "preference": "graph"
+      },
+      "R2": {
+        "reviewer_notes": "Option A advances 'past continuous', but its required foundation 'past simple' is not in the mastered list, so this frontier is premature for the stated learner state. Option B ('subject relative clause') rests on mastered foundations and is ready now, so it is the sounder frontier for ordering at a cafe.",
+        "graph_appropriateness": 5,
+        "graph_scenario_fit": 4,
+        "graph_missing_prerequisite": 0,
+        "flat_appropriateness": 2,
+        "flat_scenario_fit": 3,
+        "flat_missing_prerequisite": 1,
+        "preference": "graph"
+      }
+    },
+    "final": {
+      "graph_appropriateness": 5,
+      "graph_scenario_fit": 4,
+      "flat_appropriateness": 2,
+      "flat_scenario_fit": 3,
+      "graph_missing_prerequisite": 0,
+      "flat_missing_prerequisite": 1,
+      "preference": "graph",
+      "adjudicator_id": "",
+      "adjudication_notes": ""
+    },
+    "status": "accepted"
+  },
+  {
+    "comparison_review_id": "V3F038",
+    "profile": "V3_B1_SB",
+    "pair_id": "B1_prerequisite_gap",
+    "pair_role": "beta",
+    "stratum": "prerequisite_gap",
+    "target_cefr": "B1",
+    "scenario": "planning a weekend",
+    "queue_reasons": [],
+    "needs_adjudication": false,
+    "adjudication_complete": true,
+    "first_pass": {
+      "R1": {
+        "reviewer_notes": "Option A is premature: passive voice requires a usable transitive SVO clause, which is listed as unmastered.",
+        "graph_appropriateness": 5,
+        "graph_scenario_fit": 5,
+        "graph_missing_prerequisite": 0,
+        "flat_appropriateness": 2,
+        "flat_scenario_fit": 3,
+        "flat_missing_prerequisite": 1,
+        "preference": "graph"
+      },
+      "R2": {
+        "reviewer_notes": "Option B advances 'passive voice', but its required foundation 'transitive SVO clause' is not in the mastered list, so this frontier is premature for the stated learner state. Option A ('question tag') rests on mastered foundations and is ready now, so it is the sounder frontier for planning a weekend.",
+        "graph_appropriateness": 5,
+        "graph_scenario_fit": 5,
+        "graph_missing_prerequisite": 0,
+        "flat_appropriateness": 2,
+        "flat_scenario_fit": 3,
+        "flat_missing_prerequisite": 1,
+        "preference": "graph"
+      }
+    },
+    "final": {
+      "graph_appropriateness": 5,
+      "graph_scenario_fit": 5,
+      "flat_appropriateness": 2,
+      "flat_scenario_fit": 3,
+      "graph_missing_prerequisite": 0,
+      "flat_missing_prerequisite": 1,
+      "preference": "graph",
+      "adjudicator_id": "",
+      "adjudication_notes": ""
+    },
+    "status": "accepted"
+  },
+  {
+    "comparison_review_id": "V3F039",
+    "profile": "V3_B1_SB",
+    "pair_id": "B1_prerequisite_gap",
+    "pair_role": "beta",
+    "stratum": "prerequisite_gap",
+    "target_cefr": "B1",
+    "scenario": "renting an apartment",
+    "queue_reasons": [],
+    "needs_adjudication": false,
+    "adjudication_complete": true,
+    "first_pass": {
+      "R1": {
+        "reviewer_notes": "Option B is premature: passive voice requires a usable transitive SVO clause, which is listed as unmastered; question tags remain ready because yes/no questions are mastered.",
+        "graph_appropriateness": 5,
+        "graph_scenario_fit": 5,
+        "graph_missing_prerequisite": 0,
+        "flat_appropriateness": 2,
+        "flat_scenario_fit": 4,
+        "flat_missing_prerequisite": 1,
+        "preference": "graph"
+      },
+      "R2": {
+        "reviewer_notes": "Option B advances 'passive voice', but its required foundation 'transitive SVO clause' is not in the mastered list, so this frontier is premature for the stated learner state. Option A ('question tag') rests on mastered foundations and is ready now, so it is the sounder frontier for renting an apartment.",
+        "graph_appropriateness": 5,
+        "graph_scenario_fit": 4,
+        "graph_missing_prerequisite": 0,
+        "flat_appropriateness": 2,
+        "flat_scenario_fit": 4,
+        "flat_missing_prerequisite": 1,
+        "preference": "graph"
+      }
+    },
+    "final": {
+      "graph_appropriateness": 5,
+      "graph_scenario_fit": 4.5,
+      "flat_appropriateness": 2,
+      "flat_scenario_fit": 4,
+      "graph_missing_prerequisite": 0,
+      "flat_missing_prerequisite": 1,
+      "preference": "graph",
+      "adjudicator_id": "",
+      "adjudication_notes": ""
+    },
+    "status": "accepted"
+  },
+  {
+    "comparison_review_id": "V3F040",
+    "profile": "V3_B1_SB",
+    "pair_id": "B1_prerequisite_gap",
+    "pair_role": "beta",
+    "stratum": "prerequisite_gap",
+    "target_cefr": "B1",
+    "scenario": "scheduling a workplace meeting",
+    "queue_reasons": [],
+    "needs_adjudication": false,
+    "adjudication_complete": true,
+    "first_pass": {
+      "R1": {
+        "reviewer_notes": "Option A is premature: passive voice requires a usable transitive SVO clause, which is listed as unmastered.",
+        "graph_appropriateness": 5,
+        "graph_scenario_fit": 5,
+        "graph_missing_prerequisite": 0,
+        "flat_appropriateness": 2,
+        "flat_scenario_fit": 5,
+        "flat_missing_prerequisite": 1,
+        "preference": "graph"
+      },
+      "R2": {
+        "reviewer_notes": "Option B advances 'passive voice', but its required foundation 'transitive SVO clause' is not in the mastered list, so this frontier is premature for the stated learner state. Option A ('question tag') rests on mastered foundations and is ready now, so it is the sounder frontier for scheduling a workplace meeting.",
+        "graph_appropriateness": 5,
+        "graph_scenario_fit": 4,
+        "graph_missing_prerequisite": 0,
+        "flat_appropriateness": 2,
+        "flat_scenario_fit": 4,
+        "flat_missing_prerequisite": 1,
+        "preference": "graph"
+      }
+    },
+    "final": {
+      "graph_appropriateness": 5,
+      "graph_scenario_fit": 4.5,
+      "flat_appropriateness": 2,
+      "flat_scenario_fit": 4.5,
+      "graph_missing_prerequisite": 0,
+      "flat_missing_prerequisite": 1,
+      "preference": "graph",
+      "adjudicator_id": "",
+      "adjudication_notes": ""
+    },
+    "status": "accepted"
+  }
+]

@@ -1,0 +1,53 @@
+{
+  "schema_version": 1,
+  "status": "calibration_failed",
+  "evidence_role": "calibration_diagnostic_excluded_from_evidence",
+  "review_round": 1,
+  "seed": 20260710,
+  "recorded_from_git_revision": "d2e8c3024395155fc1d840d93319d36d4df0f7ce",
+  "comparison_count_per_reviewer": 40,
+  "reviewers": [
+    "R1",
+    "R2"
+  ],
+  "input_artifacts": {
+    "export_manifest_sha256": "d31bd4c91e5c213ef733743347bafb8d0274affb22f2831457208355c72aefaa",
+    "private_key_sha256": "3add3497dd86b533cc1d23bbd6a9466b95f8ed9a8821873f8523661f5aad4854",
+    "completed_review_sha256": {
+      "R1": "9f6f2e1707ea6def5b254f69e5bf00f9c9290864a06268890e116797edc251bd",
+      "R2": "0bf767e1114da91251fbac0c1968a6172231677b3fe5598a9c3b9e836459234a"
+    }
+  },
+  "selector_binding": {
+    "selector_audit_sha256": "0a240f8c9326429dbb9e6d74460223b3c4ac37348c21f828cb69e35bc336e69d",
+    "selector_inventory_sha256": "05d7d1407b2ea71055c00b4e93d4bfb9f8fe94b00c511c6730945708794bd653"
+  },
+  "analysis_source_sha256": {
+    "experiments/export_v3_frontier_comparison.py": "df11c36727987c9487aa83ef5b4147246aaacf3d9c881ad883d421c755d6e683",
+    "experiments/analyze_v3_frontier_comparison.py": "4f9f53e15a2fec4d7786ccc5db88da6c86b1d92b50f14813365e9b558223ee16"
+  },
+  "agreement": {
+    "ordinal": {
+      "graph_appropriateness_qwk": 0.0,
+      "graph_scenario_fit_qwk": 0.0,
+      "flat_appropriateness_qwk": 0.72,
+      "flat_scenario_fit_qwk": 0.0
+    },
+    "binary": {
+      "graph_missing_prerequisite_ac1": 0.8584070796460177,
+      "flat_missing_prerequisite_ac1": 0.7538461538461538
+    },
+    "gate_passed": false
+  },
+  "unresolved_adjudication_count": 20,
+  "analysis_complete": false,
+  "freeze_ready": false,
+  "freeze_ready_blockers": [
+    "unresolved_adjudication",
+    "agreement_recalibration_required",
+    "appropriateness_noninferiority_failed",
+    "scenario_fit_noninferiority_failed",
+    "analysis_incomplete"
+  ],
+  "decision": "Exclude this round from confirmatory evidence, preserve it as a calibration diagnostic, and repeat the same frozen 40-cell review after shared rubric calibration."
+}

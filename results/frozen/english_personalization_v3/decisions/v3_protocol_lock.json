@@ -1,0 +1,89 @@
+{
+  "schema_version": 1,
+  "status": "locked",
+  "experiment_id": "english_personalization_v3",
+  "locked_at": "2026-07-11T20:13:41.990893+00:00",
+  "approved_by": "project-author",
+  "decision_note": "Dev r11 passed machine checks and interactional content review; pilot r3 quality thresholds were fixed before calls.",
+  "full_config_path": "experiments/config-v3.yaml",
+  "full_config_sha256": "6c2619156a81be8b757db2e46e41337e7c935edf0f8b46e1cea5b3df60c86d12",
+  "dev_config_path": "experiments/config-v3-dev.yaml",
+  "dev_config_sha256": "7e9f9ada915116f5949091b2112bc2f418487871446ab8fabf2f8c468ead9fbe",
+  "dev_validation_path": "results/v3-dev-r11/dev_validation.json",
+  "dev_validation_sha256": "3aa35a926df81935802cca856b8179535539d7c4583f21c5a8071f2d49166163",
+  "development_check": {
+    "completed": 20,
+    "error_count": 0,
+    "exact_12_turn_rate": 1.0,
+    "accepted_exact_12_turn_rate": 1.0,
+    "attempt_level_output_contract_rate": 0.9523809523809523,
+    "attempt_level_output_contract_rate_by_condition": {
+      "cefr_only": 0.9090909090909091,
+      "graph_targets": 1.0
+    },
+    "format_gate_pass": true,
+    "format_gate_scope": "persisted_outputs_after_retry",
+    "attempt_level_output_contract_role": "diagnostic_no_automatic_threshold",
+    "graph_targets_mean_visible_target_recall": 0.9,
+    "evidence_role": "development_only_not_paper_evidence"
+  },
+  "protocol": {
+    "seed": 20260710,
+    "profiles": [
+      "V3_A2_OA",
+      "V3_A2_OB",
+      "V3_A2_SA",
+      "V3_A2_SB",
+      "V3_B1_OA",
+      "V3_B1_OB",
+      "V3_B1_SA",
+      "V3_B1_SB"
+    ],
+    "scenarios": [
+      "ordering at a cafe",
+      "asking for directions",
+      "checking into a hotel",
+      "a job interview small-talk",
+      "renting an apartment",
+      "buying or returning an item",
+      "attending a medical appointment",
+      "handling a public-transport delay",
+      "planning a weekend",
+      "scheduling a workplace meeting"
+    ],
+    "conditions": [
+      "cefr_only",
+      "graph_targets"
+    ],
+    "n_per_cell": 5,
+    "expected_calls": 800,
+    "generation": {
+      "thinking": "enabled",
+      "reasoning_effort": "high",
+      "temperature": null,
+      "top_p": null,
+      "max_tokens": 8192,
+      "timeout_seconds": 300,
+      "max_attempts": 5
+    },
+    "output_contract": {
+      "schema_version": 2,
+      "nonempty_turn_count": 12,
+      "speaker_labels": [
+        "A",
+        "B"
+      ],
+      "first_speaker": "A",
+      "alternate_speakers": true,
+      "allow_blank_lines": false,
+      "output_only_dialogue": true,
+      "preserve_raw_model_text": true,
+      "normalize_apostrophes_in_review_display": true
+    },
+    "human_sample": "40 profile-pair/scenario units; 80 dialogues per reviewer",
+    "naturalness_noninferiority_margin": -0.5,
+    "naturalness_qwk_gate": 0.6,
+    "target_ac1_gate": 0.8,
+    "bootstrap_design": "crossed_pair_and_scenario_cluster_resampling"
+  }
+}

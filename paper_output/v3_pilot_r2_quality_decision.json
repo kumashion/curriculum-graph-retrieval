@@ -1,0 +1,47 @@
+{
+  "schema_version": 1,
+  "status": "rejected",
+  "experiment_id": "english_personalization_v3_pilot_r2",
+  "decided_at": "2026-07-11T19:22:53.9045428Z",
+  "decided_by": "project-development-review",
+  "config_path": "experiments/config-v3-pilot.yaml",
+  "config_sha256": "2b18d051bb9d58382c49e3b10624dc319aa57749906bb2ce228e243c1cddf0e1",
+  "pilot_validation_path": "results/v3-pilot-r2/pilot_validation.json",
+  "pilot_validation_sha256": "74627186b1f0b86d25f7ca2aba284d0462d1514bed242f82fe22d07f9a71ac34",
+  "run_record_manifest_sha256": "10c8246e85a1bea396daa1faceea96c08bf01aae04e6acbfad5dc675d18cbeab",
+  "dialogues_reviewed": 160,
+  "reasoning_text_reviewed": false,
+  "severity_definition": {
+    "material": "medium_or_high_content_defect",
+    "high": "clear prompt-quality blocker",
+    "medium": "noticeable target-driven or semantic defect"
+  },
+  "by_condition": {
+    "cefr_only": {
+      "total": 80,
+      "none": 70,
+      "low": 10,
+      "medium": 0,
+      "high": 0,
+      "material": 0
+    },
+    "graph_targets": {
+      "total": 80,
+      "none": 26,
+      "low": 21,
+      "medium": 26,
+      "high": 7,
+      "material": 33
+    }
+  },
+  "graph_targets_material_by_stratum": {
+    "A2_ordinary": {"material": 11, "total": 20},
+    "A2_prerequisite_gap": {"material": 10, "total": 20},
+    "B1_ordinary": {"material": 6, "total": 20},
+    "B1_prerequisite_gap": {"material": 6, "total": 20}
+  },
+  "machine_validation_passed": true,
+  "content_quality_passed": false,
+  "decision_reason": "Systematic target stuffing and target-created detours in 33 of 80 graph-target dialogues; no material defect in 80 controls.",
+  "evidence_role": "failed_pilot_development_only_not_paper_evidence"
+}

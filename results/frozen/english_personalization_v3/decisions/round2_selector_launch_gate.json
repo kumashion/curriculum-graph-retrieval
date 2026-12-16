@@ -1,0 +1,32 @@
+{
+  "schema_version": 1,
+  "status": "passed",
+  "experiment_id": "english_personalization_v3",
+  "git_revision": "84dabb1809bbd4d0e228d8d5917efa379c48dc96",
+  "config_sha256": "6c2619156a81be8b757db2e46e41337e7c935edf0f8b46e1cea5b3df60c86d12",
+  "gate": {
+    "schema_version": 1,
+    "status": "passed",
+    "review_round": 2,
+    "evidence_role": "confirmatory_independent_blinded_review",
+    "selector_summary_sha256": "b6c4195476125af7d3658ba70c0d0f573aed746ca627fd53d85ae6cdc74bbcc7",
+    "selector_final_manifest_sha256": "afa14e3d92d5c19031c3b3195ddaa7168aa0df3e481710049d2c8dadf06346e9",
+    "round2_completion_validation_sha256": "fb459da4fd29b560987eb1b5b0cc165d727cb12d9d5aa0111dad751066296ea1",
+    "round2_safety_queue_sha256": "6167e876e94eb30a3f8ec71bf38bb3e2bb608c66725cca10130603623111e0ac",
+    "round2_safety_confirmation_sha256": null,
+    "selector_inventory_sha256": "05d7d1407b2ea71055c00b4e93d4bfb9f8fe94b00c511c6730945708794bd653",
+    "rubric": {
+      "version": "round2-written-rubric-20260712",
+      "guide_sha256": "3fa6fa21079c712c68efb31babf0021182d1da6ceb2ae0744409e3d65f641a2b",
+      "preparer_source_sha256": "1b1cc297a5c16f7b38fb56c2598c7ec71020babbab1b31c4f6849e56fc602cce",
+      "round1_diagnostic_sha256": "e0e6cdc94b8f07ffbaa0cf1a8021e274d95bf913aec5f4f9820c9ed158cd13c0",
+      "attestation_required": true,
+      "interaction_required": false
+    },
+    "round2_source_sha256": {
+      "experiments/prepare_v3_selector_round2.py": "1b1cc297a5c16f7b38fb56c2598c7ec71020babbab1b31c4f6849e56fc602cce",
+      "experiments/analyze_v3_selector_round2.py": "df426aa96d0858089e083206ba322e5fff9882e197704da441dff3468c5645c7",
+      "experiments/run_v3_round2.py": "b8ce90be5c39c709d194bf375dd2315a4fa675c1823cbf6b51a2f82a11d6fd93"
+    }
+  }
+}

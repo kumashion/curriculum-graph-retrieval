@@ -1,0 +1,64 @@
+{
+  "schema_version": 1,
+  "status": "approved",
+  "content_quality_passed": true,
+  "experiment_id": "english_personalization_v3_pilot_r3",
+  "decided_at": "2026-07-11T20:45:52.4841541Z",
+  "approved_by": "project-development-review",
+  "config_path": "experiments/config-v3-pilot.yaml",
+  "config_sha256": "0ee6430ad5b1c84e5ae653259e0c76bab58b816eeb1ebd556a5144e3116ab82e",
+  "pilot_validation_path": "results/v3-pilot-r3/pilot_validation.json",
+  "pilot_validation_sha256": "b255175dbbf11b2ad63f071e8cf70e7309c16c350cf06d47ee24592542eced68",
+  "run_record_manifest_sha256": "f2fad439e0d72532281dd1e1333e47a516d837652ce8d02065ec3bd9d4604e96",
+  "rubric_path": "paper_output/V3_PILOT_QUALITY_RUBRIC.md",
+  "rubric_sha256": "7f8bf92226e82f54042f4ecce232dbccb48bafbb01ded0bd635bb4f3395f6b74",
+  "dialogues_reviewed": 160,
+  "reasoning_text_reviewed": false,
+  "by_condition": {
+    "cefr_only": {
+      "total": 80,
+      "none": 70,
+      "low": 10,
+      "medium": 0,
+      "high": 0,
+      "material": 0
+    },
+    "graph_targets": {
+      "total": 80,
+      "none": 46,
+      "low": 28,
+      "medium": 6,
+      "high": 0,
+      "material": 6
+    }
+  },
+  "graph_targets_material_by_profile": {
+    "V3_A2_OA": {"material": 0, "total": 10},
+    "V3_A2_OB": {"material": 2, "total": 10},
+    "V3_A2_SA": {"material": 1, "total": 10},
+    "V3_A2_SB": {"material": 0, "total": 10},
+    "V3_B1_OA": {"material": 0, "total": 10},
+    "V3_B1_OB": {"material": 2, "total": 10},
+    "V3_B1_SA": {"material": 0, "total": 10},
+    "V3_B1_SB": {"material": 1, "total": 10}
+  },
+  "material_files": [
+    "V3_A2_OB_asking_for_directions_graph_targets_0.json",
+    "V3_A2_OB_ordering_at_a_cafe_graph_targets_0.json",
+    "V3_A2_SA_attending_a_medical_appointment_graph_targets_0.json",
+    "V3_B1_OB_buying_or_returning_an_item_graph_targets_0.json",
+    "V3_B1_OB_ordering_at_a_cafe_graph_targets_0.json",
+    "V3_B1_SB_ordering_at_a_cafe_graph_targets_0.json"
+  ],
+  "machine_validation": {
+    "completed": 160,
+    "error_count": 0,
+    "accepted_exact_12_turn_rate": 1.0,
+    "truncation_gate_pass": true,
+    "response_model_count": 1,
+    "system_fingerprint_count": 1,
+    "duplicate_dialogue_count": 0
+  },
+  "decision_reason": "All predeclared r3 machine and content-quality thresholds passed: zero high defects, 6/80 target material defects, a 0.075 condition gap, and no profile/grammar stratum above 2/10.",
+  "evidence_role": "approved_pilot_development_only_not_paper_evidence"
+}

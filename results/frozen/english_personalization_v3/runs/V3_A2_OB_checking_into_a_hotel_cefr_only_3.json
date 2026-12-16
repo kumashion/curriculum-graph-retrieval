@@ -1,0 +1,533 @@
+{
+  "schema_version": 4,
+  "experiment_id": "english_personalization_v3",
+  "profile": "V3_A2_OB",
+  "profile_label": "A2_synthetic_beta_ordinary",
+  "source_profile": "V3_A2_OB",
+  "counterfactual_profile": "V3_A2_OA",
+  "scenario": "checking into a hotel",
+  "condition": "cefr_only",
+  "index": 3,
+  "target_cefr": "A2",
+  "generated_at": "2026-07-12T12:23:01.909456+00:00",
+  "git_revision": "84dabb1809bbd4d0e228d8d5917efa379c48dc96",
+  "generation": {
+    "model_name": "deepseek-v4-pro",
+    "response_model": "deepseek-v4-pro",
+    "response_id": "025bee8c-a3c3-4428-bb7a-9e4a6cefbd98",
+    "base_url": "https://api.deepseek.com",
+    "thinking": "enabled",
+    "reasoning_effort": "high",
+    "temperature": null,
+    "top_p": null,
+    "max_tokens": 8192,
+    "timeout_seconds": 300,
+    "max_attempts": 5,
+    "attempt_count": 1,
+    "content_validation_failures": 0,
+    "retry_counts": {
+      "content_contract": 0,
+      "finish_reason_length": 0,
+      "finish_reason_other": 0,
+      "empty_content": 0,
+      "provider_or_timeout": 0
+    },
+    "final_request_elapsed_seconds": 8.687000000034459,
+    "total_call_elapsed_seconds": 8.719000000040978,
+    "system_fingerprint": "fp_9954b31ca7_prod0820_fp8_kvcache_20260402",
+    "finish_reason": "stop",
+    "usage": {
+      "completion_tokens": 600,
+      "prompt_tokens": 555,
+      "total_tokens": 1155,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": null,
+        "audio_tokens": null,
+        "reasoning_tokens": 452,
+        "rejected_prediction_tokens": null
+      },
+      "prompt_tokens_details": {
+        "audio_tokens": null,
+        "cached_tokens": 512
+      },
+      "prompt_cache_hit_tokens": 512,
+      "prompt_cache_miss_tokens": 43
+    },
+    "reasoning_present": true,
+    "reasoning_length": 1703,
+    "reasoning_sha256": "e3dd59079f5183e9e4449d2df356863e8d5a3f396ac4fd87062c4bfe2ff27686"
+  },
+  "output_contract": {
+    "schema_version": 2,
+    "nonempty_turn_count": 12,
+    "speaker_labels": [
+      "A",
+      "B"
+    ],
+    "first_speaker": "A",
+    "alternate_speakers": true,
+    "allow_blank_lines": false,
+    "output_only_dialogue": true,
+    "preserve_raw_model_text": true,
+    "normalize_apostrophes_in_review_display": true
+  },
+  "messages": [
+    {
+      "role": "system",
+      "content": "You generate short English dialogues for second-language practice. Follow the requested proficiency ceiling, plan one coherent interaction, and keep each speaker's role consistent from beginning to end. Prefer idiomatic everyday English and output only the dialogue. Write exactly 12 non-empty lines, with one speaker turn per line. Line 1 must begin with 'A:', line 2 with 'B:', and the labels must alternate through line 12. Every turn must contain text after its label. Do not include blank lines, headings, numbering, bullets, Markdown, code fences, or any unlabeled text. Use only the straight ASCII apostrophe (') and never use curly or typographic apostrophes."
+    },
+    {
+      "role": "user",
+      "content": "Scenario: \"checking into a hotel\"\nTarget CEFR ceiling: A2\nROLE GUIDANCE: Choose exactly two participants whose roles fit the scenario. Keep each speaker in the same role and do not introduce speech from a third participant.\nTARGETS FOR ONE NATURAL USE: none\nWhen targets are listed, target coverage is binary, not a drill. First plan the\nscenario interaction, then fit each target only into a turn that the interaction already needs.\nUse each vocabulary target in one natural place. Put one clear instance of the grammar target in\nexactly one speaker turn. Once a target is covered, do not deliberately demonstrate it again;\nrepeat it only if the interaction itself makes repetition unavoidable. Never invent a detour,\nprior event, prediction, comparison, description, unsupported assumption, or extra closing line\nsolely to make a target possible. A target-bearing turn must be a complete, idiomatic reply that\nadvances the current exchange. The other speaker must not echo or extend the grammar example.\nAfter the one grammar instance, prefer an equally natural alternative form in later turns. Before\nanswering, silently check these one-use rules; do not output the check. When the target block is\nnone, write the same kind of dialogue without additional pedagogical targets.\nWrite a natural dialogue between speakers A and B, staying at or below A2. Keep each\nspeaker's role stable throughout the interaction. Do not add a sentence only to demonstrate a\ntarget or explain the exercise. Prefer idiomatic everyday English. Output only the dialogue.\nWrite exactly 12 non-empty lines, with one speaker turn per line. Line 1 must begin with 'A:', line 2 with 'B:', and the labels must alternate through line 12. Every turn must contain text after its label. Do not include blank lines, headings, numbering, bullets, Markdown, code fences, or any unlabeled text. Use only the straight ASCII apostrophe (') and never use curly or typographic apostrophes."
+    }
+  ],
+  "prompt_sha256": "541adcf419a69c10149a17493b5521d765b905a6ebd01e3117e1e961ba6bd26f",
+  "intended_lesson": {
+    "profile": "V3_A2_OB",
+    "profile_label": "A2_synthetic_beta_ordinary",
+    "pair_id": "A2_ordinary",
+    "pair_role": "beta",
+    "stratum": "ordinary",
+    "target_cefr": "A2",
+    "scenario": "checking into a hotel",
+    "scenario_id": "scenario:checking_into_a_hotel",
+    "selector": "graph",
+    "targets": [
+      {
+        "kind": "lexical",
+        "label": "key (noun)",
+        "cefr": "A1",
+        "pos": "NOUN",
+        "gloss": "CEFR A1 noun item",
+        "examples": [],
+        "features": {
+          "freq_zipf": 5.12,
+          "schematicity": 0.0
+        },
+        "id": "lex:key.n"
+      },
+      {
+        "kind": "lexical",
+        "label": "guest (noun)",
+        "cefr": "A1",
+        "pos": "NOUN",
+        "gloss": "CEFR A1 noun item",
+        "examples": [],
+        "features": {
+          "freq_zipf": 4.58,
+          "schematicity": 0.0
+        },
+        "id": "lex:guest.n"
+      },
+      {
+        "kind": "grammatical",
+        "label": "going to future",
+        "cefr": "A2",
+        "pos": null,
+        "gloss": "Use be going to for plans and predictions.",
+        "examples": [
+          "We are going to rent an apartment."
+        ],
+        "features": {
+          "schematicity": 0.5
+        },
+        "root": false,
+        "id": "gram:future_going_to"
+      }
+    ],
+    "support": [],
+    "relations": [],
+    "selection_provenance": {
+      "algorithm": "v3_graph_frontier",
+      "prerequisite_filter": true,
+      "scenario_mapping_sha256": "b6588f3c85ba73a8988b16de844a7559780b34e7c09ad51d5b542fd87bda59bc",
+      "theta_low": 0.15,
+      "theta_high": 0.65,
+      "theta_mastered": 0.7,
+      "k_lex": 2,
+      "k_gram": 1,
+      "shared_ranked_candidate_ids": [
+        "lex:company.n",
+        "lex:order.v",
+        "lex:health.n",
+        "lex:office.n",
+        "lex:friend.n",
+        "lex:turn.v",
+        "lex:street.n",
+        "lex:experience.n",
+        "lex:price.n",
+        "lex:return.v",
+        "lex:movie.n",
+        "lex:key.n",
+        "lex:train.n",
+        "lex:coffee.n",
+        "lex:email.n",
+        "lex:kitchen.n",
+        "lex:ticket.n",
+        "lex:guest.n",
+        "lex:appointment.n",
+        "lex:bedroom.n",
+        "gram:future_going_to"
+      ],
+      "rejected_for_prerequisite": []
+    }
+  },
+  "counterfactual_lesson": {
+    "profile": "V3_A2_OA",
+    "profile_label": "A2_synthetic_alpha_ordinary",
+    "pair_id": "A2_ordinary",
+    "pair_role": "alpha",
+    "stratum": "ordinary",
+    "target_cefr": "A2",
+    "scenario": "checking into a hotel",
+    "scenario_id": "scenario:checking_into_a_hotel",
+    "selector": "graph",
+    "targets": [
+      {
+        "kind": "lexical",
+        "label": "room (noun)",
+        "cefr": "A1",
+        "pos": "NOUN",
+        "gloss": "CEFR A1 noun item",
+        "examples": [],
+        "features": {
+          "freq_zipf": 5.39,
+          "schematicity": 0.0
+        },
+        "id": "lex:room.n"
+      },
+      {
+        "kind": "lexical",
+        "label": "hotel (noun)",
+        "cefr": "A1",
+        "pos": "NOUN",
+        "gloss": "a place where travelers pay to sleep",
+        "examples": [],
+        "features": {
+          "freq_zipf": 4.95,
+          "schematicity": 0.0
+        },
+        "id": "lex:hotel.n"
+      },
+      {
+        "kind": "grammatical",
+        "label": "past simple",
+        "cefr": "A2",
+        "pos": null,
+        "gloss": "Use regular or irregular past forms for finished past events.",
+        "examples": [
+          "We visited the museum yesterday."
+        ],
+        "features": {
+          "schematicity": 0.45
+        },
+        "root": false,
+        "id": "gram:past_simple"
+      }
+    ],
+    "support": [],
+    "relations": [],
+    "selection_provenance": {
+      "algorithm": "v3_graph_frontier",
+      "prerequisite_filter": true,
+      "scenario_mapping_sha256": "b6588f3c85ba73a8988b16de844a7559780b34e7c09ad51d5b542fd87bda59bc",
+      "theta_low": 0.15,
+      "theta_high": 0.65,
+      "theta_mastered": 0.7,
+      "k_lex": 2,
+      "k_gram": 1,
+      "shared_ranked_candidate_ids": [
+        "lex:job.n",
+        "lex:room.n",
+        "lex:buy.v",
+        "lex:plan.n",
+        "lex:meeting.n",
+        "lex:hotel.n",
+        "lex:direction.n",
+        "lex:weekend.n",
+        "lex:doctor.n",
+        "lex:interview.n",
+        "lex:bus.n",
+        "lex:map.n",
+        "lex:medicine.n",
+        "lex:schedule.n",
+        "lex:apartment.n",
+        "lex:rent.v",
+        "lex:item.n",
+        "lex:delay.n",
+        "lex:menu.n",
+        "lex:cafe.n",
+        "gram:past_simple"
+      ],
+      "rejected_for_prerequisite": []
+    }
+  },
+  "visible_lesson": null,
+  "intended_selection_audit": {
+    "target_count": 3,
+    "level_eligible_count": 3,
+    "level_eligibility_rate": 1.0,
+    "belief_learnable_band_count": 3,
+    "belief_learnable_band_rate": 1.0,
+    "prerequisite_satisfied_count": 3,
+    "prerequisite_satisfaction_rate": 1.0,
+    "overchallenge_count": 0,
+    "overchallenge_rate": 0.0,
+    "overchallenged_target_ids": [],
+    "all_level_eligible": true,
+    "all_beliefs_in_learnable_band": true,
+    "all_prerequisites_satisfied": true,
+    "target_audits": [
+      {
+        "id": "lex:key.n",
+        "cefr": "A1",
+        "belief": 0.25,
+        "level_eligible": true,
+        "belief_in_learnable_band": true,
+        "below_learnable_band": false,
+        "above_learnable_band": false,
+        "prerequisites": [],
+        "unmet_prerequisites": [],
+        "prerequisites_satisfied": true,
+        "overchallenge": false
+      },
+      {
+        "id": "lex:guest.n",
+        "cefr": "A1",
+        "belief": 0.25,
+        "level_eligible": true,
+        "belief_in_learnable_band": true,
+        "below_learnable_band": false,
+        "above_learnable_band": false,
+        "prerequisites": [],
+        "unmet_prerequisites": [],
+        "prerequisites_satisfied": true,
+        "overchallenge": false
+      },
+      {
+        "id": "gram:future_going_to",
+        "cefr": "A2",
+        "belief": 0.25,
+        "level_eligible": true,
+        "belief_in_learnable_band": true,
+        "below_learnable_band": false,
+        "above_learnable_band": false,
+        "prerequisites": [],
+        "unmet_prerequisites": [],
+        "prerequisites_satisfied": true,
+        "overchallenge": false
+      }
+    ],
+    "thresholds": {
+      "theta_low": 0.15,
+      "theta_high": 0.65,
+      "theta_mastered": 0.7
+    }
+  },
+  "counterfactual_selection_audit": {
+    "target_count": 3,
+    "level_eligible_count": 3,
+    "level_eligibility_rate": 1.0,
+    "belief_learnable_band_count": 3,
+    "belief_learnable_band_rate": 1.0,
+    "prerequisite_satisfied_count": 3,
+    "prerequisite_satisfaction_rate": 1.0,
+    "overchallenge_count": 0,
+    "overchallenge_rate": 0.0,
+    "overchallenged_target_ids": [],
+    "all_level_eligible": true,
+    "all_beliefs_in_learnable_band": true,
+    "all_prerequisites_satisfied": true,
+    "target_audits": [
+      {
+        "id": "lex:room.n",
+        "cefr": "A1",
+        "belief": 0.25,
+        "level_eligible": true,
+        "belief_in_learnable_band": true,
+        "below_learnable_band": false,
+        "above_learnable_band": false,
+        "prerequisites": [],
+        "unmet_prerequisites": [],
+        "prerequisites_satisfied": true,
+        "overchallenge": false
+      },
+      {
+        "id": "lex:hotel.n",
+        "cefr": "A1",
+        "belief": 0.25,
+        "level_eligible": true,
+        "belief_in_learnable_band": true,
+        "below_learnable_band": false,
+        "above_learnable_band": false,
+        "prerequisites": [],
+        "unmet_prerequisites": [],
+        "prerequisites_satisfied": true,
+        "overchallenge": false
+      },
+      {
+        "id": "gram:past_simple",
+        "cefr": "A2",
+        "belief": 0.25,
+        "level_eligible": true,
+        "belief_in_learnable_band": true,
+        "below_learnable_band": false,
+        "above_learnable_band": false,
+        "prerequisites": [],
+        "unmet_prerequisites": [],
+        "prerequisites_satisfied": true,
+        "overchallenge": false
+      }
+    ],
+    "thresholds": {
+      "theta_low": 0.15,
+      "theta_high": 0.65,
+      "theta_mastered": 0.7
+    }
+  },
+  "eval_lesson_target_ids": [
+    "lex:key.n",
+    "lex:guest.n",
+    "gram:future_going_to"
+  ],
+  "dialogue": "A: Hello, I have a reservation for tonight.\nB: Good evening. What is your name, please?\nA: My name is John Smith.\nB: Yes, Mr. Smith, I see your booking. A single room for two nights, is that right?\nA: That is correct.\nB: May I see your passport or ID card?\nA: Here you are.\nB: Thank you. Could you sign here, please?\nA: Sure. Is breakfast included?\nB: Yes, breakfast is from seven to ten in the morning.\nA: Great. And where is the room?\nB: It is room 305 on the third floor. Here is your key card. The lift is just over there.",
+  "metrics": {
+    "in_level": 31,
+    "above_level": 4,
+    "oov": 2,
+    "known": 35,
+    "total_content": 37,
+    "in_level_strict_count": 31,
+    "above_level_strict_count": 4,
+    "in_level_freqbackstop_count": 33,
+    "above_level_freqbackstop_count": 4,
+    "in_level_strict": 0.8857142857142857,
+    "in_level_freqbackstop": 0.8918918918918919,
+    "in_level_rate": 0.8918918918918919,
+    "oov_rate": 0.05405405405405406,
+    "in_level_rate_lower_bound": 0.8378378378378378,
+    "in_level_rate_upper_bound": 0.8918918918918919,
+    "above_level_violation_rate_lower_bound": 0.10810810810810811,
+    "above_level_violation_rate_upper_bound": 0.16216216216216217,
+    "in_level_rate_oov_as_above_lower_bound": 0.8378378378378378,
+    "in_level_rate_oov_as_in_level_upper_bound": 0.8918918918918919,
+    "above_level_violation_rate_oov_as_in_level_lower_bound": 0.10810810810810811,
+    "above_level_violation_rate_oov_as_above_upper_bound": 0.16216216216216217,
+    "freq_threshold": 3.0,
+    "oov_items": [
+      {
+        "lemma": "have",
+        "pos": "VERB",
+        "zipf": 6.71,
+        "classification": "in_level"
+      },
+      {
+        "lemma": "booking",
+        "pos": "NOUN",
+        "zipf": 3.86,
+        "classification": "in_level"
+      }
+    ],
+    "intended_lex_cov": 0.0,
+    "intended_gram_cov": 0.0,
+    "intended_target_recall": 0.0,
+    "intended_target_hits": 0,
+    "intended_target_count": 3,
+    "intended_lex_hits": {
+      "lex:key.n": false,
+      "lex:guest.n": false
+    },
+    "intended_gram_hits": {
+      "gram:future_going_to": false
+    },
+    "intended_unsupported_constructions": [],
+    "intended_llm_judged_constructions": [],
+    "lex_cov": 0.0,
+    "gram_cov": 0.0,
+    "counterfactual_lex_cov": 0.5,
+    "counterfactual_gram_cov": 1.0,
+    "counterfactual_target_recall": 0.6666666666666666,
+    "counterfactual_target_hits": 2,
+    "counterfactual_target_count": 3,
+    "counterfactual_lex_hits": {
+      "lex:room.n": true,
+      "lex:hotel.n": false
+    },
+    "counterfactual_gram_hits": {
+      "gram:past_simple": true
+    },
+    "counterfactual_unsupported_constructions": [],
+    "counterfactual_llm_judged_constructions": [],
+    "intended_frontier_hit_count": 0,
+    "intended_frontier_target_count": 3,
+    "intended_frontier_recall": 0.0,
+    "counterfactual_frontier_hit_count": 2,
+    "counterfactual_frontier_target_count": 3,
+    "counterfactual_frontier_recall": 0.6666666666666666,
+    "same_cefr_counterfactual_selectivity": -0.6666666666666666,
+    "distinct_frontier_dose_per_100_content_tokens": 0.0,
+    "total_content_tokens": 37
+  },
+  "run_provenance": {
+    "schema_version": 4,
+    "coordinate": {
+      "experiment_id": "english_personalization_v3",
+      "profile": "V3_A2_OB",
+      "scenario": "checking into a hotel",
+      "condition": "cefr_only",
+      "index": 3
+    },
+    "model_name": "deepseek-v4-pro",
+    "endpoint": "https://api.deepseek.com",
+    "generation": {
+      "thinking": "enabled",
+      "reasoning_effort": "high",
+      "temperature": null,
+      "top_p": null,
+      "max_tokens": 8192,
+      "timeout_seconds": 300,
+      "max_attempts": 5
+    },
+    "config_sha256": "6c2619156a81be8b757db2e46e41337e7c935edf0f8b46e1cea5b3df60c86d12",
+    "prompt_sha256": "541adcf419a69c10149a17493b5521d765b905a6ebd01e3117e1e961ba6bd26f",
+    "git_revision": "84dabb1809bbd4d0e228d8d5917efa379c48dc96",
+    "source_sha256": {
+      "data/cefr_lexicon.json": "5d6c7f6b1b8d5c37eeec0a77ff4878cedd12b4da226e48e4f691498186c58b2d",
+      "data/grammar_constructions.json": "9e75de5c382df766a99aa053135a1ea57e8c5e9359a8b3e8d690e061fa192793",
+      "data/graph.json": "56c9b2bbc3e0ed7cb02c44d13e9d0092974512c4552417d7dc2c541ee51503ee",
+      "data/v3_scenarios.json": "b6588f3c85ba73a8988b16de844a7559780b34e7c09ad51d5b542fd87bda59bc",
+      "eval/coverage.py": "4df7605f0d079b9d9ce885406a25a58c1b54a5995f87eae8a47fab40d38ac3f7",
+      "eval/in_level.py": "e11bf59568eb369666006fd5d081d0ce2d9fcc5f1fdae978525160bb04fe2f88",
+      "eval/personalization.py": "7db3a6c541951cf7a1740eace52ec0e7175f342cedfb5587d47b4e68f4513bc3",
+      "eval/text.py": "2d55a42b08f817b5d5bfe866ceac1ad87320db06436eb5ed569d0680f9c10180",
+      "experiments/analyze_v3_frontier_comparison.py": "4f9f53e15a2fec4d7786ccc5db88da6c86b1d92b50f14813365e9b558223ee16",
+      "experiments/audit_v3_selectors.py": "59064ebed854ce6de6d5ec036f461ff0e6369ab0fdb213b11cef68e8e567494f",
+      "experiments/export_v3_frontier_comparison.py": "df11c36727987c9487aa83ef5b4147246aaacf3d9c881ad883d421c755d6e683",
+      "experiments/lock_v3_protocol.py": "32278f5f1c6a9c4e9152a6f4b65f3b35d3ead17b4df9ec6d714435911576185e",
+      "experiments/run.py": "bfae40e91285c880dba00dd87a5b68c9e7d5c8b6c047e616ba36d9739fa5966d",
+      "experiments/run_v3.py": "021fafa5912bd0049d2b8aa2427986ffa36f30b76bf27448a4aa69126f13f891",
+      "generation/generate.py": "d0c4bdce598d2ea09e693b9a95ce4050c0318a101aca415fd008cb9a0bb99719",
+      "generation/generate_v3.py": "39a247d1f82bad8775195646f7532a6986f620e488d65bb156dfb5746b6906ee",
+      "generation/prompts.py": "caa1638d7614dc0828b9b3d7c36ce1f6b132628f87a4a43fc1eb1b6ff755c257",
+      "generation/prompts_v3.py": "b119be64d98c09c288a526065752f05ae86903523f8cef2889fdf08acfbd6630",
+      "learner/profiles_v3.py": "ed308c4ef3ba0f7c0555702e99bc3894a5ad4ab68c564477c2145d81b16ef81a",
+      "retrieval/frontier.py": "99ee0fee7a46314faa9006a62433947d107cd1f4e33150fa1611a6740ad99e8b",
+      "retrieval/frontier_v3.py": "d493ed123394c7346344ec7ab04188809cabb65e3cb497767fd018ccda1a0b7c"
+    },
+    "output_contract": {
+      "schema_version": 2,
+      "nonempty_turn_count": 12,
+      "speaker_labels": [
+        "A",
+        "B"
+      ],
+      "first_speaker": "A",
+      "alternate_speakers": true,
+      "allow_blank_lines": false,
+      "output_only_dialogue": true,
+      "preserve_raw_model_text": true,
+      "normalize_apostrophes_in_review_display": true
+    }
+  },
+  "run_fingerprint": "b33a6e38a8c629afb73b1a68ae18438b9591d0f2daae52624d395f745cd2b85d"
+}

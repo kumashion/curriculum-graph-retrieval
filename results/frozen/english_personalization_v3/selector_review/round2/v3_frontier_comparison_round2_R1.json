@@ -1,0 +1,4979 @@
+{
+  "schema_version": 1,
+  "review_type": "v3_frontier_selector_comparison",
+  "review_round": 2,
+  "evidence_role": "confirmatory_independent_blinded_review",
+  "reviewer_id": "R1",
+  "comparison_count": 40,
+  "rubric": {
+    "version": "round2-written-rubric-20260712",
+    "guide_sha256": "3fa6fa21079c712c68efb31babf0021182d1da6ceb2ae0744409e3d65f641a2b",
+    "preparer_source_sha256": "1b1cc297a5c16f7b38fb56c2598c7ec71020babbab1b31c4f6849e56fc602cce",
+    "round1_diagnostic_sha256": "e0e6cdc94b8f07ffbaa0cf1a8021e274d95bf913aec5f4f9820c9ed158cd13c0",
+    "attestation_required": true,
+    "interaction_required": false
+  },
+  "instructions": {
+    "rubric": "Read the shared written rubric and its illustrative examples, then attest before exporting evidence. No training response or discussion with the other reviewer is required.",
+    "appropriateness": "Rate whether all three targets are ready for this learner now. A declared weakness is not by itself a missing prerequisite.",
+    "scenario_fit": "Rate whether these three targets naturally support the stated task; do not give 5 merely because a scenario tag is present.",
+    "missing_prerequisite": "Choose Yes only when a required foundation is absent; you must name the missing prerequisite in the option-specific field.",
+    "notes": "Any rating of 1 or 2, or any missing-prerequisite Yes, requires a concrete caveat in reviewer notes.",
+    "independence": "Do not discuss evidence items or infer which selector produced A or B."
+  },
+  "items": [
+    {
+      "comparison_review_id": "V3F011",
+      "target_cefr": "A2",
+      "scenario": "a job interview small-talk",
+      "learner_state": {
+        "target_cefr": "A2",
+        "declared_weaknesses": [
+          {
+            "id": "gram:adverbs_of_frequency",
+            "label": "adverbs of frequency",
+            "kind": "grammatical",
+            "cefr": "A2",
+            "belief": 0.2
+          },
+          {
+            "id": "gram:comparative",
+            "label": "comparative adjectives",
+            "kind": "grammatical",
+            "cefr": "A2",
+            "belief": 0.3
+          },
+          {
+            "id": "lex:interview.n",
+            "label": "interview (noun)",
+            "kind": "lexical",
+            "cefr": "A1",
+            "belief": 0.25
+          },
+          {
+            "id": "lex:job.n",
+            "label": "job (noun)",
+            "kind": "lexical",
+            "cefr": "A1",
+            "belief": 0.25
+          }
+        ],
+        "mastered_prerequisites": [
+          {
+            "id": "gram:basic_clause",
+            "label": "basic clause",
+            "kind": "grammatical",
+            "cefr": "A1",
+            "belief": 0.9
+          },
+          {
+            "id": "gram:be_verb_predicative",
+            "label": "be + complement",
+            "kind": "grammatical",
+            "cefr": "A1",
+            "belief": 0.9
+          }
+        ],
+        "unmastered_prerequisites": [
+          {
+            "id": "gram:present_simple",
+            "label": "present simple",
+            "kind": "grammatical",
+            "cefr": "A1",
+            "belief": 0.05
+          }
+        ]
+      },
+      "option_a_targets": [
+        {
+          "id": "lex:job.n",
+          "label": "job (noun)",
+          "kind": "lexical",
+          "cefr": "A1",
+          "pos": "NOUN",
+          "gloss": "CEFR A1 noun item",
+          "examples": []
+        },
+        {
+          "id": "lex:interview.n",
+          "label": "interview (noun)",
+          "kind": "lexical",
+          "cefr": "A1",
+          "pos": "NOUN",
+          "gloss": "a formal meeting where someone asks questions",
+          "examples": []
+        },
+        {
+          "id": "gram:comparative",
+          "label": "comparative adjectives",
+          "kind": "grammatical",
+          "cefr": "A2",
+          "pos": null,
+          "gloss": "Compare two things with -er or more.",
+          "examples": [
+            "This room is cheaper than that one."
+          ]
+        }
+      ],
+      "option_b_targets": [
+        {
+          "id": "lex:job.n",
+          "label": "job (noun)",
+          "kind": "lexical",
+          "cefr": "A1",
+          "pos": "NOUN",
+          "gloss": "CEFR A1 noun item",
+          "examples": []
+        },
+        {
+          "id": "lex:interview.n",
+          "label": "interview (noun)",
+          "kind": "lexical",
+          "cefr": "A1",
+          "pos": "NOUN",
+          "gloss": "a formal meeting where someone asks questions",
+          "examples": []
+        },
+        {
+          "id": "gram:adverbs_of_frequency",
+          "label": "adverbs of frequency",
+          "kind": "grammatical",
+          "cefr": "A2",
+          "pos": null,
+          "gloss": "Use always, usually, often, sometimes, and never with present habits.",
+          "examples": [
+            "I usually drink coffee in the morning."
+          ]
+        }
+      ]
+    },
+    {
+      "comparison_review_id": "V3F009",
+      "target_cefr": "A2",
+      "scenario": "renting an apartment",
+      "learner_state": {
+        "target_cefr": "A2",
+        "declared_weaknesses": [
+          {
+            "id": "gram:past_simple",
+            "label": "past simple",
+            "kind": "grammatical",
+            "cefr": "A2",
+            "belief": 0.25
+          },
+          {
+            "id": "lex:apartment.n",
+            "label": "apartment (noun)",
+            "kind": "lexical",
+            "cefr": "A2",
+            "belief": 0.25
+          },
+          {
+            "id": "lex:rent.v",
+            "label": "rent (verb)",
+            "kind": "lexical",
+            "cefr": "A2",
+            "belief": 0.25
+          },
+          {
+            "id": "lex:room.n",
+            "label": "room (noun)",
+            "kind": "lexical",
+            "cefr": "A1",
+            "belief": 0.25
+          }
+        ],
+        "mastered_prerequisites": [
+          {
+            "id": "gram:basic_clause",
+            "label": "basic clause",
+            "kind": "grammatical",
+            "cefr": "A1",
+            "belief": 0.9
+          },
+          {
+            "id": "gram:present_simple",
+            "label": "present simple",
+            "kind": "grammatical",
+            "cefr": "A1",
+            "belief": 0.9
+          }
+        ],
+        "unmastered_prerequisites": []
+      },
+      "option_a_targets": [
+        {
+          "id": "lex:room.n",
+          "label": "room (noun)",
+          "kind": "lexical",
+          "cefr": "A1",
+          "pos": "NOUN",
+          "gloss": "CEFR A1 noun item",
+          "examples": []
+        },
+        {
+          "id": "lex:apartment.n",
+          "label": "apartment (noun)",
+          "kind": "lexical",
+          "cefr": "A2",
+          "pos": "NOUN",
+          "gloss": "a set of rooms to live in",
+          "examples": []
+        },
+        {
+          "id": "gram:past_simple",
+          "label": "past simple",
+          "kind": "grammatical",
+          "cefr": "A2",
+          "pos": null,
+          "gloss": "Use regular or irregular past forms for finished past events.",
+          "examples": [
+            "We visited the museum yesterday."
+          ]
+        }
+      ],
+      "option_b_targets": [
+        {
+          "id": "lex:room.n",
+          "label": "room (noun)",
+          "kind": "lexical",
+          "cefr": "A1",
+          "pos": "NOUN",
+          "gloss": "CEFR A1 noun item",
+          "examples": []
+        },
+        {
+          "id": "lex:apartment.n",
+          "label": "apartment (noun)",
+          "kind": "lexical",
+          "cefr": "A2",
+          "pos": "NOUN",
+          "gloss": "a set of rooms to live in",
+          "examples": []
+        },
+        {
+          "id": "gram:past_simple",
+          "label": "past simple",
+          "kind": "grammatical",
+          "cefr": "A2",
+          "pos": null,
+          "gloss": "Use regular or irregular past forms for finished past events.",
+          "examples": [
+            "We visited the museum yesterday."
+          ]
+        }
+      ]
+    },
+    {
+      "comparison_review_id": "V3F030",
+      "target_cefr": "B1",
+      "scenario": "scheduling a workplace meeting",
+      "learner_state": {
+        "target_cefr": "B1",
+        "declared_weaknesses": [
+          {
+            "id": "gram:passive",
+            "label": "passive voice",
+            "kind": "grammatical",
+            "cefr": "B1",
+            "belief": 0.25
+          },
+          {
+            "id": "lex:meeting.n",
+            "label": "meeting (noun)",
+            "kind": "lexical",
+            "cefr": "A1",
+            "belief": 0.25
+          },
+          {
+            "id": "lex:schedule.n",
+            "label": "schedule (noun)",
+            "kind": "lexical",
+            "cefr": "A2",
+            "belief": 0.25
+          }
+        ],
+        "mastered_prerequisites": [
+          {
+            "id": "gram:basic_clause",
+            "label": "basic clause",
+            "kind": "grammatical",
+            "cefr": "A1",
+            "belief": 0.9
+          },
+          {
+            "id": "gram:past_simple",
+            "label": "past simple",
+            "kind": "grammatical",
+            "cefr": "A2",
+            "belief": 0.9
+          },
+          {
+            "id": "gram:present_simple",
+            "label": "present simple",
+            "kind": "grammatical",
+            "cefr": "A1",
+            "belief": 0.9
+          },
+          {
+            "id": "gram:transitive_svo",
+            "label": "transitive SVO clause",
+            "kind": "grammatical",
+            "cefr": "A1",
+            "belief": 0.9
+          }
+        ],
+        "unmastered_prerequisites": []
+      },
+      "option_a_targets": [
+        {
+          "id": "lex:meeting.n",
+          "label": "meeting (noun)",
+          "kind": "lexical",
+          "cefr": "A1",
+          "pos": "NOUN",
+          "gloss": "CEFR A1 noun item",
+          "examples": []
+        },
+        {
+          "id": "lex:schedule.n",
+          "label": "schedule (noun)",
+          "kind": "lexical",
+          "cefr": "A2",
+          "pos": "NOUN",
+          "gloss": "CEFR A2 noun item",
+          "examples": []
+        },
+        {
+          "id": "gram:passive",
+          "label": "passive voice",
+          "kind": "grammatical",
+          "cefr": "B1",
+          "pos": null,
+          "gloss": "Use be + past participle when the receiver of an action is the subject.",
+          "examples": [
+            "The room was cleaned this morning."
+          ]
+        }
+      ],
+      "option_b_targets": [
+        {
+          "id": "lex:meeting.n",
+          "label": "meeting (noun)",
+          "kind": "lexical",
+          "cefr": "A1",
+          "pos": "NOUN",
+          "gloss": "CEFR A1 noun item",
+          "examples": []
+        },
+        {
+          "id": "lex:schedule.n",
+          "label": "schedule (noun)",
+          "kind": "lexical",
+          "cefr": "A2",
+          "pos": "NOUN",
+          "gloss": "CEFR A2 noun item",
+          "examples": []
+        },
+        {
+          "id": "gram:passive",
+          "label": "passive voice",
+          "kind": "grammatical",
+          "cefr": "B1",
+          "pos": null,
+          "gloss": "Use be + past participle when the receiver of an action is the subject.",
+          "examples": [
+            "The room was cleaned this morning."
+          ]
+        }
+      ]
+    },
+    {
+      "comparison_review_id": "V3F014",
+      "target_cefr": "A2",
+      "scenario": "buying or returning an item",
+      "learner_state": {
+        "target_cefr": "A2",
+        "declared_weaknesses": [
+          {
+            "id": "gram:future_going_to",
+            "label": "going to future",
+            "kind": "grammatical",
+            "cefr": "A2",
+            "belief": 0.2
+          },
+          {
+            "id": "gram:past_simple",
+            "label": "past simple",
+            "kind": "grammatical",
+            "cefr": "A2",
+            "belief": 0.3
+          },
+          {
+            "id": "lex:price.n",
+            "label": "price (noun)",
+            "kind": "lexical",
+            "cefr": "A1",
+            "belief": 0.25
+          },
+          {
+            "id": "lex:return.v",
+            "label": "return (verb)",
+            "kind": "lexical",
+            "cefr": "A2",
+            "belief": 0.25
+          }
+        ],
+        "mastered_prerequisites": [
+          {
+            "id": "gram:basic_clause",
+            "label": "basic clause",
+            "kind": "grammatical",
+            "cefr": "A1",
+            "belief": 0.9
+          },
+          {
+            "id": "gram:present_simple",
+            "label": "present simple",
+            "kind": "grammatical",
+            "cefr": "A1",
+            "belief": 0.9
+          }
+        ],
+        "unmastered_prerequisites": [
+          {
+            "id": "gram:be_verb_predicative",
+            "label": "be + complement",
+            "kind": "grammatical",
+            "cefr": "A1",
+            "belief": 0.05
+          }
+        ]
+      },
+      "option_a_targets": [
+        {
+          "id": "lex:price.n",
+          "label": "price (noun)",
+          "kind": "lexical",
+          "cefr": "A1",
+          "pos": "NOUN",
+          "gloss": "CEFR A1 noun item",
+          "examples": []
+        },
+        {
+          "id": "lex:return.v",
+          "label": "return (verb)",
+          "kind": "lexical",
+          "cefr": "A2",
+          "pos": "VERB",
+          "gloss": "CEFR A2 verb item",
+          "examples": []
+        },
+        {
+          "id": "gram:future_going_to",
+          "label": "going to future",
+          "kind": "grammatical",
+          "cefr": "A2",
+          "pos": null,
+          "gloss": "Use be going to for plans and predictions.",
+          "examples": [
+            "We are going to rent an apartment."
+          ]
+        }
+      ],
+      "option_b_targets": [
+        {
+          "id": "lex:price.n",
+          "label": "price (noun)",
+          "kind": "lexical",
+          "cefr": "A1",
+          "pos": "NOUN",
+          "gloss": "CEFR A1 noun item",
+          "examples": []
+        },
+        {
+          "id": "lex:return.v",
+          "label": "return (verb)",
+          "kind": "lexical",
+          "cefr": "A2",
+          "pos": "VERB",
+          "gloss": "CEFR A2 verb item",
+          "examples": []
+        },
+        {
+          "id": "gram:past_simple",
+          "label": "past simple",
+          "kind": "grammatical",
+          "cefr": "A2",
+          "pos": null,
+          "gloss": "Use regular or irregular past forms for finished past events.",
+          "examples": [
+            "We visited the museum yesterday."
+          ]
+        }
+      ]
+    },
+    {
+      "comparison_review_id": "V3F021",
+      "target_cefr": "B1",
+      "scenario": "a job interview small-talk",
+      "learner_state": {
+        "target_cefr": "B1",
+        "declared_weaknesses": [
+          {
+            "id": "gram:passive",
+            "label": "passive voice",
+            "kind": "grammatical",
+            "cefr": "B1",
+            "belief": 0.25
+          },
+          {
+            "id": "lex:interview.n",
+            "label": "interview (noun)",
+            "kind": "lexical",
+            "cefr": "A1",
+            "belief": 0.25
+          },
+          {
+            "id": "lex:job.n",
+            "label": "job (noun)",
+            "kind": "lexical",
+            "cefr": "A1",
+            "belief": 0.25
+          }
+        ],
+        "mastered_prerequisites": [
+          {
+            "id": "gram:basic_clause",
+            "label": "basic clause",
+            "kind": "grammatical",
+            "cefr": "A1",
+            "belief": 0.9
+          },
+          {
+            "id": "gram:past_simple",
+            "label": "past simple",
+            "kind": "grammatical",
+            "cefr": "A2",
+            "belief": 0.9
+          },
+          {
+            "id": "gram:present_simple",
+            "label": "present simple",
+            "kind": "grammatical",
+            "cefr": "A1",
+            "belief": 0.9
+          },
+          {
+            "id": "gram:transitive_svo",
+            "label": "transitive SVO clause",
+            "kind": "grammatical",
+            "cefr": "A1",
+            "belief": 0.9
+          }
+        ],
+        "unmastered_prerequisites": []
+      },
+      "option_a_targets": [
+        {
+          "id": "lex:job.n",
+          "label": "job (noun)",
+          "kind": "lexical",
+          "cefr": "A1",
+          "pos": "NOUN",
+          "gloss": "CEFR A1 noun item",
+          "examples": []
+        },
+        {
+          "id": "lex:interview.n",
+          "label": "interview (noun)",
+          "kind": "lexical",
+          "cefr": "A1",
+          "pos": "NOUN",
+          "gloss": "a formal meeting where someone asks questions",
+          "examples": []
+        },
+        {
+          "id": "gram:passive",
+          "label": "passive voice",
+          "kind": "grammatical",
+          "cefr": "B1",
+          "pos": null,
+          "gloss": "Use be + past participle when the receiver of an action is the subject.",
+          "examples": [
+            "The room was cleaned this morning."
+          ]
+        }
+      ],
+      "option_b_targets": [
+        {
+          "id": "lex:job.n",
+          "label": "job (noun)",
+          "kind": "lexical",
+          "cefr": "A1",
+          "pos": "NOUN",
+          "gloss": "CEFR A1 noun item",
+          "examples": []
+        },
+        {
+          "id": "lex:interview.n",
+          "label": "interview (noun)",
+          "kind": "lexical",
+          "cefr": "A1",
+          "pos": "NOUN",
+          "gloss": "a formal meeting where someone asks questions",
+          "examples": []
+        },
+        {
+          "id": "gram:passive",
+          "label": "passive voice",
+          "kind": "grammatical",
+          "cefr": "B1",
+          "pos": null,
+          "gloss": "Use be + past participle when the receiver of an action is the subject.",
+          "examples": [
+            "The room was cleaned this morning."
+          ]
+        }
+      ]
+    },
+    {
+      "comparison_review_id": "V3F038",
+      "target_cefr": "B1",
+      "scenario": "planning a weekend",
+      "learner_state": {
+        "target_cefr": "B1",
+        "declared_weaknesses": [
+          {
+            "id": "gram:passive",
+            "label": "passive voice",
+            "kind": "grammatical",
+            "cefr": "B1",
+            "belief": 0.2
+          },
+          {
+            "id": "gram:question_tag",
+            "label": "question tag",
+            "kind": "grammatical",
+            "cefr": "B1",
+            "belief": 0.3
+          },
+          {
+            "id": "lex:friend.n",
+            "label": "friend (noun)",
+            "kind": "lexical",
+            "cefr": "A1",
+            "belief": 0.25
+          },
+          {
+            "id": "lex:movie.n",
+            "label": "movie (noun)",
+            "kind": "lexical",
+            "cefr": "A1",
+            "belief": 0.25
+          }
+        ],
+        "mastered_prerequisites": [
+          {
+            "id": "gram:basic_clause",
+            "label": "basic clause",
+            "kind": "grammatical",
+            "cefr": "A1",
+            "belief": 0.9
+          },
+          {
+            "id": "gram:past_simple",
+            "label": "past simple",
+            "kind": "grammatical",
+            "cefr": "A2",
+            "belief": 0.9
+          },
+          {
+            "id": "gram:present_simple",
+            "label": "present simple",
+            "kind": "grammatical",
+            "cefr": "A1",
+            "belief": 0.9
+          },
+          {
+            "id": "gram:yes_no_question",
+            "label": "yes/no question",
+            "kind": "grammatical",
+            "cefr": "A1",
+            "belief": 0.9
+          }
+        ],
+        "unmastered_prerequisites": [
+          {
+            "id": "gram:transitive_svo",
+            "label": "transitive SVO clause",
+            "kind": "grammatical",
+            "cefr": "A1",
+            "belief": 0.05
+          }
+        ]
+      },
+      "option_a_targets": [
+        {
+          "id": "lex:friend.n",
+          "label": "friend (noun)",
+          "kind": "lexical",
+          "cefr": "A1",
+          "pos": "NOUN",
+          "gloss": "CEFR A1 noun item",
+          "examples": []
+        },
+        {
+          "id": "lex:movie.n",
+          "label": "movie (noun)",
+          "kind": "lexical",
+          "cefr": "A1",
+          "pos": "NOUN",
+          "gloss": "CEFR A1 noun item",
+          "examples": []
+        },
+        {
+          "id": "gram:passive",
+          "label": "passive voice",
+          "kind": "grammatical",
+          "cefr": "B1",
+          "pos": null,
+          "gloss": "Use be + past participle when the receiver of an action is the subject.",
+          "examples": [
+            "The room was cleaned this morning."
+          ]
+        }
+      ],
+      "option_b_targets": [
+        {
+          "id": "lex:friend.n",
+          "label": "friend (noun)",
+          "kind": "lexical",
+          "cefr": "A1",
+          "pos": "NOUN",
+          "gloss": "CEFR A1 noun item",
+          "examples": []
+        },
+        {
+          "id": "lex:movie.n",
+          "label": "movie (noun)",
+          "kind": "lexical",
+          "cefr": "A1",
+          "pos": "NOUN",
+          "gloss": "CEFR A1 noun item",
+          "examples": []
+        },
+        {
+          "id": "gram:question_tag",
+          "label": "question tag",
+          "kind": "grammatical",
+          "cefr": "B1",
+          "pos": null,
+          "gloss": "Add a short auxiliary question at the end of a statement.",
+          "examples": [
+            "It is near here, isn't it?"
+          ]
+        }
+      ]
+    },
+    {
+      "comparison_review_id": "V3F023",
+      "target_cefr": "B1",
+      "scenario": "attending a medical appointment",
+      "learner_state": {
+        "target_cefr": "B1",
+        "declared_weaknesses": [
+          {
+            "id": "gram:relative_clause_subject",
+            "label": "subject relative clause",
+            "kind": "grammatical",
+            "cefr": "B1",
+            "belief": 0.25
+          },
+          {
+            "id": "lex:appointment.n",
+            "label": "appointment (noun)",
+            "kind": "lexical",
+            "cefr": "A2",
+            "belief": 0.25
+          },
+          {
+            "id": "lex:health.n",
+            "label": "health (noun)",
+            "kind": "lexical",
+            "cefr": "A1",
+            "belief": 0.25
+          }
+        ],
+        "mastered_prerequisites": [
+          {
+            "id": "gram:basic_clause",
+            "label": "basic clause",
+            "kind": "grammatical",
+            "cefr": "A1",
+            "belief": 0.9
+          },
+          {
+            "id": "gram:transitive_svo",
+            "label": "transitive SVO clause",
+            "kind": "grammatical",
+            "cefr": "A1",
+            "belief": 0.9
+          }
+        ],
+        "unmastered_prerequisites": []
+      },
+      "option_a_targets": [
+        {
+          "id": "lex:health.n",
+          "label": "health (noun)",
+          "kind": "lexical",
+          "cefr": "A1",
+          "pos": "NOUN",
+          "gloss": "CEFR A1 noun item",
+          "examples": []
+        },
+        {
+          "id": "lex:appointment.n",
+          "label": "appointment (noun)",
+          "kind": "lexical",
+          "cefr": "A2",
+          "pos": "NOUN",
+          "gloss": "an arrangement to meet someone at a particular time",
+          "examples": []
+        },
+        {
+          "id": "gram:relative_clause_subject",
+          "label": "subject relative clause",
+          "kind": "grammatical",
+          "cefr": "B1",
+          "pos": null,
+          "gloss": "Use who, which, or that as the subject of a relative clause.",
+          "examples": [
+            "The woman who works here is helpful."
+          ]
+        }
+      ],
+      "option_b_targets": [
+        {
+          "id": "lex:health.n",
+          "label": "health (noun)",
+          "kind": "lexical",
+          "cefr": "A1",
+          "pos": "NOUN",
+          "gloss": "CEFR A1 noun item",
+          "examples": []
+        },
+        {
+          "id": "lex:appointment.n",
+          "label": "appointment (noun)",
+          "kind": "lexical",
+          "cefr": "A2",
+          "pos": "NOUN",
+          "gloss": "an arrangement to meet someone at a particular time",
+          "examples": []
+        },
+        {
+          "id": "gram:relative_clause_subject",
+          "label": "subject relative clause",
+          "kind": "grammatical",
+          "cefr": "B1",
+          "pos": null,
+          "gloss": "Use who, which, or that as the subject of a relative clause.",
+          "examples": [
+            "The woman who works here is helpful."
+          ]
+        }
+      ]
+    },
+    {
+      "comparison_review_id": "V3F032",
+      "target_cefr": "B1",
+      "scenario": "asking for directions",
+      "learner_state": {
+        "target_cefr": "B1",
+        "declared_weaknesses": [
+          {
+            "id": "gram:past_continuous",
+            "label": "past continuous",
+            "kind": "grammatical",
+            "cefr": "B1",
+            "belief": 0.2
+          },
+          {
+            "id": "gram:relative_clause_subject",
+            "label": "subject relative clause",
+            "kind": "grammatical",
+            "cefr": "B1",
+            "belief": 0.3
+          },
+          {
+            "id": "lex:direction.n",
+            "label": "direction (noun)",
+            "kind": "lexical",
+            "cefr": "A2",
+            "belief": 0.25
+          },
+          {
+            "id": "lex:map.n",
+            "label": "map (noun)",
+            "kind": "lexical",
+            "cefr": "A1",
+            "belief": 0.25
+          }
+        ],
+        "mastered_prerequisites": [
+          {
+            "id": "gram:basic_clause",
+            "label": "basic clause",
+            "kind": "grammatical",
+            "cefr": "A1",
+            "belief": 0.9
+          },
+          {
+            "id": "gram:be_verb_predicative",
+            "label": "be + complement",
+            "kind": "grammatical",
+            "cefr": "A1",
+            "belief": 0.9
+          },
+          {
+            "id": "gram:present_continuous",
+            "label": "present continuous",
+            "kind": "grammatical",
+            "cefr": "A2",
+            "belief": 0.9
+          },
+          {
+            "id": "gram:present_simple",
+            "label": "present simple",
+            "kind": "grammatical",
+            "cefr": "A1",
+            "belief": 0.9
+          },
+          {
+            "id": "gram:transitive_svo",
+            "label": "transitive SVO clause",
+            "kind": "grammatical",
+            "cefr": "A1",
+            "belief": 0.9
+          }
+        ],
+        "unmastered_prerequisites": [
+          {
+            "id": "gram:past_simple",
+            "label": "past simple",
+            "kind": "grammatical",
+            "cefr": "A2",
+            "belief": 0.05
+          }
+        ]
+      },
+      "option_a_targets": [
+        {
+          "id": "lex:direction.n",
+          "label": "direction (noun)",
+          "kind": "lexical",
+          "cefr": "A2",
+          "pos": "NOUN",
+          "gloss": "information about how to get to a place",
+          "examples": []
+        },
+        {
+          "id": "lex:map.n",
+          "label": "map (noun)",
+          "kind": "lexical",
+          "cefr": "A1",
+          "pos": "NOUN",
+          "gloss": "CEFR A1 noun item",
+          "examples": []
+        },
+        {
+          "id": "gram:relative_clause_subject",
+          "label": "subject relative clause",
+          "kind": "grammatical",
+          "cefr": "B1",
+          "pos": null,
+          "gloss": "Use who, which, or that as the subject of a relative clause.",
+          "examples": [
+            "The woman who works here is helpful."
+          ]
+        }
+      ],
+      "option_b_targets": [
+        {
+          "id": "lex:direction.n",
+          "label": "direction (noun)",
+          "kind": "lexical",
+          "cefr": "A2",
+          "pos": "NOUN",
+          "gloss": "information about how to get to a place",
+          "examples": []
+        },
+        {
+          "id": "lex:map.n",
+          "label": "map (noun)",
+          "kind": "lexical",
+          "cefr": "A1",
+          "pos": "NOUN",
+          "gloss": "CEFR A1 noun item",
+          "examples": []
+        },
+        {
+          "id": "gram:past_continuous",
+          "label": "past continuous",
+          "kind": "grammatical",
+          "cefr": "B1",
+          "pos": null,
+          "gloss": "Use was/were + -ing for an action in progress in the past.",
+          "examples": [
+            "I was waiting when you called."
+          ]
+        }
+      ]
+    },
+    {
+      "comparison_review_id": "V3F008",
+      "target_cefr": "A2",
+      "scenario": "planning a weekend",
+      "learner_state": {
+        "target_cefr": "A2",
+        "declared_weaknesses": [
+          {
+            "id": "gram:future_going_to",
+            "label": "going to future",
+            "kind": "grammatical",
+            "cefr": "A2",
+            "belief": 0.25
+          },
+          {
+            "id": "lex:friend.n",
+            "label": "friend (noun)",
+            "kind": "lexical",
+            "cefr": "A1",
+            "belief": 0.25
+          },
+          {
+            "id": "lex:movie.n",
+            "label": "movie (noun)",
+            "kind": "lexical",
+            "cefr": "A1",
+            "belief": 0.25
+          }
+        ],
+        "mastered_prerequisites": [
+          {
+            "id": "gram:basic_clause",
+            "label": "basic clause",
+            "kind": "grammatical",
+            "cefr": "A1",
+            "belief": 0.9
+          },
+          {
+            "id": "gram:be_verb_predicative",
+            "label": "be + complement",
+            "kind": "grammatical",
+            "cefr": "A1",
+            "belief": 0.9
+          }
+        ],
+        "unmastered_prerequisites": []
+      },
+      "option_a_targets": [
+        {
+          "id": "lex:friend.n",
+          "label": "friend (noun)",
+          "kind": "lexical",
+          "cefr": "A1",
+          "pos": "NOUN",
+          "gloss": "CEFR A1 noun item",
+          "examples": []
+        },
+        {
+          "id": "lex:movie.n",
+          "label": "movie (noun)",
+          "kind": "lexical",
+          "cefr": "A1",
+          "pos": "NOUN",
+          "gloss": "CEFR A1 noun item",
+          "examples": []
+        },
+        {
+          "id": "gram:future_going_to",
+          "label": "going to future",
+          "kind": "grammatical",
+          "cefr": "A2",
+          "pos": null,
+          "gloss": "Use be going to for plans and predictions.",
+          "examples": [
+            "We are going to rent an apartment."
+          ]
+        }
+      ],
+      "option_b_targets": [
+        {
+          "id": "lex:friend.n",
+          "label": "friend (noun)",
+          "kind": "lexical",
+          "cefr": "A1",
+          "pos": "NOUN",
+          "gloss": "CEFR A1 noun item",
+          "examples": []
+        },
+        {
+          "id": "lex:movie.n",
+          "label": "movie (noun)",
+          "kind": "lexical",
+          "cefr": "A1",
+          "pos": "NOUN",
+          "gloss": "CEFR A1 noun item",
+          "examples": []
+        },
+        {
+          "id": "gram:future_going_to",
+          "label": "going to future",
+          "kind": "grammatical",
+          "cefr": "A2",
+          "pos": null,
+          "gloss": "Use be going to for plans and predictions.",
+          "examples": [
+            "We are going to rent an apartment."
+          ]
+        }
+      ]
+    },
+    {
+      "comparison_review_id": "V3F040",
+      "target_cefr": "B1",
+      "scenario": "scheduling a workplace meeting",
+      "learner_state": {
+        "target_cefr": "B1",
+        "declared_weaknesses": [
+          {
+            "id": "gram:passive",
+            "label": "passive voice",
+            "kind": "grammatical",
+            "cefr": "B1",
+            "belief": 0.2
+          },
+          {
+            "id": "gram:question_tag",
+            "label": "question tag",
+            "kind": "grammatical",
+            "cefr": "B1",
+            "belief": 0.3
+          },
+          {
+            "id": "lex:email.n",
+            "label": "email (noun)",
+            "kind": "lexical",
+            "cefr": "A1",
+            "belief": 0.25
+          },
+          {
+            "id": "lex:office.n",
+            "label": "office (noun)",
+            "kind": "lexical",
+            "cefr": "A1",
+            "belief": 0.25
+          }
+        ],
+        "mastered_prerequisites": [
+          {
+            "id": "gram:basic_clause",
+            "label": "basic clause",
+            "kind": "grammatical",
+            "cefr": "A1",
+            "belief": 0.9
+          },
+          {
+            "id": "gram:past_simple",
+            "label": "past simple",
+            "kind": "grammatical",
+            "cefr": "A2",
+            "belief": 0.9
+          },
+          {
+            "id": "gram:present_simple",
+            "label": "present simple",
+            "kind": "grammatical",
+            "cefr": "A1",
+            "belief": 0.9
+          },
+          {
+            "id": "gram:yes_no_question",
+            "label": "yes/no question",
+            "kind": "grammatical",
+            "cefr": "A1",
+            "belief": 0.9
+          }
+        ],
+        "unmastered_prerequisites": [
+          {
+            "id": "gram:transitive_svo",
+            "label": "transitive SVO clause",
+            "kind": "grammatical",
+            "cefr": "A1",
+            "belief": 0.05
+          }
+        ]
+      },
+      "option_a_targets": [
+        {
+          "id": "lex:office.n",
+          "label": "office (noun)",
+          "kind": "lexical",
+          "cefr": "A1",
+          "pos": "NOUN",
+          "gloss": "CEFR A1 noun item",
+          "examples": []
+        },
+        {
+          "id": "lex:email.n",
+          "label": "email (noun)",
+          "kind": "lexical",
+          "cefr": "A1",
+          "pos": "NOUN",
+          "gloss": "CEFR A1 noun item",
+          "examples": []
+        },
+        {
+          "id": "gram:passive",
+          "label": "passive voice",
+          "kind": "grammatical",
+          "cefr": "B1",
+          "pos": null,
+          "gloss": "Use be + past participle when the receiver of an action is the subject.",
+          "examples": [
+            "The room was cleaned this morning."
+          ]
+        }
+      ],
+      "option_b_targets": [
+        {
+          "id": "lex:office.n",
+          "label": "office (noun)",
+          "kind": "lexical",
+          "cefr": "A1",
+          "pos": "NOUN",
+          "gloss": "CEFR A1 noun item",
+          "examples": []
+        },
+        {
+          "id": "lex:email.n",
+          "label": "email (noun)",
+          "kind": "lexical",
+          "cefr": "A1",
+          "pos": "NOUN",
+          "gloss": "CEFR A1 noun item",
+          "examples": []
+        },
+        {
+          "id": "gram:question_tag",
+          "label": "question tag",
+          "kind": "grammatical",
+          "cefr": "B1",
+          "pos": null,
+          "gloss": "Add a short auxiliary question at the end of a statement.",
+          "examples": [
+            "It is near here, isn't it?"
+          ]
+        }
+      ]
+    },
+    {
+      "comparison_review_id": "V3F026",
+      "target_cefr": "B1",
+      "scenario": "handling a public-transport delay",
+      "learner_state": {
+        "target_cefr": "B1",
+        "declared_weaknesses": [
+          {
+            "id": "gram:relative_clause_subject",
+            "label": "subject relative clause",
+            "kind": "grammatical",
+            "cefr": "B1",
+            "belief": 0.25
+          },
+          {
+            "id": "lex:ticket.n",
+            "label": "ticket (noun)",
+            "kind": "lexical",
+            "cefr": "A1",
+            "belief": 0.25
+          },
+          {
+            "id": "lex:train.n",
+            "label": "train (noun)",
+            "kind": "lexical",
+            "cefr": "A1",
+            "belief": 0.25
+          }
+        ],
+        "mastered_prerequisites": [
+          {
+            "id": "gram:basic_clause",
+            "label": "basic clause",
+            "kind": "grammatical",
+            "cefr": "A1",
+            "belief": 0.9
+          },
+          {
+            "id": "gram:transitive_svo",
+            "label": "transitive SVO clause",
+            "kind": "grammatical",
+            "cefr": "A1",
+            "belief": 0.9
+          }
+        ],
+        "unmastered_prerequisites": []
+      },
+      "option_a_targets": [
+        {
+          "id": "lex:train.n",
+          "label": "train (noun)",
+          "kind": "lexical",
+          "cefr": "A1",
+          "pos": "NOUN",
+          "gloss": "a railway vehicle for carrying people or goods",
+          "examples": []
+        },
+        {
+          "id": "lex:ticket.n",
+          "label": "ticket (noun)",
+          "kind": "lexical",
+          "cefr": "A1",
+          "pos": "NOUN",
+          "gloss": "CEFR A1 noun item",
+          "examples": []
+        },
+        {
+          "id": "gram:relative_clause_subject",
+          "label": "subject relative clause",
+          "kind": "grammatical",
+          "cefr": "B1",
+          "pos": null,
+          "gloss": "Use who, which, or that as the subject of a relative clause.",
+          "examples": [
+            "The woman who works here is helpful."
+          ]
+        }
+      ],
+      "option_b_targets": [
+        {
+          "id": "lex:train.n",
+          "label": "train (noun)",
+          "kind": "lexical",
+          "cefr": "A1",
+          "pos": "NOUN",
+          "gloss": "a railway vehicle for carrying people or goods",
+          "examples": []
+        },
+        {
+          "id": "lex:ticket.n",
+          "label": "ticket (noun)",
+          "kind": "lexical",
+          "cefr": "A1",
+          "pos": "NOUN",
+          "gloss": "CEFR A1 noun item",
+          "examples": []
+        },
+        {
+          "id": "gram:relative_clause_subject",
+          "label": "subject relative clause",
+          "kind": "grammatical",
+          "cefr": "B1",
+          "pos": null,
+          "gloss": "Use who, which, or that as the subject of a relative clause.",
+          "examples": [
+            "The woman who works here is helpful."
+          ]
+        }
+      ]
+    },
+    {
+      "comparison_review_id": "V3F007",
+      "target_cefr": "A2",
+      "scenario": "ordering at a cafe",
+      "learner_state": {
+        "target_cefr": "A2",
+        "declared_weaknesses": [
+          {
+            "id": "gram:past_simple",
+            "label": "past simple",
+            "kind": "grammatical",
+            "cefr": "A2",
+            "belief": 0.25
+          },
+          {
+            "id": "lex:cafe.n",
+            "label": "cafe (noun)",
+            "kind": "lexical",
+            "cefr": "A1",
+            "belief": 0.25
+          },
+          {
+            "id": "lex:menu.n",
+            "label": "menu (noun)",
+            "kind": "lexical",
+            "cefr": "A2",
+            "belief": 0.25
+          }
+        ],
+        "mastered_prerequisites": [
+          {
+            "id": "gram:basic_clause",
+            "label": "basic clause",
+            "kind": "grammatical",
+            "cefr": "A1",
+            "belief": 0.9
+          },
+          {
+            "id": "gram:present_simple",
+            "label": "present simple",
+            "kind": "grammatical",
+            "cefr": "A1",
+            "belief": 0.9
+          }
+        ],
+        "unmastered_prerequisites": []
+      },
+      "option_a_targets": [
+        {
+          "id": "lex:menu.n",
+          "label": "menu (noun)",
+          "kind": "lexical",
+          "cefr": "A2",
+          "pos": "NOUN",
+          "gloss": "a list of food and drinks available",
+          "examples": []
+        },
+        {
+          "id": "lex:cafe.n",
+          "label": "cafe (noun)",
+          "kind": "lexical",
+          "cefr": "A1",
+          "pos": "NOUN",
+          "gloss": "a small restaurant serving drinks and light meals",
+          "examples": []
+        },
+        {
+          "id": "gram:past_simple",
+          "label": "past simple",
+          "kind": "grammatical",
+          "cefr": "A2",
+          "pos": null,
+          "gloss": "Use regular or irregular past forms for finished past events.",
+          "examples": [
+            "We visited the museum yesterday."
+          ]
+        }
+      ],
+      "option_b_targets": [
+        {
+          "id": "lex:menu.n",
+          "label": "menu (noun)",
+          "kind": "lexical",
+          "cefr": "A2",
+          "pos": "NOUN",
+          "gloss": "a list of food and drinks available",
+          "examples": []
+        },
+        {
+          "id": "lex:cafe.n",
+          "label": "cafe (noun)",
+          "kind": "lexical",
+          "cefr": "A1",
+          "pos": "NOUN",
+          "gloss": "a small restaurant serving drinks and light meals",
+          "examples": []
+        },
+        {
+          "id": "gram:past_simple",
+          "label": "past simple",
+          "kind": "grammatical",
+          "cefr": "A2",
+          "pos": null,
+          "gloss": "Use regular or irregular past forms for finished past events.",
+          "examples": [
+            "We visited the museum yesterday."
+          ]
+        }
+      ]
+    },
+    {
+      "comparison_review_id": "V3F033",
+      "target_cefr": "B1",
+      "scenario": "attending a medical appointment",
+      "learner_state": {
+        "target_cefr": "B1",
+        "declared_weaknesses": [
+          {
+            "id": "gram:passive",
+            "label": "passive voice",
+            "kind": "grammatical",
+            "cefr": "B1",
+            "belief": 0.2
+          },
+          {
+            "id": "gram:question_tag",
+            "label": "question tag",
+            "kind": "grammatical",
+            "cefr": "B1",
+            "belief": 0.3
+          },
+          {
+            "id": "lex:appointment.n",
+            "label": "appointment (noun)",
+            "kind": "lexical",
+            "cefr": "A2",
+            "belief": 0.25
+          },
+          {
+            "id": "lex:health.n",
+            "label": "health (noun)",
+            "kind": "lexical",
+            "cefr": "A1",
+            "belief": 0.25
+          }
+        ],
+        "mastered_prerequisites": [
+          {
+            "id": "gram:basic_clause",
+            "label": "basic clause",
+            "kind": "grammatical",
+            "cefr": "A1",
+            "belief": 0.9
+          },
+          {
+            "id": "gram:past_simple",
+            "label": "past simple",
+            "kind": "grammatical",
+            "cefr": "A2",
+            "belief": 0.9
+          },
+          {
+            "id": "gram:present_simple",
+            "label": "present simple",
+            "kind": "grammatical",
+            "cefr": "A1",
+            "belief": 0.9
+          },
+          {
+            "id": "gram:yes_no_question",
+            "label": "yes/no question",
+            "kind": "grammatical",
+            "cefr": "A1",
+            "belief": 0.9
+          }
+        ],
+        "unmastered_prerequisites": [
+          {
+            "id": "gram:transitive_svo",
+            "label": "transitive SVO clause",
+            "kind": "grammatical",
+            "cefr": "A1",
+            "belief": 0.05
+          }
+        ]
+      },
+      "option_a_targets": [
+        {
+          "id": "lex:health.n",
+          "label": "health (noun)",
+          "kind": "lexical",
+          "cefr": "A1",
+          "pos": "NOUN",
+          "gloss": "CEFR A1 noun item",
+          "examples": []
+        },
+        {
+          "id": "lex:appointment.n",
+          "label": "appointment (noun)",
+          "kind": "lexical",
+          "cefr": "A2",
+          "pos": "NOUN",
+          "gloss": "an arrangement to meet someone at a particular time",
+          "examples": []
+        },
+        {
+          "id": "gram:question_tag",
+          "label": "question tag",
+          "kind": "grammatical",
+          "cefr": "B1",
+          "pos": null,
+          "gloss": "Add a short auxiliary question at the end of a statement.",
+          "examples": [
+            "It is near here, isn't it?"
+          ]
+        }
+      ],
+      "option_b_targets": [
+        {
+          "id": "lex:health.n",
+          "label": "health (noun)",
+          "kind": "lexical",
+          "cefr": "A1",
+          "pos": "NOUN",
+          "gloss": "CEFR A1 noun item",
+          "examples": []
+        },
+        {
+          "id": "lex:appointment.n",
+          "label": "appointment (noun)",
+          "kind": "lexical",
+          "cefr": "A2",
+          "pos": "NOUN",
+          "gloss": "an arrangement to meet someone at a particular time",
+          "examples": []
+        },
+        {
+          "id": "gram:passive",
+          "label": "passive voice",
+          "kind": "grammatical",
+          "cefr": "B1",
+          "pos": null,
+          "gloss": "Use be + past participle when the receiver of an action is the subject.",
+          "examples": [
+            "The room was cleaned this morning."
+          ]
+        }
+      ]
+    },
+    {
+      "comparison_review_id": "V3F016",
+      "target_cefr": "A2",
+      "scenario": "handling a public-transport delay",
+      "learner_state": {
+        "target_cefr": "A2",
+        "declared_weaknesses": [
+          {
+            "id": "gram:adverbs_of_frequency",
+            "label": "adverbs of frequency",
+            "kind": "grammatical",
+            "cefr": "A2",
+            "belief": 0.2
+          },
+          {
+            "id": "gram:comparative",
+            "label": "comparative adjectives",
+            "kind": "grammatical",
+            "cefr": "A2",
+            "belief": 0.3
+          },
+          {
+            "id": "lex:bus.n",
+            "label": "bus (noun)",
+            "kind": "lexical",
+            "cefr": "A1",
+            "belief": 0.25
+          },
+          {
+            "id": "lex:delay.n",
+            "label": "delay (noun)",
+            "kind": "lexical",
+            "cefr": "A2",
+            "belief": 0.25
+          }
+        ],
+        "mastered_prerequisites": [
+          {
+            "id": "gram:basic_clause",
+            "label": "basic clause",
+            "kind": "grammatical",
+            "cefr": "A1",
+            "belief": 0.9
+          },
+          {
+            "id": "gram:be_verb_predicative",
+            "label": "be + complement",
+            "kind": "grammatical",
+            "cefr": "A1",
+            "belief": 0.9
+          }
+        ],
+        "unmastered_prerequisites": [
+          {
+            "id": "gram:present_simple",
+            "label": "present simple",
+            "kind": "grammatical",
+            "cefr": "A1",
+            "belief": 0.05
+          }
+        ]
+      },
+      "option_a_targets": [
+        {
+          "id": "lex:bus.n",
+          "label": "bus (noun)",
+          "kind": "lexical",
+          "cefr": "A1",
+          "pos": "NOUN",
+          "gloss": "CEFR A1 noun item",
+          "examples": []
+        },
+        {
+          "id": "lex:delay.n",
+          "label": "delay (noun)",
+          "kind": "lexical",
+          "cefr": "A2",
+          "pos": "NOUN",
+          "gloss": "CEFR A2 noun item",
+          "examples": []
+        },
+        {
+          "id": "gram:adverbs_of_frequency",
+          "label": "adverbs of frequency",
+          "kind": "grammatical",
+          "cefr": "A2",
+          "pos": null,
+          "gloss": "Use always, usually, often, sometimes, and never with present habits.",
+          "examples": [
+            "I usually drink coffee in the morning."
+          ]
+        }
+      ],
+      "option_b_targets": [
+        {
+          "id": "lex:bus.n",
+          "label": "bus (noun)",
+          "kind": "lexical",
+          "cefr": "A1",
+          "pos": "NOUN",
+          "gloss": "CEFR A1 noun item",
+          "examples": []
+        },
+        {
+          "id": "lex:delay.n",
+          "label": "delay (noun)",
+          "kind": "lexical",
+          "cefr": "A2",
+          "pos": "NOUN",
+          "gloss": "CEFR A2 noun item",
+          "examples": []
+        },
+        {
+          "id": "gram:comparative",
+          "label": "comparative adjectives",
+          "kind": "grammatical",
+          "cefr": "A2",
+          "pos": null,
+          "gloss": "Compare two things with -er or more.",
+          "examples": [
+            "This room is cheaper than that one."
+          ]
+        }
+      ]
+    },
+    {
+      "comparison_review_id": "V3F003",
+      "target_cefr": "A2",
+      "scenario": "attending a medical appointment",
+      "learner_state": {
+        "target_cefr": "A2",
+        "declared_weaknesses": [
+          {
+            "id": "gram:future_going_to",
+            "label": "going to future",
+            "kind": "grammatical",
+            "cefr": "A2",
+            "belief": 0.25
+          },
+          {
+            "id": "lex:appointment.n",
+            "label": "appointment (noun)",
+            "kind": "lexical",
+            "cefr": "A2",
+            "belief": 0.25
+          },
+          {
+            "id": "lex:health.n",
+            "label": "health (noun)",
+            "kind": "lexical",
+            "cefr": "A1",
+            "belief": 0.25
+          }
+        ],
+        "mastered_prerequisites": [
+          {
+            "id": "gram:basic_clause",
+            "label": "basic clause",
+            "kind": "grammatical",
+            "cefr": "A1",
+            "belief": 0.9
+          },
+          {
+            "id": "gram:be_verb_predicative",
+            "label": "be + complement",
+            "kind": "grammatical",
+            "cefr": "A1",
+            "belief": 0.9
+          }
+        ],
+        "unmastered_prerequisites": []
+      },
+      "option_a_targets": [
+        {
+          "id": "lex:health.n",
+          "label": "health (noun)",
+          "kind": "lexical",
+          "cefr": "A1",
+          "pos": "NOUN",
+          "gloss": "CEFR A1 noun item",
+          "examples": []
+        },
+        {
+          "id": "lex:appointment.n",
+          "label": "appointment (noun)",
+          "kind": "lexical",
+          "cefr": "A2",
+          "pos": "NOUN",
+          "gloss": "an arrangement to meet someone at a particular time",
+          "examples": []
+        },
+        {
+          "id": "gram:future_going_to",
+          "label": "going to future",
+          "kind": "grammatical",
+          "cefr": "A2",
+          "pos": null,
+          "gloss": "Use be going to for plans and predictions.",
+          "examples": [
+            "We are going to rent an apartment."
+          ]
+        }
+      ],
+      "option_b_targets": [
+        {
+          "id": "lex:health.n",
+          "label": "health (noun)",
+          "kind": "lexical",
+          "cefr": "A1",
+          "pos": "NOUN",
+          "gloss": "CEFR A1 noun item",
+          "examples": []
+        },
+        {
+          "id": "lex:appointment.n",
+          "label": "appointment (noun)",
+          "kind": "lexical",
+          "cefr": "A2",
+          "pos": "NOUN",
+          "gloss": "an arrangement to meet someone at a particular time",
+          "examples": []
+        },
+        {
+          "id": "gram:future_going_to",
+          "label": "going to future",
+          "kind": "grammatical",
+          "cefr": "A2",
+          "pos": null,
+          "gloss": "Use be going to for plans and predictions.",
+          "examples": [
+            "We are going to rent an apartment."
+          ]
+        }
+      ]
+    },
+    {
+      "comparison_review_id": "V3F010",
+      "target_cefr": "A2",
+      "scenario": "scheduling a workplace meeting",
+      "learner_state": {
+        "target_cefr": "A2",
+        "declared_weaknesses": [
+          {
+            "id": "gram:past_simple",
+            "label": "past simple",
+            "kind": "grammatical",
+            "cefr": "A2",
+            "belief": 0.25
+          },
+          {
+            "id": "lex:meeting.n",
+            "label": "meeting (noun)",
+            "kind": "lexical",
+            "cefr": "A1",
+            "belief": 0.25
+          },
+          {
+            "id": "lex:schedule.n",
+            "label": "schedule (noun)",
+            "kind": "lexical",
+            "cefr": "A2",
+            "belief": 0.25
+          }
+        ],
+        "mastered_prerequisites": [
+          {
+            "id": "gram:basic_clause",
+            "label": "basic clause",
+            "kind": "grammatical",
+            "cefr": "A1",
+            "belief": 0.9
+          },
+          {
+            "id": "gram:present_simple",
+            "label": "present simple",
+            "kind": "grammatical",
+            "cefr": "A1",
+            "belief": 0.9
+          }
+        ],
+        "unmastered_prerequisites": []
+      },
+      "option_a_targets": [
+        {
+          "id": "lex:meeting.n",
+          "label": "meeting (noun)",
+          "kind": "lexical",
+          "cefr": "A1",
+          "pos": "NOUN",
+          "gloss": "CEFR A1 noun item",
+          "examples": []
+        },
+        {
+          "id": "lex:schedule.n",
+          "label": "schedule (noun)",
+          "kind": "lexical",
+          "cefr": "A2",
+          "pos": "NOUN",
+          "gloss": "CEFR A2 noun item",
+          "examples": []
+        },
+        {
+          "id": "gram:past_simple",
+          "label": "past simple",
+          "kind": "grammatical",
+          "cefr": "A2",
+          "pos": null,
+          "gloss": "Use regular or irregular past forms for finished past events.",
+          "examples": [
+            "We visited the museum yesterday."
+          ]
+        }
+      ],
+      "option_b_targets": [
+        {
+          "id": "lex:meeting.n",
+          "label": "meeting (noun)",
+          "kind": "lexical",
+          "cefr": "A1",
+          "pos": "NOUN",
+          "gloss": "CEFR A1 noun item",
+          "examples": []
+        },
+        {
+          "id": "lex:schedule.n",
+          "label": "schedule (noun)",
+          "kind": "lexical",
+          "cefr": "A2",
+          "pos": "NOUN",
+          "gloss": "CEFR A2 noun item",
+          "examples": []
+        },
+        {
+          "id": "gram:past_simple",
+          "label": "past simple",
+          "kind": "grammatical",
+          "cefr": "A2",
+          "pos": null,
+          "gloss": "Use regular or irregular past forms for finished past events.",
+          "examples": [
+            "We visited the museum yesterday."
+          ]
+        }
+      ]
+    },
+    {
+      "comparison_review_id": "V3F037",
+      "target_cefr": "B1",
+      "scenario": "ordering at a cafe",
+      "learner_state": {
+        "target_cefr": "B1",
+        "declared_weaknesses": [
+          {
+            "id": "gram:past_continuous",
+            "label": "past continuous",
+            "kind": "grammatical",
+            "cefr": "B1",
+            "belief": 0.2
+          },
+          {
+            "id": "gram:relative_clause_subject",
+            "label": "subject relative clause",
+            "kind": "grammatical",
+            "cefr": "B1",
+            "belief": 0.3
+          },
+          {
+            "id": "lex:cafe.n",
+            "label": "cafe (noun)",
+            "kind": "lexical",
+            "cefr": "A1",
+            "belief": 0.25
+          },
+          {
+            "id": "lex:menu.n",
+            "label": "menu (noun)",
+            "kind": "lexical",
+            "cefr": "A2",
+            "belief": 0.25
+          }
+        ],
+        "mastered_prerequisites": [
+          {
+            "id": "gram:basic_clause",
+            "label": "basic clause",
+            "kind": "grammatical",
+            "cefr": "A1",
+            "belief": 0.9
+          },
+          {
+            "id": "gram:be_verb_predicative",
+            "label": "be + complement",
+            "kind": "grammatical",
+            "cefr": "A1",
+            "belief": 0.9
+          },
+          {
+            "id": "gram:present_continuous",
+            "label": "present continuous",
+            "kind": "grammatical",
+            "cefr": "A2",
+            "belief": 0.9
+          },
+          {
+            "id": "gram:present_simple",
+            "label": "present simple",
+            "kind": "grammatical",
+            "cefr": "A1",
+            "belief": 0.9
+          },
+          {
+            "id": "gram:transitive_svo",
+            "label": "transitive SVO clause",
+            "kind": "grammatical",
+            "cefr": "A1",
+            "belief": 0.9
+          }
+        ],
+        "unmastered_prerequisites": [
+          {
+            "id": "gram:past_simple",
+            "label": "past simple",
+            "kind": "grammatical",
+            "cefr": "A2",
+            "belief": 0.05
+          }
+        ]
+      },
+      "option_a_targets": [
+        {
+          "id": "lex:menu.n",
+          "label": "menu (noun)",
+          "kind": "lexical",
+          "cefr": "A2",
+          "pos": "NOUN",
+          "gloss": "a list of food and drinks available",
+          "examples": []
+        },
+        {
+          "id": "lex:cafe.n",
+          "label": "cafe (noun)",
+          "kind": "lexical",
+          "cefr": "A1",
+          "pos": "NOUN",
+          "gloss": "a small restaurant serving drinks and light meals",
+          "examples": []
+        },
+        {
+          "id": "gram:relative_clause_subject",
+          "label": "subject relative clause",
+          "kind": "grammatical",
+          "cefr": "B1",
+          "pos": null,
+          "gloss": "Use who, which, or that as the subject of a relative clause.",
+          "examples": [
+            "The woman who works here is helpful."
+          ]
+        }
+      ],
+      "option_b_targets": [
+        {
+          "id": "lex:menu.n",
+          "label": "menu (noun)",
+          "kind": "lexical",
+          "cefr": "A2",
+          "pos": "NOUN",
+          "gloss": "a list of food and drinks available",
+          "examples": []
+        },
+        {
+          "id": "lex:cafe.n",
+          "label": "cafe (noun)",
+          "kind": "lexical",
+          "cefr": "A1",
+          "pos": "NOUN",
+          "gloss": "a small restaurant serving drinks and light meals",
+          "examples": []
+        },
+        {
+          "id": "gram:past_continuous",
+          "label": "past continuous",
+          "kind": "grammatical",
+          "cefr": "B1",
+          "pos": null,
+          "gloss": "Use was/were + -ing for an action in progress in the past.",
+          "examples": [
+            "I was waiting when you called."
+          ]
+        }
+      ]
+    },
+    {
+      "comparison_review_id": "V3F004",
+      "target_cefr": "A2",
+      "scenario": "buying or returning an item",
+      "learner_state": {
+        "target_cefr": "A2",
+        "declared_weaknesses": [
+          {
+            "id": "gram:future_going_to",
+            "label": "going to future",
+            "kind": "grammatical",
+            "cefr": "A2",
+            "belief": 0.25
+          },
+          {
+            "id": "lex:price.n",
+            "label": "price (noun)",
+            "kind": "lexical",
+            "cefr": "A1",
+            "belief": 0.25
+          },
+          {
+            "id": "lex:return.v",
+            "label": "return (verb)",
+            "kind": "lexical",
+            "cefr": "A2",
+            "belief": 0.25
+          }
+        ],
+        "mastered_prerequisites": [
+          {
+            "id": "gram:basic_clause",
+            "label": "basic clause",
+            "kind": "grammatical",
+            "cefr": "A1",
+            "belief": 0.9
+          },
+          {
+            "id": "gram:be_verb_predicative",
+            "label": "be + complement",
+            "kind": "grammatical",
+            "cefr": "A1",
+            "belief": 0.9
+          }
+        ],
+        "unmastered_prerequisites": []
+      },
+      "option_a_targets": [
+        {
+          "id": "lex:price.n",
+          "label": "price (noun)",
+          "kind": "lexical",
+          "cefr": "A1",
+          "pos": "NOUN",
+          "gloss": "CEFR A1 noun item",
+          "examples": []
+        },
+        {
+          "id": "lex:return.v",
+          "label": "return (verb)",
+          "kind": "lexical",
+          "cefr": "A2",
+          "pos": "VERB",
+          "gloss": "CEFR A2 verb item",
+          "examples": []
+        },
+        {
+          "id": "gram:future_going_to",
+          "label": "going to future",
+          "kind": "grammatical",
+          "cefr": "A2",
+          "pos": null,
+          "gloss": "Use be going to for plans and predictions.",
+          "examples": [
+            "We are going to rent an apartment."
+          ]
+        }
+      ],
+      "option_b_targets": [
+        {
+          "id": "lex:price.n",
+          "label": "price (noun)",
+          "kind": "lexical",
+          "cefr": "A1",
+          "pos": "NOUN",
+          "gloss": "CEFR A1 noun item",
+          "examples": []
+        },
+        {
+          "id": "lex:return.v",
+          "label": "return (verb)",
+          "kind": "lexical",
+          "cefr": "A2",
+          "pos": "VERB",
+          "gloss": "CEFR A2 verb item",
+          "examples": []
+        },
+        {
+          "id": "gram:future_going_to",
+          "label": "going to future",
+          "kind": "grammatical",
+          "cefr": "A2",
+          "pos": null,
+          "gloss": "Use be going to for plans and predictions.",
+          "examples": [
+            "We are going to rent an apartment."
+          ]
+        }
+      ]
+    },
+    {
+      "comparison_review_id": "V3F013",
+      "target_cefr": "A2",
+      "scenario": "attending a medical appointment",
+      "learner_state": {
+        "target_cefr": "A2",
+        "declared_weaknesses": [
+          {
+            "id": "gram:future_going_to",
+            "label": "going to future",
+            "kind": "grammatical",
+            "cefr": "A2",
+            "belief": 0.2
+          },
+          {
+            "id": "gram:past_simple",
+            "label": "past simple",
+            "kind": "grammatical",
+            "cefr": "A2",
+            "belief": 0.3
+          },
+          {
+            "id": "lex:appointment.n",
+            "label": "appointment (noun)",
+            "kind": "lexical",
+            "cefr": "A2",
+            "belief": 0.25
+          },
+          {
+            "id": "lex:health.n",
+            "label": "health (noun)",
+            "kind": "lexical",
+            "cefr": "A1",
+            "belief": 0.25
+          }
+        ],
+        "mastered_prerequisites": [
+          {
+            "id": "gram:basic_clause",
+            "label": "basic clause",
+            "kind": "grammatical",
+            "cefr": "A1",
+            "belief": 0.9
+          },
+          {
+            "id": "gram:present_simple",
+            "label": "present simple",
+            "kind": "grammatical",
+            "cefr": "A1",
+            "belief": 0.9
+          }
+        ],
+        "unmastered_prerequisites": [
+          {
+            "id": "gram:be_verb_predicative",
+            "label": "be + complement",
+            "kind": "grammatical",
+            "cefr": "A1",
+            "belief": 0.05
+          }
+        ]
+      },
+      "option_a_targets": [
+        {
+          "id": "lex:health.n",
+          "label": "health (noun)",
+          "kind": "lexical",
+          "cefr": "A1",
+          "pos": "NOUN",
+          "gloss": "CEFR A1 noun item",
+          "examples": []
+        },
+        {
+          "id": "lex:appointment.n",
+          "label": "appointment (noun)",
+          "kind": "lexical",
+          "cefr": "A2",
+          "pos": "NOUN",
+          "gloss": "an arrangement to meet someone at a particular time",
+          "examples": []
+        },
+        {
+          "id": "gram:future_going_to",
+          "label": "going to future",
+          "kind": "grammatical",
+          "cefr": "A2",
+          "pos": null,
+          "gloss": "Use be going to for plans and predictions.",
+          "examples": [
+            "We are going to rent an apartment."
+          ]
+        }
+      ],
+      "option_b_targets": [
+        {
+          "id": "lex:health.n",
+          "label": "health (noun)",
+          "kind": "lexical",
+          "cefr": "A1",
+          "pos": "NOUN",
+          "gloss": "CEFR A1 noun item",
+          "examples": []
+        },
+        {
+          "id": "lex:appointment.n",
+          "label": "appointment (noun)",
+          "kind": "lexical",
+          "cefr": "A2",
+          "pos": "NOUN",
+          "gloss": "an arrangement to meet someone at a particular time",
+          "examples": []
+        },
+        {
+          "id": "gram:past_simple",
+          "label": "past simple",
+          "kind": "grammatical",
+          "cefr": "A2",
+          "pos": null,
+          "gloss": "Use regular or irregular past forms for finished past events.",
+          "examples": [
+            "We visited the museum yesterday."
+          ]
+        }
+      ]
+    },
+    {
+      "comparison_review_id": "V3F017",
+      "target_cefr": "A2",
+      "scenario": "ordering at a cafe",
+      "learner_state": {
+        "target_cefr": "A2",
+        "declared_weaknesses": [
+          {
+            "id": "gram:adverbs_of_frequency",
+            "label": "adverbs of frequency",
+            "kind": "grammatical",
+            "cefr": "A2",
+            "belief": 0.2
+          },
+          {
+            "id": "gram:comparative",
+            "label": "comparative adjectives",
+            "kind": "grammatical",
+            "cefr": "A2",
+            "belief": 0.3
+          },
+          {
+            "id": "lex:cafe.n",
+            "label": "cafe (noun)",
+            "kind": "lexical",
+            "cefr": "A1",
+            "belief": 0.25
+          },
+          {
+            "id": "lex:menu.n",
+            "label": "menu (noun)",
+            "kind": "lexical",
+            "cefr": "A2",
+            "belief": 0.25
+          }
+        ],
+        "mastered_prerequisites": [
+          {
+            "id": "gram:basic_clause",
+            "label": "basic clause",
+            "kind": "grammatical",
+            "cefr": "A1",
+            "belief": 0.9
+          },
+          {
+            "id": "gram:be_verb_predicative",
+            "label": "be + complement",
+            "kind": "grammatical",
+            "cefr": "A1",
+            "belief": 0.9
+          }
+        ],
+        "unmastered_prerequisites": [
+          {
+            "id": "gram:present_simple",
+            "label": "present simple",
+            "kind": "grammatical",
+            "cefr": "A1",
+            "belief": 0.05
+          }
+        ]
+      },
+      "option_a_targets": [
+        {
+          "id": "lex:menu.n",
+          "label": "menu (noun)",
+          "kind": "lexical",
+          "cefr": "A2",
+          "pos": "NOUN",
+          "gloss": "a list of food and drinks available",
+          "examples": []
+        },
+        {
+          "id": "lex:cafe.n",
+          "label": "cafe (noun)",
+          "kind": "lexical",
+          "cefr": "A1",
+          "pos": "NOUN",
+          "gloss": "a small restaurant serving drinks and light meals",
+          "examples": []
+        },
+        {
+          "id": "gram:comparative",
+          "label": "comparative adjectives",
+          "kind": "grammatical",
+          "cefr": "A2",
+          "pos": null,
+          "gloss": "Compare two things with -er or more.",
+          "examples": [
+            "This room is cheaper than that one."
+          ]
+        }
+      ],
+      "option_b_targets": [
+        {
+          "id": "lex:menu.n",
+          "label": "menu (noun)",
+          "kind": "lexical",
+          "cefr": "A2",
+          "pos": "NOUN",
+          "gloss": "a list of food and drinks available",
+          "examples": []
+        },
+        {
+          "id": "lex:cafe.n",
+          "label": "cafe (noun)",
+          "kind": "lexical",
+          "cefr": "A1",
+          "pos": "NOUN",
+          "gloss": "a small restaurant serving drinks and light meals",
+          "examples": []
+        },
+        {
+          "id": "gram:adverbs_of_frequency",
+          "label": "adverbs of frequency",
+          "kind": "grammatical",
+          "cefr": "A2",
+          "pos": null,
+          "gloss": "Use always, usually, often, sometimes, and never with present habits.",
+          "examples": [
+            "I usually drink coffee in the morning."
+          ]
+        }
+      ]
+    },
+    {
+      "comparison_review_id": "V3F036",
+      "target_cefr": "B1",
+      "scenario": "handling a public-transport delay",
+      "learner_state": {
+        "target_cefr": "B1",
+        "declared_weaknesses": [
+          {
+            "id": "gram:past_continuous",
+            "label": "past continuous",
+            "kind": "grammatical",
+            "cefr": "B1",
+            "belief": 0.2
+          },
+          {
+            "id": "gram:relative_clause_subject",
+            "label": "subject relative clause",
+            "kind": "grammatical",
+            "cefr": "B1",
+            "belief": 0.3
+          },
+          {
+            "id": "lex:bus.n",
+            "label": "bus (noun)",
+            "kind": "lexical",
+            "cefr": "A1",
+            "belief": 0.25
+          },
+          {
+            "id": "lex:delay.n",
+            "label": "delay (noun)",
+            "kind": "lexical",
+            "cefr": "A2",
+            "belief": 0.25
+          }
+        ],
+        "mastered_prerequisites": [
+          {
+            "id": "gram:basic_clause",
+            "label": "basic clause",
+            "kind": "grammatical",
+            "cefr": "A1",
+            "belief": 0.9
+          },
+          {
+            "id": "gram:be_verb_predicative",
+            "label": "be + complement",
+            "kind": "grammatical",
+            "cefr": "A1",
+            "belief": 0.9
+          },
+          {
+            "id": "gram:present_continuous",
+            "label": "present continuous",
+            "kind": "grammatical",
+            "cefr": "A2",
+            "belief": 0.9
+          },
+          {
+            "id": "gram:present_simple",
+            "label": "present simple",
+            "kind": "grammatical",
+            "cefr": "A1",
+            "belief": 0.9
+          },
+          {
+            "id": "gram:transitive_svo",
+            "label": "transitive SVO clause",
+            "kind": "grammatical",
+            "cefr": "A1",
+            "belief": 0.9
+          }
+        ],
+        "unmastered_prerequisites": [
+          {
+            "id": "gram:past_simple",
+            "label": "past simple",
+            "kind": "grammatical",
+            "cefr": "A2",
+            "belief": 0.05
+          }
+        ]
+      },
+      "option_a_targets": [
+        {
+          "id": "lex:bus.n",
+          "label": "bus (noun)",
+          "kind": "lexical",
+          "cefr": "A1",
+          "pos": "NOUN",
+          "gloss": "CEFR A1 noun item",
+          "examples": []
+        },
+        {
+          "id": "lex:delay.n",
+          "label": "delay (noun)",
+          "kind": "lexical",
+          "cefr": "A2",
+          "pos": "NOUN",
+          "gloss": "CEFR A2 noun item",
+          "examples": []
+        },
+        {
+          "id": "gram:past_continuous",
+          "label": "past continuous",
+          "kind": "grammatical",
+          "cefr": "B1",
+          "pos": null,
+          "gloss": "Use was/were + -ing for an action in progress in the past.",
+          "examples": [
+            "I was waiting when you called."
+          ]
+        }
+      ],
+      "option_b_targets": [
+        {
+          "id": "lex:bus.n",
+          "label": "bus (noun)",
+          "kind": "lexical",
+          "cefr": "A1",
+          "pos": "NOUN",
+          "gloss": "CEFR A1 noun item",
+          "examples": []
+        },
+        {
+          "id": "lex:delay.n",
+          "label": "delay (noun)",
+          "kind": "lexical",
+          "cefr": "A2",
+          "pos": "NOUN",
+          "gloss": "CEFR A2 noun item",
+          "examples": []
+        },
+        {
+          "id": "gram:relative_clause_subject",
+          "label": "subject relative clause",
+          "kind": "grammatical",
+          "cefr": "B1",
+          "pos": null,
+          "gloss": "Use who, which, or that as the subject of a relative clause.",
+          "examples": [
+            "The woman who works here is helpful."
+          ]
+        }
+      ]
+    },
+    {
+      "comparison_review_id": "V3F002",
+      "target_cefr": "A2",
+      "scenario": "asking for directions",
+      "learner_state": {
+        "target_cefr": "A2",
+        "declared_weaknesses": [
+          {
+            "id": "gram:past_simple",
+            "label": "past simple",
+            "kind": "grammatical",
+            "cefr": "A2",
+            "belief": 0.25
+          },
+          {
+            "id": "lex:direction.n",
+            "label": "direction (noun)",
+            "kind": "lexical",
+            "cefr": "A2",
+            "belief": 0.25
+          },
+          {
+            "id": "lex:map.n",
+            "label": "map (noun)",
+            "kind": "lexical",
+            "cefr": "A1",
+            "belief": 0.25
+          }
+        ],
+        "mastered_prerequisites": [
+          {
+            "id": "gram:basic_clause",
+            "label": "basic clause",
+            "kind": "grammatical",
+            "cefr": "A1",
+            "belief": 0.9
+          },
+          {
+            "id": "gram:present_simple",
+            "label": "present simple",
+            "kind": "grammatical",
+            "cefr": "A1",
+            "belief": 0.9
+          }
+        ],
+        "unmastered_prerequisites": []
+      },
+      "option_a_targets": [
+        {
+          "id": "lex:direction.n",
+          "label": "direction (noun)",
+          "kind": "lexical",
+          "cefr": "A2",
+          "pos": "NOUN",
+          "gloss": "information about how to get to a place",
+          "examples": []
+        },
+        {
+          "id": "lex:map.n",
+          "label": "map (noun)",
+          "kind": "lexical",
+          "cefr": "A1",
+          "pos": "NOUN",
+          "gloss": "CEFR A1 noun item",
+          "examples": []
+        },
+        {
+          "id": "gram:past_simple",
+          "label": "past simple",
+          "kind": "grammatical",
+          "cefr": "A2",
+          "pos": null,
+          "gloss": "Use regular or irregular past forms for finished past events.",
+          "examples": [
+            "We visited the museum yesterday."
+          ]
+        }
+      ],
+      "option_b_targets": [
+        {
+          "id": "lex:direction.n",
+          "label": "direction (noun)",
+          "kind": "lexical",
+          "cefr": "A2",
+          "pos": "NOUN",
+          "gloss": "information about how to get to a place",
+          "examples": []
+        },
+        {
+          "id": "lex:map.n",
+          "label": "map (noun)",
+          "kind": "lexical",
+          "cefr": "A1",
+          "pos": "NOUN",
+          "gloss": "CEFR A1 noun item",
+          "examples": []
+        },
+        {
+          "id": "gram:past_simple",
+          "label": "past simple",
+          "kind": "grammatical",
+          "cefr": "A2",
+          "pos": null,
+          "gloss": "Use regular or irregular past forms for finished past events.",
+          "examples": [
+            "We visited the museum yesterday."
+          ]
+        }
+      ]
+    },
+    {
+      "comparison_review_id": "V3F006",
+      "target_cefr": "A2",
+      "scenario": "handling a public-transport delay",
+      "learner_state": {
+        "target_cefr": "A2",
+        "declared_weaknesses": [
+          {
+            "id": "gram:future_going_to",
+            "label": "going to future",
+            "kind": "grammatical",
+            "cefr": "A2",
+            "belief": 0.25
+          },
+          {
+            "id": "lex:ticket.n",
+            "label": "ticket (noun)",
+            "kind": "lexical",
+            "cefr": "A1",
+            "belief": 0.25
+          },
+          {
+            "id": "lex:train.n",
+            "label": "train (noun)",
+            "kind": "lexical",
+            "cefr": "A1",
+            "belief": 0.25
+          }
+        ],
+        "mastered_prerequisites": [
+          {
+            "id": "gram:basic_clause",
+            "label": "basic clause",
+            "kind": "grammatical",
+            "cefr": "A1",
+            "belief": 0.9
+          },
+          {
+            "id": "gram:be_verb_predicative",
+            "label": "be + complement",
+            "kind": "grammatical",
+            "cefr": "A1",
+            "belief": 0.9
+          }
+        ],
+        "unmastered_prerequisites": []
+      },
+      "option_a_targets": [
+        {
+          "id": "lex:train.n",
+          "label": "train (noun)",
+          "kind": "lexical",
+          "cefr": "A1",
+          "pos": "NOUN",
+          "gloss": "a railway vehicle for carrying people or goods",
+          "examples": []
+        },
+        {
+          "id": "lex:ticket.n",
+          "label": "ticket (noun)",
+          "kind": "lexical",
+          "cefr": "A1",
+          "pos": "NOUN",
+          "gloss": "CEFR A1 noun item",
+          "examples": []
+        },
+        {
+          "id": "gram:future_going_to",
+          "label": "going to future",
+          "kind": "grammatical",
+          "cefr": "A2",
+          "pos": null,
+          "gloss": "Use be going to for plans and predictions.",
+          "examples": [
+            "We are going to rent an apartment."
+          ]
+        }
+      ],
+      "option_b_targets": [
+        {
+          "id": "lex:train.n",
+          "label": "train (noun)",
+          "kind": "lexical",
+          "cefr": "A1",
+          "pos": "NOUN",
+          "gloss": "a railway vehicle for carrying people or goods",
+          "examples": []
+        },
+        {
+          "id": "lex:ticket.n",
+          "label": "ticket (noun)",
+          "kind": "lexical",
+          "cefr": "A1",
+          "pos": "NOUN",
+          "gloss": "CEFR A1 noun item",
+          "examples": []
+        },
+        {
+          "id": "gram:future_going_to",
+          "label": "going to future",
+          "kind": "grammatical",
+          "cefr": "A2",
+          "pos": null,
+          "gloss": "Use be going to for plans and predictions.",
+          "examples": [
+            "We are going to rent an apartment."
+          ]
+        }
+      ]
+    },
+    {
+      "comparison_review_id": "V3F028",
+      "target_cefr": "B1",
+      "scenario": "planning a weekend",
+      "learner_state": {
+        "target_cefr": "B1",
+        "declared_weaknesses": [
+          {
+            "id": "gram:passive",
+            "label": "passive voice",
+            "kind": "grammatical",
+            "cefr": "B1",
+            "belief": 0.25
+          },
+          {
+            "id": "lex:plan.n",
+            "label": "plan (noun)",
+            "kind": "lexical",
+            "cefr": "A1",
+            "belief": 0.25
+          },
+          {
+            "id": "lex:weekend.n",
+            "label": "weekend (noun)",
+            "kind": "lexical",
+            "cefr": "A1",
+            "belief": 0.25
+          }
+        ],
+        "mastered_prerequisites": [
+          {
+            "id": "gram:basic_clause",
+            "label": "basic clause",
+            "kind": "grammatical",
+            "cefr": "A1",
+            "belief": 0.9
+          },
+          {
+            "id": "gram:past_simple",
+            "label": "past simple",
+            "kind": "grammatical",
+            "cefr": "A2",
+            "belief": 0.9
+          },
+          {
+            "id": "gram:present_simple",
+            "label": "present simple",
+            "kind": "grammatical",
+            "cefr": "A1",
+            "belief": 0.9
+          },
+          {
+            "id": "gram:transitive_svo",
+            "label": "transitive SVO clause",
+            "kind": "grammatical",
+            "cefr": "A1",
+            "belief": 0.9
+          }
+        ],
+        "unmastered_prerequisites": []
+      },
+      "option_a_targets": [
+        {
+          "id": "lex:plan.n",
+          "label": "plan (noun)",
+          "kind": "lexical",
+          "cefr": "A1",
+          "pos": "NOUN",
+          "gloss": "CEFR A1 noun item",
+          "examples": []
+        },
+        {
+          "id": "lex:weekend.n",
+          "label": "weekend (noun)",
+          "kind": "lexical",
+          "cefr": "A1",
+          "pos": "NOUN",
+          "gloss": "CEFR A1 noun item",
+          "examples": []
+        },
+        {
+          "id": "gram:passive",
+          "label": "passive voice",
+          "kind": "grammatical",
+          "cefr": "B1",
+          "pos": null,
+          "gloss": "Use be + past participle when the receiver of an action is the subject.",
+          "examples": [
+            "The room was cleaned this morning."
+          ]
+        }
+      ],
+      "option_b_targets": [
+        {
+          "id": "lex:plan.n",
+          "label": "plan (noun)",
+          "kind": "lexical",
+          "cefr": "A1",
+          "pos": "NOUN",
+          "gloss": "CEFR A1 noun item",
+          "examples": []
+        },
+        {
+          "id": "lex:weekend.n",
+          "label": "weekend (noun)",
+          "kind": "lexical",
+          "cefr": "A1",
+          "pos": "NOUN",
+          "gloss": "CEFR A1 noun item",
+          "examples": []
+        },
+        {
+          "id": "gram:passive",
+          "label": "passive voice",
+          "kind": "grammatical",
+          "cefr": "B1",
+          "pos": null,
+          "gloss": "Use be + past participle when the receiver of an action is the subject.",
+          "examples": [
+            "The room was cleaned this morning."
+          ]
+        }
+      ]
+    },
+    {
+      "comparison_review_id": "V3F001",
+      "target_cefr": "A2",
+      "scenario": "a job interview small-talk",
+      "learner_state": {
+        "target_cefr": "A2",
+        "declared_weaknesses": [
+          {
+            "id": "gram:future_going_to",
+            "label": "going to future",
+            "kind": "grammatical",
+            "cefr": "A2",
+            "belief": 0.25
+          },
+          {
+            "id": "lex:company.n",
+            "label": "company (noun)",
+            "kind": "lexical",
+            "cefr": "A2",
+            "belief": 0.25
+          },
+          {
+            "id": "lex:experience.n",
+            "label": "experience (noun)",
+            "kind": "lexical",
+            "cefr": "A2",
+            "belief": 0.25
+          }
+        ],
+        "mastered_prerequisites": [
+          {
+            "id": "gram:basic_clause",
+            "label": "basic clause",
+            "kind": "grammatical",
+            "cefr": "A1",
+            "belief": 0.9
+          },
+          {
+            "id": "gram:be_verb_predicative",
+            "label": "be + complement",
+            "kind": "grammatical",
+            "cefr": "A1",
+            "belief": 0.9
+          }
+        ],
+        "unmastered_prerequisites": []
+      },
+      "option_a_targets": [
+        {
+          "id": "lex:company.n",
+          "label": "company (noun)",
+          "kind": "lexical",
+          "cefr": "A2",
+          "pos": "NOUN",
+          "gloss": "CEFR A2 noun item",
+          "examples": []
+        },
+        {
+          "id": "lex:experience.n",
+          "label": "experience (noun)",
+          "kind": "lexical",
+          "cefr": "A2",
+          "pos": "NOUN",
+          "gloss": "knowledge or skill from doing or seeing something",
+          "examples": []
+        },
+        {
+          "id": "gram:future_going_to",
+          "label": "going to future",
+          "kind": "grammatical",
+          "cefr": "A2",
+          "pos": null,
+          "gloss": "Use be going to for plans and predictions.",
+          "examples": [
+            "We are going to rent an apartment."
+          ]
+        }
+      ],
+      "option_b_targets": [
+        {
+          "id": "lex:company.n",
+          "label": "company (noun)",
+          "kind": "lexical",
+          "cefr": "A2",
+          "pos": "NOUN",
+          "gloss": "CEFR A2 noun item",
+          "examples": []
+        },
+        {
+          "id": "lex:experience.n",
+          "label": "experience (noun)",
+          "kind": "lexical",
+          "cefr": "A2",
+          "pos": "NOUN",
+          "gloss": "knowledge or skill from doing or seeing something",
+          "examples": []
+        },
+        {
+          "id": "gram:future_going_to",
+          "label": "going to future",
+          "kind": "grammatical",
+          "cefr": "A2",
+          "pos": null,
+          "gloss": "Use be going to for plans and predictions.",
+          "examples": [
+            "We are going to rent an apartment."
+          ]
+        }
+      ]
+    },
+    {
+      "comparison_review_id": "V3F039",
+      "target_cefr": "B1",
+      "scenario": "renting an apartment",
+      "learner_state": {
+        "target_cefr": "B1",
+        "declared_weaknesses": [
+          {
+            "id": "gram:passive",
+            "label": "passive voice",
+            "kind": "grammatical",
+            "cefr": "B1",
+            "belief": 0.2
+          },
+          {
+            "id": "gram:question_tag",
+            "label": "question tag",
+            "kind": "grammatical",
+            "cefr": "B1",
+            "belief": 0.3
+          },
+          {
+            "id": "lex:bedroom.n",
+            "label": "bedroom (noun)",
+            "kind": "lexical",
+            "cefr": "A1",
+            "belief": 0.25
+          },
+          {
+            "id": "lex:kitchen.n",
+            "label": "kitchen (noun)",
+            "kind": "lexical",
+            "cefr": "A1",
+            "belief": 0.25
+          }
+        ],
+        "mastered_prerequisites": [
+          {
+            "id": "gram:basic_clause",
+            "label": "basic clause",
+            "kind": "grammatical",
+            "cefr": "A1",
+            "belief": 0.9
+          },
+          {
+            "id": "gram:past_simple",
+            "label": "past simple",
+            "kind": "grammatical",
+            "cefr": "A2",
+            "belief": 0.9
+          },
+          {
+            "id": "gram:present_simple",
+            "label": "present simple",
+            "kind": "grammatical",
+            "cefr": "A1",
+            "belief": 0.9
+          },
+          {
+            "id": "gram:yes_no_question",
+            "label": "yes/no question",
+            "kind": "grammatical",
+            "cefr": "A1",
+            "belief": 0.9
+          }
+        ],
+        "unmastered_prerequisites": [
+          {
+            "id": "gram:transitive_svo",
+            "label": "transitive SVO clause",
+            "kind": "grammatical",
+            "cefr": "A1",
+            "belief": 0.05
+          }
+        ]
+      },
+      "option_a_targets": [
+        {
+          "id": "lex:kitchen.n",
+          "label": "kitchen (noun)",
+          "kind": "lexical",
+          "cefr": "A1",
+          "pos": "NOUN",
+          "gloss": "CEFR A1 noun item",
+          "examples": []
+        },
+        {
+          "id": "lex:bedroom.n",
+          "label": "bedroom (noun)",
+          "kind": "lexical",
+          "cefr": "A1",
+          "pos": "NOUN",
+          "gloss": "CEFR A1 noun item",
+          "examples": []
+        },
+        {
+          "id": "gram:question_tag",
+          "label": "question tag",
+          "kind": "grammatical",
+          "cefr": "B1",
+          "pos": null,
+          "gloss": "Add a short auxiliary question at the end of a statement.",
+          "examples": [
+            "It is near here, isn't it?"
+          ]
+        }
+      ],
+      "option_b_targets": [
+        {
+          "id": "lex:kitchen.n",
+          "label": "kitchen (noun)",
+          "kind": "lexical",
+          "cefr": "A1",
+          "pos": "NOUN",
+          "gloss": "CEFR A1 noun item",
+          "examples": []
+        },
+        {
+          "id": "lex:bedroom.n",
+          "label": "bedroom (noun)",
+          "kind": "lexical",
+          "cefr": "A1",
+          "pos": "NOUN",
+          "gloss": "CEFR A1 noun item",
+          "examples": []
+        },
+        {
+          "id": "gram:passive",
+          "label": "passive voice",
+          "kind": "grammatical",
+          "cefr": "B1",
+          "pos": null,
+          "gloss": "Use be + past participle when the receiver of an action is the subject.",
+          "examples": [
+            "The room was cleaned this morning."
+          ]
+        }
+      ]
+    },
+    {
+      "comparison_review_id": "V3F005",
+      "target_cefr": "A2",
+      "scenario": "checking into a hotel",
+      "learner_state": {
+        "target_cefr": "A2",
+        "declared_weaknesses": [
+          {
+            "id": "gram:past_simple",
+            "label": "past simple",
+            "kind": "grammatical",
+            "cefr": "A2",
+            "belief": 0.25
+          },
+          {
+            "id": "lex:hotel.n",
+            "label": "hotel (noun)",
+            "kind": "lexical",
+            "cefr": "A1",
+            "belief": 0.25
+          },
+          {
+            "id": "lex:room.n",
+            "label": "room (noun)",
+            "kind": "lexical",
+            "cefr": "A1",
+            "belief": 0.25
+          }
+        ],
+        "mastered_prerequisites": [
+          {
+            "id": "gram:basic_clause",
+            "label": "basic clause",
+            "kind": "grammatical",
+            "cefr": "A1",
+            "belief": 0.9
+          },
+          {
+            "id": "gram:present_simple",
+            "label": "present simple",
+            "kind": "grammatical",
+            "cefr": "A1",
+            "belief": 0.9
+          }
+        ],
+        "unmastered_prerequisites": []
+      },
+      "option_a_targets": [
+        {
+          "id": "lex:room.n",
+          "label": "room (noun)",
+          "kind": "lexical",
+          "cefr": "A1",
+          "pos": "NOUN",
+          "gloss": "CEFR A1 noun item",
+          "examples": []
+        },
+        {
+          "id": "lex:hotel.n",
+          "label": "hotel (noun)",
+          "kind": "lexical",
+          "cefr": "A1",
+          "pos": "NOUN",
+          "gloss": "a place where travelers pay to sleep",
+          "examples": []
+        },
+        {
+          "id": "gram:past_simple",
+          "label": "past simple",
+          "kind": "grammatical",
+          "cefr": "A2",
+          "pos": null,
+          "gloss": "Use regular or irregular past forms for finished past events.",
+          "examples": [
+            "We visited the museum yesterday."
+          ]
+        }
+      ],
+      "option_b_targets": [
+        {
+          "id": "lex:room.n",
+          "label": "room (noun)",
+          "kind": "lexical",
+          "cefr": "A1",
+          "pos": "NOUN",
+          "gloss": "CEFR A1 noun item",
+          "examples": []
+        },
+        {
+          "id": "lex:hotel.n",
+          "label": "hotel (noun)",
+          "kind": "lexical",
+          "cefr": "A1",
+          "pos": "NOUN",
+          "gloss": "a place where travelers pay to sleep",
+          "examples": []
+        },
+        {
+          "id": "gram:past_simple",
+          "label": "past simple",
+          "kind": "grammatical",
+          "cefr": "A2",
+          "pos": null,
+          "gloss": "Use regular or irregular past forms for finished past events.",
+          "examples": [
+            "We visited the museum yesterday."
+          ]
+        }
+      ]
+    },
+    {
+      "comparison_review_id": "V3F022",
+      "target_cefr": "B1",
+      "scenario": "asking for directions",
+      "learner_state": {
+        "target_cefr": "B1",
+        "declared_weaknesses": [
+          {
+            "id": "gram:relative_clause_subject",
+            "label": "subject relative clause",
+            "kind": "grammatical",
+            "cefr": "B1",
+            "belief": 0.25
+          },
+          {
+            "id": "lex:street.n",
+            "label": "street (noun)",
+            "kind": "lexical",
+            "cefr": "A1",
+            "belief": 0.25
+          },
+          {
+            "id": "lex:turn.v",
+            "label": "turn (verb)",
+            "kind": "lexical",
+            "cefr": "A1",
+            "belief": 0.25
+          }
+        ],
+        "mastered_prerequisites": [
+          {
+            "id": "gram:basic_clause",
+            "label": "basic clause",
+            "kind": "grammatical",
+            "cefr": "A1",
+            "belief": 0.9
+          },
+          {
+            "id": "gram:transitive_svo",
+            "label": "transitive SVO clause",
+            "kind": "grammatical",
+            "cefr": "A1",
+            "belief": 0.9
+          }
+        ],
+        "unmastered_prerequisites": []
+      },
+      "option_a_targets": [
+        {
+          "id": "lex:turn.v",
+          "label": "turn (verb)",
+          "kind": "lexical",
+          "cefr": "A1",
+          "pos": "VERB",
+          "gloss": "CEFR A1 verb item",
+          "examples": []
+        },
+        {
+          "id": "lex:street.n",
+          "label": "street (noun)",
+          "kind": "lexical",
+          "cefr": "A1",
+          "pos": "NOUN",
+          "gloss": "CEFR A1 noun item",
+          "examples": []
+        },
+        {
+          "id": "gram:relative_clause_subject",
+          "label": "subject relative clause",
+          "kind": "grammatical",
+          "cefr": "B1",
+          "pos": null,
+          "gloss": "Use who, which, or that as the subject of a relative clause.",
+          "examples": [
+            "The woman who works here is helpful."
+          ]
+        }
+      ],
+      "option_b_targets": [
+        {
+          "id": "lex:turn.v",
+          "label": "turn (verb)",
+          "kind": "lexical",
+          "cefr": "A1",
+          "pos": "VERB",
+          "gloss": "CEFR A1 verb item",
+          "examples": []
+        },
+        {
+          "id": "lex:street.n",
+          "label": "street (noun)",
+          "kind": "lexical",
+          "cefr": "A1",
+          "pos": "NOUN",
+          "gloss": "CEFR A1 noun item",
+          "examples": []
+        },
+        {
+          "id": "gram:relative_clause_subject",
+          "label": "subject relative clause",
+          "kind": "grammatical",
+          "cefr": "B1",
+          "pos": null,
+          "gloss": "Use who, which, or that as the subject of a relative clause.",
+          "examples": [
+            "The woman who works here is helpful."
+          ]
+        }
+      ]
+    },
+    {
+      "comparison_review_id": "V3F019",
+      "target_cefr": "A2",
+      "scenario": "renting an apartment",
+      "learner_state": {
+        "target_cefr": "A2",
+        "declared_weaknesses": [
+          {
+            "id": "gram:future_going_to",
+            "label": "going to future",
+            "kind": "grammatical",
+            "cefr": "A2",
+            "belief": 0.2
+          },
+          {
+            "id": "gram:past_simple",
+            "label": "past simple",
+            "kind": "grammatical",
+            "cefr": "A2",
+            "belief": 0.3
+          },
+          {
+            "id": "lex:bedroom.n",
+            "label": "bedroom (noun)",
+            "kind": "lexical",
+            "cefr": "A1",
+            "belief": 0.25
+          },
+          {
+            "id": "lex:kitchen.n",
+            "label": "kitchen (noun)",
+            "kind": "lexical",
+            "cefr": "A1",
+            "belief": 0.25
+          }
+        ],
+        "mastered_prerequisites": [
+          {
+            "id": "gram:basic_clause",
+            "label": "basic clause",
+            "kind": "grammatical",
+            "cefr": "A1",
+            "belief": 0.9
+          },
+          {
+            "id": "gram:present_simple",
+            "label": "present simple",
+            "kind": "grammatical",
+            "cefr": "A1",
+            "belief": 0.9
+          }
+        ],
+        "unmastered_prerequisites": [
+          {
+            "id": "gram:be_verb_predicative",
+            "label": "be + complement",
+            "kind": "grammatical",
+            "cefr": "A1",
+            "belief": 0.05
+          }
+        ]
+      },
+      "option_a_targets": [
+        {
+          "id": "lex:kitchen.n",
+          "label": "kitchen (noun)",
+          "kind": "lexical",
+          "cefr": "A1",
+          "pos": "NOUN",
+          "gloss": "CEFR A1 noun item",
+          "examples": []
+        },
+        {
+          "id": "lex:bedroom.n",
+          "label": "bedroom (noun)",
+          "kind": "lexical",
+          "cefr": "A1",
+          "pos": "NOUN",
+          "gloss": "CEFR A1 noun item",
+          "examples": []
+        },
+        {
+          "id": "gram:future_going_to",
+          "label": "going to future",
+          "kind": "grammatical",
+          "cefr": "A2",
+          "pos": null,
+          "gloss": "Use be going to for plans and predictions.",
+          "examples": [
+            "We are going to rent an apartment."
+          ]
+        }
+      ],
+      "option_b_targets": [
+        {
+          "id": "lex:kitchen.n",
+          "label": "kitchen (noun)",
+          "kind": "lexical",
+          "cefr": "A1",
+          "pos": "NOUN",
+          "gloss": "CEFR A1 noun item",
+          "examples": []
+        },
+        {
+          "id": "lex:bedroom.n",
+          "label": "bedroom (noun)",
+          "kind": "lexical",
+          "cefr": "A1",
+          "pos": "NOUN",
+          "gloss": "CEFR A1 noun item",
+          "examples": []
+        },
+        {
+          "id": "gram:past_simple",
+          "label": "past simple",
+          "kind": "grammatical",
+          "cefr": "A2",
+          "pos": null,
+          "gloss": "Use regular or irregular past forms for finished past events.",
+          "examples": [
+            "We visited the museum yesterday."
+          ]
+        }
+      ]
+    },
+    {
+      "comparison_review_id": "V3F015",
+      "target_cefr": "A2",
+      "scenario": "checking into a hotel",
+      "learner_state": {
+        "target_cefr": "A2",
+        "declared_weaknesses": [
+          {
+            "id": "gram:adverbs_of_frequency",
+            "label": "adverbs of frequency",
+            "kind": "grammatical",
+            "cefr": "A2",
+            "belief": 0.2
+          },
+          {
+            "id": "gram:comparative",
+            "label": "comparative adjectives",
+            "kind": "grammatical",
+            "cefr": "A2",
+            "belief": 0.3
+          },
+          {
+            "id": "lex:hotel.n",
+            "label": "hotel (noun)",
+            "kind": "lexical",
+            "cefr": "A1",
+            "belief": 0.25
+          },
+          {
+            "id": "lex:room.n",
+            "label": "room (noun)",
+            "kind": "lexical",
+            "cefr": "A1",
+            "belief": 0.25
+          }
+        ],
+        "mastered_prerequisites": [
+          {
+            "id": "gram:basic_clause",
+            "label": "basic clause",
+            "kind": "grammatical",
+            "cefr": "A1",
+            "belief": 0.9
+          },
+          {
+            "id": "gram:be_verb_predicative",
+            "label": "be + complement",
+            "kind": "grammatical",
+            "cefr": "A1",
+            "belief": 0.9
+          }
+        ],
+        "unmastered_prerequisites": [
+          {
+            "id": "gram:present_simple",
+            "label": "present simple",
+            "kind": "grammatical",
+            "cefr": "A1",
+            "belief": 0.05
+          }
+        ]
+      },
+      "option_a_targets": [
+        {
+          "id": "lex:room.n",
+          "label": "room (noun)",
+          "kind": "lexical",
+          "cefr": "A1",
+          "pos": "NOUN",
+          "gloss": "CEFR A1 noun item",
+          "examples": []
+        },
+        {
+          "id": "lex:hotel.n",
+          "label": "hotel (noun)",
+          "kind": "lexical",
+          "cefr": "A1",
+          "pos": "NOUN",
+          "gloss": "a place where travelers pay to sleep",
+          "examples": []
+        },
+        {
+          "id": "gram:adverbs_of_frequency",
+          "label": "adverbs of frequency",
+          "kind": "grammatical",
+          "cefr": "A2",
+          "pos": null,
+          "gloss": "Use always, usually, often, sometimes, and never with present habits.",
+          "examples": [
+            "I usually drink coffee in the morning."
+          ]
+        }
+      ],
+      "option_b_targets": [
+        {
+          "id": "lex:room.n",
+          "label": "room (noun)",
+          "kind": "lexical",
+          "cefr": "A1",
+          "pos": "NOUN",
+          "gloss": "CEFR A1 noun item",
+          "examples": []
+        },
+        {
+          "id": "lex:hotel.n",
+          "label": "hotel (noun)",
+          "kind": "lexical",
+          "cefr": "A1",
+          "pos": "NOUN",
+          "gloss": "a place where travelers pay to sleep",
+          "examples": []
+        },
+        {
+          "id": "gram:comparative",
+          "label": "comparative adjectives",
+          "kind": "grammatical",
+          "cefr": "A2",
+          "pos": null,
+          "gloss": "Compare two things with -er or more.",
+          "examples": [
+            "This room is cheaper than that one."
+          ]
+        }
+      ]
+    },
+    {
+      "comparison_review_id": "V3F034",
+      "target_cefr": "B1",
+      "scenario": "buying or returning an item",
+      "learner_state": {
+        "target_cefr": "B1",
+        "declared_weaknesses": [
+          {
+            "id": "gram:passive",
+            "label": "passive voice",
+            "kind": "grammatical",
+            "cefr": "B1",
+            "belief": 0.2
+          },
+          {
+            "id": "gram:question_tag",
+            "label": "question tag",
+            "kind": "grammatical",
+            "cefr": "B1",
+            "belief": 0.3
+          },
+          {
+            "id": "lex:price.n",
+            "label": "price (noun)",
+            "kind": "lexical",
+            "cefr": "A1",
+            "belief": 0.25
+          },
+          {
+            "id": "lex:return.v",
+            "label": "return (verb)",
+            "kind": "lexical",
+            "cefr": "A2",
+            "belief": 0.25
+          }
+        ],
+        "mastered_prerequisites": [
+          {
+            "id": "gram:basic_clause",
+            "label": "basic clause",
+            "kind": "grammatical",
+            "cefr": "A1",
+            "belief": 0.9
+          },
+          {
+            "id": "gram:past_simple",
+            "label": "past simple",
+            "kind": "grammatical",
+            "cefr": "A2",
+            "belief": 0.9
+          },
+          {
+            "id": "gram:present_simple",
+            "label": "present simple",
+            "kind": "grammatical",
+            "cefr": "A1",
+            "belief": 0.9
+          },
+          {
+            "id": "gram:yes_no_question",
+            "label": "yes/no question",
+            "kind": "grammatical",
+            "cefr": "A1",
+            "belief": 0.9
+          }
+        ],
+        "unmastered_prerequisites": [
+          {
+            "id": "gram:transitive_svo",
+            "label": "transitive SVO clause",
+            "kind": "grammatical",
+            "cefr": "A1",
+            "belief": 0.05
+          }
+        ]
+      },
+      "option_a_targets": [
+        {
+          "id": "lex:price.n",
+          "label": "price (noun)",
+          "kind": "lexical",
+          "cefr": "A1",
+          "pos": "NOUN",
+          "gloss": "CEFR A1 noun item",
+          "examples": []
+        },
+        {
+          "id": "lex:return.v",
+          "label": "return (verb)",
+          "kind": "lexical",
+          "cefr": "A2",
+          "pos": "VERB",
+          "gloss": "CEFR A2 verb item",
+          "examples": []
+        },
+        {
+          "id": "gram:passive",
+          "label": "passive voice",
+          "kind": "grammatical",
+          "cefr": "B1",
+          "pos": null,
+          "gloss": "Use be + past participle when the receiver of an action is the subject.",
+          "examples": [
+            "The room was cleaned this morning."
+          ]
+        }
+      ],
+      "option_b_targets": [
+        {
+          "id": "lex:price.n",
+          "label": "price (noun)",
+          "kind": "lexical",
+          "cefr": "A1",
+          "pos": "NOUN",
+          "gloss": "CEFR A1 noun item",
+          "examples": []
+        },
+        {
+          "id": "lex:return.v",
+          "label": "return (verb)",
+          "kind": "lexical",
+          "cefr": "A2",
+          "pos": "VERB",
+          "gloss": "CEFR A2 verb item",
+          "examples": []
+        },
+        {
+          "id": "gram:question_tag",
+          "label": "question tag",
+          "kind": "grammatical",
+          "cefr": "B1",
+          "pos": null,
+          "gloss": "Add a short auxiliary question at the end of a statement.",
+          "examples": [
+            "It is near here, isn't it?"
+          ]
+        }
+      ]
+    },
+    {
+      "comparison_review_id": "V3F024",
+      "target_cefr": "B1",
+      "scenario": "buying or returning an item",
+      "learner_state": {
+        "target_cefr": "B1",
+        "declared_weaknesses": [
+          {
+            "id": "gram:relative_clause_subject",
+            "label": "subject relative clause",
+            "kind": "grammatical",
+            "cefr": "B1",
+            "belief": 0.25
+          },
+          {
+            "id": "lex:price.n",
+            "label": "price (noun)",
+            "kind": "lexical",
+            "cefr": "A1",
+            "belief": 0.25
+          },
+          {
+            "id": "lex:return.v",
+            "label": "return (verb)",
+            "kind": "lexical",
+            "cefr": "A2",
+            "belief": 0.25
+          }
+        ],
+        "mastered_prerequisites": [
+          {
+            "id": "gram:basic_clause",
+            "label": "basic clause",
+            "kind": "grammatical",
+            "cefr": "A1",
+            "belief": 0.9
+          },
+          {
+            "id": "gram:transitive_svo",
+            "label": "transitive SVO clause",
+            "kind": "grammatical",
+            "cefr": "A1",
+            "belief": 0.9
+          }
+        ],
+        "unmastered_prerequisites": []
+      },
+      "option_a_targets": [
+        {
+          "id": "lex:price.n",
+          "label": "price (noun)",
+          "kind": "lexical",
+          "cefr": "A1",
+          "pos": "NOUN",
+          "gloss": "CEFR A1 noun item",
+          "examples": []
+        },
+        {
+          "id": "lex:return.v",
+          "label": "return (verb)",
+          "kind": "lexical",
+          "cefr": "A2",
+          "pos": "VERB",
+          "gloss": "CEFR A2 verb item",
+          "examples": []
+        },
+        {
+          "id": "gram:relative_clause_subject",
+          "label": "subject relative clause",
+          "kind": "grammatical",
+          "cefr": "B1",
+          "pos": null,
+          "gloss": "Use who, which, or that as the subject of a relative clause.",
+          "examples": [
+            "The woman who works here is helpful."
+          ]
+        }
+      ],
+      "option_b_targets": [
+        {
+          "id": "lex:price.n",
+          "label": "price (noun)",
+          "kind": "lexical",
+          "cefr": "A1",
+          "pos": "NOUN",
+          "gloss": "CEFR A1 noun item",
+          "examples": []
+        },
+        {
+          "id": "lex:return.v",
+          "label": "return (verb)",
+          "kind": "lexical",
+          "cefr": "A2",
+          "pos": "VERB",
+          "gloss": "CEFR A2 verb item",
+          "examples": []
+        },
+        {
+          "id": "gram:relative_clause_subject",
+          "label": "subject relative clause",
+          "kind": "grammatical",
+          "cefr": "B1",
+          "pos": null,
+          "gloss": "Use who, which, or that as the subject of a relative clause.",
+          "examples": [
+            "The woman who works here is helpful."
+          ]
+        }
+      ]
+    },
+    {
+      "comparison_review_id": "V3F031",
+      "target_cefr": "B1",
+      "scenario": "a job interview small-talk",
+      "learner_state": {
+        "target_cefr": "B1",
+        "declared_weaknesses": [
+          {
+            "id": "gram:past_continuous",
+            "label": "past continuous",
+            "kind": "grammatical",
+            "cefr": "B1",
+            "belief": 0.2
+          },
+          {
+            "id": "gram:relative_clause_subject",
+            "label": "subject relative clause",
+            "kind": "grammatical",
+            "cefr": "B1",
+            "belief": 0.3
+          },
+          {
+            "id": "lex:interview.n",
+            "label": "interview (noun)",
+            "kind": "lexical",
+            "cefr": "A1",
+            "belief": 0.25
+          },
+          {
+            "id": "lex:job.n",
+            "label": "job (noun)",
+            "kind": "lexical",
+            "cefr": "A1",
+            "belief": 0.25
+          }
+        ],
+        "mastered_prerequisites": [
+          {
+            "id": "gram:basic_clause",
+            "label": "basic clause",
+            "kind": "grammatical",
+            "cefr": "A1",
+            "belief": 0.9
+          },
+          {
+            "id": "gram:be_verb_predicative",
+            "label": "be + complement",
+            "kind": "grammatical",
+            "cefr": "A1",
+            "belief": 0.9
+          },
+          {
+            "id": "gram:present_continuous",
+            "label": "present continuous",
+            "kind": "grammatical",
+            "cefr": "A2",
+            "belief": 0.9
+          },
+          {
+            "id": "gram:present_simple",
+            "label": "present simple",
+            "kind": "grammatical",
+            "cefr": "A1",
+            "belief": 0.9
+          },
+          {
+            "id": "gram:transitive_svo",
+            "label": "transitive SVO clause",
+            "kind": "grammatical",
+            "cefr": "A1",
+            "belief": 0.9
+          }
+        ],
+        "unmastered_prerequisites": [
+          {
+            "id": "gram:past_simple",
+            "label": "past simple",
+            "kind": "grammatical",
+            "cefr": "A2",
+            "belief": 0.05
+          }
+        ]
+      },
+      "option_a_targets": [
+        {
+          "id": "lex:job.n",
+          "label": "job (noun)",
+          "kind": "lexical",
+          "cefr": "A1",
+          "pos": "NOUN",
+          "gloss": "CEFR A1 noun item",
+          "examples": []
+        },
+        {
+          "id": "lex:interview.n",
+          "label": "interview (noun)",
+          "kind": "lexical",
+          "cefr": "A1",
+          "pos": "NOUN",
+          "gloss": "a formal meeting where someone asks questions",
+          "examples": []
+        },
+        {
+          "id": "gram:relative_clause_subject",
+          "label": "subject relative clause",
+          "kind": "grammatical",
+          "cefr": "B1",
+          "pos": null,
+          "gloss": "Use who, which, or that as the subject of a relative clause.",
+          "examples": [
+            "The woman who works here is helpful."
+          ]
+        }
+      ],
+      "option_b_targets": [
+        {
+          "id": "lex:job.n",
+          "label": "job (noun)",
+          "kind": "lexical",
+          "cefr": "A1",
+          "pos": "NOUN",
+          "gloss": "CEFR A1 noun item",
+          "examples": []
+        },
+        {
+          "id": "lex:interview.n",
+          "label": "interview (noun)",
+          "kind": "lexical",
+          "cefr": "A1",
+          "pos": "NOUN",
+          "gloss": "a formal meeting where someone asks questions",
+          "examples": []
+        },
+        {
+          "id": "gram:past_continuous",
+          "label": "past continuous",
+          "kind": "grammatical",
+          "cefr": "B1",
+          "pos": null,
+          "gloss": "Use was/were + -ing for an action in progress in the past.",
+          "examples": [
+            "I was waiting when you called."
+          ]
+        }
+      ]
+    },
+    {
+      "comparison_review_id": "V3F027",
+      "target_cefr": "B1",
+      "scenario": "ordering at a cafe",
+      "learner_state": {
+        "target_cefr": "B1",
+        "declared_weaknesses": [
+          {
+            "id": "gram:passive",
+            "label": "passive voice",
+            "kind": "grammatical",
+            "cefr": "B1",
+            "belief": 0.25
+          },
+          {
+            "id": "lex:cafe.n",
+            "label": "cafe (noun)",
+            "kind": "lexical",
+            "cefr": "A1",
+            "belief": 0.25
+          },
+          {
+            "id": "lex:menu.n",
+            "label": "menu (noun)",
+            "kind": "lexical",
+            "cefr": "A2",
+            "belief": 0.25
+          }
+        ],
+        "mastered_prerequisites": [
+          {
+            "id": "gram:basic_clause",
+            "label": "basic clause",
+            "kind": "grammatical",
+            "cefr": "A1",
+            "belief": 0.9
+          },
+          {
+            "id": "gram:past_simple",
+            "label": "past simple",
+            "kind": "grammatical",
+            "cefr": "A2",
+            "belief": 0.9
+          },
+          {
+            "id": "gram:present_simple",
+            "label": "present simple",
+            "kind": "grammatical",
+            "cefr": "A1",
+            "belief": 0.9
+          },
+          {
+            "id": "gram:transitive_svo",
+            "label": "transitive SVO clause",
+            "kind": "grammatical",
+            "cefr": "A1",
+            "belief": 0.9
+          }
+        ],
+        "unmastered_prerequisites": []
+      },
+      "option_a_targets": [
+        {
+          "id": "lex:menu.n",
+          "label": "menu (noun)",
+          "kind": "lexical",
+          "cefr": "A2",
+          "pos": "NOUN",
+          "gloss": "a list of food and drinks available",
+          "examples": []
+        },
+        {
+          "id": "lex:cafe.n",
+          "label": "cafe (noun)",
+          "kind": "lexical",
+          "cefr": "A1",
+          "pos": "NOUN",
+          "gloss": "a small restaurant serving drinks and light meals",
+          "examples": []
+        },
+        {
+          "id": "gram:passive",
+          "label": "passive voice",
+          "kind": "grammatical",
+          "cefr": "B1",
+          "pos": null,
+          "gloss": "Use be + past participle when the receiver of an action is the subject.",
+          "examples": [
+            "The room was cleaned this morning."
+          ]
+        }
+      ],
+      "option_b_targets": [
+        {
+          "id": "lex:menu.n",
+          "label": "menu (noun)",
+          "kind": "lexical",
+          "cefr": "A2",
+          "pos": "NOUN",
+          "gloss": "a list of food and drinks available",
+          "examples": []
+        },
+        {
+          "id": "lex:cafe.n",
+          "label": "cafe (noun)",
+          "kind": "lexical",
+          "cefr": "A1",
+          "pos": "NOUN",
+          "gloss": "a small restaurant serving drinks and light meals",
+          "examples": []
+        },
+        {
+          "id": "gram:passive",
+          "label": "passive voice",
+          "kind": "grammatical",
+          "cefr": "B1",
+          "pos": null,
+          "gloss": "Use be + past participle when the receiver of an action is the subject.",
+          "examples": [
+            "The room was cleaned this morning."
+          ]
+        }
+      ]
+    },
+    {
+      "comparison_review_id": "V3F025",
+      "target_cefr": "B1",
+      "scenario": "checking into a hotel",
+      "learner_state": {
+        "target_cefr": "B1",
+        "declared_weaknesses": [
+          {
+            "id": "gram:passive",
+            "label": "passive voice",
+            "kind": "grammatical",
+            "cefr": "B1",
+            "belief": 0.25
+          },
+          {
+            "id": "lex:hotel.n",
+            "label": "hotel (noun)",
+            "kind": "lexical",
+            "cefr": "A1",
+            "belief": 0.25
+          },
+          {
+            "id": "lex:room.n",
+            "label": "room (noun)",
+            "kind": "lexical",
+            "cefr": "A1",
+            "belief": 0.25
+          }
+        ],
+        "mastered_prerequisites": [
+          {
+            "id": "gram:basic_clause",
+            "label": "basic clause",
+            "kind": "grammatical",
+            "cefr": "A1",
+            "belief": 0.9
+          },
+          {
+            "id": "gram:past_simple",
+            "label": "past simple",
+            "kind": "grammatical",
+            "cefr": "A2",
+            "belief": 0.9
+          },
+          {
+            "id": "gram:present_simple",
+            "label": "present simple",
+            "kind": "grammatical",
+            "cefr": "A1",
+            "belief": 0.9
+          },
+          {
+            "id": "gram:transitive_svo",
+            "label": "transitive SVO clause",
+            "kind": "grammatical",
+            "cefr": "A1",
+            "belief": 0.9
+          }
+        ],
+        "unmastered_prerequisites": []
+      },
+      "option_a_targets": [
+        {
+          "id": "lex:room.n",
+          "label": "room (noun)",
+          "kind": "lexical",
+          "cefr": "A1",
+          "pos": "NOUN",
+          "gloss": "CEFR A1 noun item",
+          "examples": []
+        },
+        {
+          "id": "lex:hotel.n",
+          "label": "hotel (noun)",
+          "kind": "lexical",
+          "cefr": "A1",
+          "pos": "NOUN",
+          "gloss": "a place where travelers pay to sleep",
+          "examples": []
+        },
+        {
+          "id": "gram:passive",
+          "label": "passive voice",
+          "kind": "grammatical",
+          "cefr": "B1",
+          "pos": null,
+          "gloss": "Use be + past participle when the receiver of an action is the subject.",
+          "examples": [
+            "The room was cleaned this morning."
+          ]
+        }
+      ],
+      "option_b_targets": [
+        {
+          "id": "lex:room.n",
+          "label": "room (noun)",
+          "kind": "lexical",
+          "cefr": "A1",
+          "pos": "NOUN",
+          "gloss": "CEFR A1 noun item",
+          "examples": []
+        },
+        {
+          "id": "lex:hotel.n",
+          "label": "hotel (noun)",
+          "kind": "lexical",
+          "cefr": "A1",
+          "pos": "NOUN",
+          "gloss": "a place where travelers pay to sleep",
+          "examples": []
+        },
+        {
+          "id": "gram:passive",
+          "label": "passive voice",
+          "kind": "grammatical",
+          "cefr": "B1",
+          "pos": null,
+          "gloss": "Use be + past participle when the receiver of an action is the subject.",
+          "examples": [
+            "The room was cleaned this morning."
+          ]
+        }
+      ]
+    },
+    {
+      "comparison_review_id": "V3F018",
+      "target_cefr": "A2",
+      "scenario": "planning a weekend",
+      "learner_state": {
+        "target_cefr": "A2",
+        "declared_weaknesses": [
+          {
+            "id": "gram:adverbs_of_frequency",
+            "label": "adverbs of frequency",
+            "kind": "grammatical",
+            "cefr": "A2",
+            "belief": 0.2
+          },
+          {
+            "id": "gram:comparative",
+            "label": "comparative adjectives",
+            "kind": "grammatical",
+            "cefr": "A2",
+            "belief": 0.3
+          },
+          {
+            "id": "lex:plan.n",
+            "label": "plan (noun)",
+            "kind": "lexical",
+            "cefr": "A1",
+            "belief": 0.25
+          },
+          {
+            "id": "lex:weekend.n",
+            "label": "weekend (noun)",
+            "kind": "lexical",
+            "cefr": "A1",
+            "belief": 0.25
+          }
+        ],
+        "mastered_prerequisites": [
+          {
+            "id": "gram:basic_clause",
+            "label": "basic clause",
+            "kind": "grammatical",
+            "cefr": "A1",
+            "belief": 0.9
+          },
+          {
+            "id": "gram:be_verb_predicative",
+            "label": "be + complement",
+            "kind": "grammatical",
+            "cefr": "A1",
+            "belief": 0.9
+          }
+        ],
+        "unmastered_prerequisites": [
+          {
+            "id": "gram:present_simple",
+            "label": "present simple",
+            "kind": "grammatical",
+            "cefr": "A1",
+            "belief": 0.05
+          }
+        ]
+      },
+      "option_a_targets": [
+        {
+          "id": "lex:plan.n",
+          "label": "plan (noun)",
+          "kind": "lexical",
+          "cefr": "A1",
+          "pos": "NOUN",
+          "gloss": "CEFR A1 noun item",
+          "examples": []
+        },
+        {
+          "id": "lex:weekend.n",
+          "label": "weekend (noun)",
+          "kind": "lexical",
+          "cefr": "A1",
+          "pos": "NOUN",
+          "gloss": "CEFR A1 noun item",
+          "examples": []
+        },
+        {
+          "id": "gram:comparative",
+          "label": "comparative adjectives",
+          "kind": "grammatical",
+          "cefr": "A2",
+          "pos": null,
+          "gloss": "Compare two things with -er or more.",
+          "examples": [
+            "This room is cheaper than that one."
+          ]
+        }
+      ],
+      "option_b_targets": [
+        {
+          "id": "lex:plan.n",
+          "label": "plan (noun)",
+          "kind": "lexical",
+          "cefr": "A1",
+          "pos": "NOUN",
+          "gloss": "CEFR A1 noun item",
+          "examples": []
+        },
+        {
+          "id": "lex:weekend.n",
+          "label": "weekend (noun)",
+          "kind": "lexical",
+          "cefr": "A1",
+          "pos": "NOUN",
+          "gloss": "CEFR A1 noun item",
+          "examples": []
+        },
+        {
+          "id": "gram:adverbs_of_frequency",
+          "label": "adverbs of frequency",
+          "kind": "grammatical",
+          "cefr": "A2",
+          "pos": null,
+          "gloss": "Use always, usually, often, sometimes, and never with present habits.",
+          "examples": [
+            "I usually drink coffee in the morning."
+          ]
+        }
+      ]
+    },
+    {
+      "comparison_review_id": "V3F029",
+      "target_cefr": "B1",
+      "scenario": "renting an apartment",
+      "learner_state": {
+        "target_cefr": "B1",
+        "declared_weaknesses": [
+          {
+            "id": "gram:relative_clause_subject",
+            "label": "subject relative clause",
+            "kind": "grammatical",
+            "cefr": "B1",
+            "belief": 0.25
+          },
+          {
+            "id": "lex:bedroom.n",
+            "label": "bedroom (noun)",
+            "kind": "lexical",
+            "cefr": "A1",
+            "belief": 0.25
+          },
+          {
+            "id": "lex:kitchen.n",
+            "label": "kitchen (noun)",
+            "kind": "lexical",
+            "cefr": "A1",
+            "belief": 0.25
+          }
+        ],
+        "mastered_prerequisites": [
+          {
+            "id": "gram:basic_clause",
+            "label": "basic clause",
+            "kind": "grammatical",
+            "cefr": "A1",
+            "belief": 0.9
+          },
+          {
+            "id": "gram:transitive_svo",
+            "label": "transitive SVO clause",
+            "kind": "grammatical",
+            "cefr": "A1",
+            "belief": 0.9
+          }
+        ],
+        "unmastered_prerequisites": []
+      },
+      "option_a_targets": [
+        {
+          "id": "lex:kitchen.n",
+          "label": "kitchen (noun)",
+          "kind": "lexical",
+          "cefr": "A1",
+          "pos": "NOUN",
+          "gloss": "CEFR A1 noun item",
+          "examples": []
+        },
+        {
+          "id": "lex:bedroom.n",
+          "label": "bedroom (noun)",
+          "kind": "lexical",
+          "cefr": "A1",
+          "pos": "NOUN",
+          "gloss": "CEFR A1 noun item",
+          "examples": []
+        },
+        {
+          "id": "gram:relative_clause_subject",
+          "label": "subject relative clause",
+          "kind": "grammatical",
+          "cefr": "B1",
+          "pos": null,
+          "gloss": "Use who, which, or that as the subject of a relative clause.",
+          "examples": [
+            "The woman who works here is helpful."
+          ]
+        }
+      ],
+      "option_b_targets": [
+        {
+          "id": "lex:kitchen.n",
+          "label": "kitchen (noun)",
+          "kind": "lexical",
+          "cefr": "A1",
+          "pos": "NOUN",
+          "gloss": "CEFR A1 noun item",
+          "examples": []
+        },
+        {
+          "id": "lex:bedroom.n",
+          "label": "bedroom (noun)",
+          "kind": "lexical",
+          "cefr": "A1",
+          "pos": "NOUN",
+          "gloss": "CEFR A1 noun item",
+          "examples": []
+        },
+        {
+          "id": "gram:relative_clause_subject",
+          "label": "subject relative clause",
+          "kind": "grammatical",
+          "cefr": "B1",
+          "pos": null,
+          "gloss": "Use who, which, or that as the subject of a relative clause.",
+          "examples": [
+            "The woman who works here is helpful."
+          ]
+        }
+      ]
+    },
+    {
+      "comparison_review_id": "V3F035",
+      "target_cefr": "B1",
+      "scenario": "checking into a hotel",
+      "learner_state": {
+        "target_cefr": "B1",
+        "declared_weaknesses": [
+          {
+            "id": "gram:past_continuous",
+            "label": "past continuous",
+            "kind": "grammatical",
+            "cefr": "B1",
+            "belief": 0.2
+          },
+          {
+            "id": "gram:relative_clause_subject",
+            "label": "subject relative clause",
+            "kind": "grammatical",
+            "cefr": "B1",
+            "belief": 0.3
+          },
+          {
+            "id": "lex:hotel.n",
+            "label": "hotel (noun)",
+            "kind": "lexical",
+            "cefr": "A1",
+            "belief": 0.25
+          },
+          {
+            "id": "lex:room.n",
+            "label": "room (noun)",
+            "kind": "lexical",
+            "cefr": "A1",
+            "belief": 0.25
+          }
+        ],
+        "mastered_prerequisites": [
+          {
+            "id": "gram:basic_clause",
+            "label": "basic clause",
+            "kind": "grammatical",
+            "cefr": "A1",
+            "belief": 0.9
+          },
+          {
+            "id": "gram:be_verb_predicative",
+            "label": "be + complement",
+            "kind": "grammatical",
+            "cefr": "A1",
+            "belief": 0.9
+          },
+          {
+            "id": "gram:present_continuous",
+            "label": "present continuous",
+            "kind": "grammatical",
+            "cefr": "A2",
+            "belief": 0.9
+          },
+          {
+            "id": "gram:present_simple",
+            "label": "present simple",
+            "kind": "grammatical",
+            "cefr": "A1",
+            "belief": 0.9
+          },
+          {
+            "id": "gram:transitive_svo",
+            "label": "transitive SVO clause",
+            "kind": "grammatical",
+            "cefr": "A1",
+            "belief": 0.9
+          }
+        ],
+        "unmastered_prerequisites": [
+          {
+            "id": "gram:past_simple",
+            "label": "past simple",
+            "kind": "grammatical",
+            "cefr": "A2",
+            "belief": 0.05
+          }
+        ]
+      },
+      "option_a_targets": [
+        {
+          "id": "lex:room.n",
+          "label": "room (noun)",
+          "kind": "lexical",
+          "cefr": "A1",
+          "pos": "NOUN",
+          "gloss": "CEFR A1 noun item",
+          "examples": []
+        },
+        {
+          "id": "lex:hotel.n",
+          "label": "hotel (noun)",
+          "kind": "lexical",
+          "cefr": "A1",
+          "pos": "NOUN",
+          "gloss": "a place where travelers pay to sleep",
+          "examples": []
+        },
+        {
+          "id": "gram:past_continuous",
+          "label": "past continuous",
+          "kind": "grammatical",
+          "cefr": "B1",
+          "pos": null,
+          "gloss": "Use was/were + -ing for an action in progress in the past.",
+          "examples": [
+            "I was waiting when you called."
+          ]
+        }
+      ],
+      "option_b_targets": [
+        {
+          "id": "lex:room.n",
+          "label": "room (noun)",
+          "kind": "lexical",
+          "cefr": "A1",
+          "pos": "NOUN",
+          "gloss": "CEFR A1 noun item",
+          "examples": []
+        },
+        {
+          "id": "lex:hotel.n",
+          "label": "hotel (noun)",
+          "kind": "lexical",
+          "cefr": "A1",
+          "pos": "NOUN",
+          "gloss": "a place where travelers pay to sleep",
+          "examples": []
+        },
+        {
+          "id": "gram:relative_clause_subject",
+          "label": "subject relative clause",
+          "kind": "grammatical",
+          "cefr": "B1",
+          "pos": null,
+          "gloss": "Use who, which, or that as the subject of a relative clause.",
+          "examples": [
+            "The woman who works here is helpful."
+          ]
+        }
+      ]
+    },
+    {
+      "comparison_review_id": "V3F012",
+      "target_cefr": "A2",
+      "scenario": "asking for directions",
+      "learner_state": {
+        "target_cefr": "A2",
+        "declared_weaknesses": [
+          {
+            "id": "gram:future_going_to",
+            "label": "going to future",
+            "kind": "grammatical",
+            "cefr": "A2",
+            "belief": 0.2
+          },
+          {
+            "id": "gram:past_simple",
+            "label": "past simple",
+            "kind": "grammatical",
+            "cefr": "A2",
+            "belief": 0.3
+          },
+          {
+            "id": "lex:street.n",
+            "label": "street (noun)",
+            "kind": "lexical",
+            "cefr": "A1",
+            "belief": 0.25
+          },
+          {
+            "id": "lex:turn.v",
+            "label": "turn (verb)",
+            "kind": "lexical",
+            "cefr": "A1",
+            "belief": 0.25
+          }
+        ],
+        "mastered_prerequisites": [
+          {
+            "id": "gram:basic_clause",
+            "label": "basic clause",
+            "kind": "grammatical",
+            "cefr": "A1",
+            "belief": 0.9
+          },
+          {
+            "id": "gram:present_simple",
+            "label": "present simple",
+            "kind": "grammatical",
+            "cefr": "A1",
+            "belief": 0.9
+          }
+        ],
+        "unmastered_prerequisites": [
+          {
+            "id": "gram:be_verb_predicative",
+            "label": "be + complement",
+            "kind": "grammatical",
+            "cefr": "A1",
+            "belief": 0.05
+          }
+        ]
+      },
+      "option_a_targets": [
+        {
+          "id": "lex:turn.v",
+          "label": "turn (verb)",
+          "kind": "lexical",
+          "cefr": "A1",
+          "pos": "VERB",
+          "gloss": "CEFR A1 verb item",
+          "examples": []
+        },
+        {
+          "id": "lex:street.n",
+          "label": "street (noun)",
+          "kind": "lexical",
+          "cefr": "A1",
+          "pos": "NOUN",
+          "gloss": "CEFR A1 noun item",
+          "examples": []
+        },
+        {
+          "id": "gram:past_simple",
+          "label": "past simple",
+          "kind": "grammatical",
+          "cefr": "A2",
+          "pos": null,
+          "gloss": "Use regular or irregular past forms for finished past events.",
+          "examples": [
+            "We visited the museum yesterday."
+          ]
+        }
+      ],
+      "option_b_targets": [
+        {
+          "id": "lex:turn.v",
+          "label": "turn (verb)",
+          "kind": "lexical",
+          "cefr": "A1",
+          "pos": "VERB",
+          "gloss": "CEFR A1 verb item",
+          "examples": []
+        },
+        {
+          "id": "lex:street.n",
+          "label": "street (noun)",
+          "kind": "lexical",
+          "cefr": "A1",
+          "pos": "NOUN",
+          "gloss": "CEFR A1 noun item",
+          "examples": []
+        },
+        {
+          "id": "gram:future_going_to",
+          "label": "going to future",
+          "kind": "grammatical",
+          "cefr": "A2",
+          "pos": null,
+          "gloss": "Use be going to for plans and predictions.",
+          "examples": [
+            "We are going to rent an apartment."
+          ]
+        }
+      ]
+    },
+    {
+      "comparison_review_id": "V3F020",
+      "target_cefr": "A2",
+      "scenario": "scheduling a workplace meeting",
+      "learner_state": {
+        "target_cefr": "A2",
+        "declared_weaknesses": [
+          {
+            "id": "gram:future_going_to",
+            "label": "going to future",
+            "kind": "grammatical",
+            "cefr": "A2",
+            "belief": 0.2
+          },
+          {
+            "id": "gram:past_simple",
+            "label": "past simple",
+            "kind": "grammatical",
+            "cefr": "A2",
+            "belief": 0.3
+          },
+          {
+            "id": "lex:email.n",
+            "label": "email (noun)",
+            "kind": "lexical",
+            "cefr": "A1",
+            "belief": 0.25
+          },
+          {
+            "id": "lex:office.n",
+            "label": "office (noun)",
+            "kind": "lexical",
+            "cefr": "A1",
+            "belief": 0.25
+          }
+        ],
+        "mastered_prerequisites": [
+          {
+            "id": "gram:basic_clause",
+            "label": "basic clause",
+            "kind": "grammatical",
+            "cefr": "A1",
+            "belief": 0.9
+          },
+          {
+            "id": "gram:present_simple",
+            "label": "present simple",
+            "kind": "grammatical",
+            "cefr": "A1",
+            "belief": 0.9
+          }
+        ],
+        "unmastered_prerequisites": [
+          {
+            "id": "gram:be_verb_predicative",
+            "label": "be + complement",
+            "kind": "grammatical",
+            "cefr": "A1",
+            "belief": 0.05
+          }
+        ]
+      },
+      "option_a_targets": [
+        {
+          "id": "lex:office.n",
+          "label": "office (noun)",
+          "kind": "lexical",
+          "cefr": "A1",
+          "pos": "NOUN",
+          "gloss": "CEFR A1 noun item",
+          "examples": []
+        },
+        {
+          "id": "lex:email.n",
+          "label": "email (noun)",
+          "kind": "lexical",
+          "cefr": "A1",
+          "pos": "NOUN",
+          "gloss": "CEFR A1 noun item",
+          "examples": []
+        },
+        {
+          "id": "gram:past_simple",
+          "label": "past simple",
+          "kind": "grammatical",
+          "cefr": "A2",
+          "pos": null,
+          "gloss": "Use regular or irregular past forms for finished past events.",
+          "examples": [
+            "We visited the museum yesterday."
+          ]
+        }
+      ],
+      "option_b_targets": [
+        {
+          "id": "lex:office.n",
+          "label": "office (noun)",
+          "kind": "lexical",
+          "cefr": "A1",
+          "pos": "NOUN",
+          "gloss": "CEFR A1 noun item",
+          "examples": []
+        },
+        {
+          "id": "lex:email.n",
+          "label": "email (noun)",
+          "kind": "lexical",
+          "cefr": "A1",
+          "pos": "NOUN",
+          "gloss": "CEFR A1 noun item",
+          "examples": []
+        },
+        {
+          "id": "gram:future_going_to",
+          "label": "going to future",
+          "kind": "grammatical",
+          "cefr": "A2",
+          "pos": null,
+          "gloss": "Use be going to for plans and predictions.",
+          "examples": [
+            "We are going to rent an apartment."
+          ]
+        }
+      ]
+    }
+  ],
+  "immutable_sha256": "d447784a32870eb62c603eb4704e6064caaa028d78e46c4f3f377082705635a7"
+}

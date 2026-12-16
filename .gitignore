@@ -1,0 +1,18 @@
+# Credentials for the generation endpoint (see .env.example)
+.env
+
+# Generated runs and working results; only the frozen evidence bundle is tracked
+runs/
+results/*
+!results/README.md
+!results/frozen/
+!results/frozen/**
+
+# Regenerated figure
+paper_output/figures/
+
+# Python
+.venv/
+__pycache__/
+*.pyc
+.pytest_cache/

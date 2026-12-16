@@ -1,0 +1,19 @@
+{
+  "schema_version": 4,
+  "experiment_id": "english_personalization_v3",
+  "analysis_role": "secondary_automatic",
+  "protocol_seed": 20260710,
+  "bootstrap_iterations": 10000,
+  "config_sha256": "6c2619156a81be8b757db2e46e41337e7c935edf0f8b46e1cea5b3df60c86d12",
+  "analysis_git_revision": "84dabb1809bbd4d0e228d8d5917efa379c48dc96",
+  "analysis_source_sha256": {
+    "experiments/analyze_v3.py": "d7700a8cac957b5a1e8a13c7e3ba1eb4602fed2368919ef4d1796337c7a11634",
+    "experiments/run_v3.py": "021fafa5912bd0049d2b8aa2427986ffa36f30b76bf27448a4aa69126f13f891"
+  },
+  "analysis_artifacts": {
+    "v3_summary.json": "4f6fd5a1835f33361ce26dd39aff97293c90c215bd44ab26f71901b400edb092",
+    "condition_summary.csv": "dca59f933bd06b7311c0c6a92274458f4369e8dabb1e714cb475fa1d3ef07b75",
+    "automatic_comparisons.csv": "21603ea44c8412083427490816953df967c489ae92eb3859fc75a0133e25ec91"
+  },
+  "written_at": "2026-07-12T13:16:05.685487+00:00"
+}

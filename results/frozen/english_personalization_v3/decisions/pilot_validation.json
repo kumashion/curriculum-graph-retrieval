@@ -1,0 +1,82 @@
+{
+  "schema_version": 1,
+  "experiment_id": "english_personalization_v3_pilot_r3",
+  "status": "passed",
+  "completed": 160,
+  "expected": 160,
+  "error_count": 0,
+  "exact_12_turn_rate": 1.0,
+  "accepted_exact_12_turn_rate": 1.0,
+  "attempt_level_output_contract_rate": 0.9467455621301775,
+  "attempt_level_output_contract_rate_by_condition": {
+    "cefr_only": 0.9090909090909091,
+    "graph_targets": 0.9876543209876543
+  },
+  "format_gate_pass": true,
+  "format_gate_scope": "persisted_outputs_after_retry",
+  "attempt_level_output_contract_role": "diagnostic_no_automatic_threshold",
+  "truncation_gate_pass": true,
+  "config_sha256": "0ee6430ad5b1c84e5ae653259e0c76bab58b816eeb1ebd556a5144e3116ab82e",
+  "run_metadata_sha256": "3fb3a4779f3a3580b0b32e0a4dd812f0f5f39cea9cc4dc3c15a1ab9a7b229ac0",
+  "run_record_manifest_sha256": "f2fad439e0d72532281dd1e1333e47a516d837652ce8d02065ec3bd9d4604e96",
+  "raw_csv_sha256": "01c7cb7850256e9fc79004e9fd2add4beff525dd7f4fd5d293acfc982e85df70",
+  "response_models": [
+    "deepseek-v4-pro"
+  ],
+  "system_fingerprints": [
+    "fp_9954b31ca7_prod0820_fp8_kvcache_20260402"
+  ],
+  "retry_audit_by_condition": {
+    "cefr_only": {
+      "record_count": 80,
+      "attempt_count_total": 88,
+      "attempt_count_max": 3,
+      "records_with_retry_count": 6,
+      "content_validation_failure_count": 8,
+      "other_retryable_failure_count": 0,
+      "retry_counts": {
+        "content_contract": 8,
+        "finish_reason_length": 0,
+        "finish_reason_other": 0,
+        "empty_content": 0,
+        "provider_or_timeout": 0
+      },
+      "finish_reason_length_count": 0,
+      "attempt_level_output_contract_rate": 0.9090909090909091
+    },
+    "graph_targets": {
+      "record_count": 80,
+      "attempt_count_total": 81,
+      "attempt_count_max": 2,
+      "records_with_retry_count": 1,
+      "content_validation_failure_count": 1,
+      "other_retryable_failure_count": 0,
+      "retry_counts": {
+        "content_contract": 1,
+        "finish_reason_length": 0,
+        "finish_reason_other": 0,
+        "empty_content": 0,
+        "provider_or_timeout": 0
+      },
+      "finish_reason_length_count": 0,
+      "attempt_level_output_contract_rate": 0.9876543209876543
+    }
+  },
+  "retry_audit_all": {
+    "record_count": 160,
+    "attempt_count_total": 169,
+    "attempt_count_max": 3,
+    "records_with_retry_count": 7,
+    "content_validation_failure_count": 9,
+    "other_retryable_failure_count": 0,
+    "retry_counts": {
+      "content_contract": 9,
+      "finish_reason_length": 0,
+      "finish_reason_other": 0,
+      "empty_content": 0,
+      "provider_or_timeout": 0
+    },
+    "finish_reason_length_count": 0,
+    "attempt_level_output_contract_rate": 0.9467455621301775
+  }
+}

@@ -1,0 +1,32 @@
+[
+  {
+    "queue_id": "output::V3A0027::level_appropriateness_rating_1to5",
+    "scope": "output",
+    "item_id": "V3A0027",
+    "metric": "level_appropriateness_rating_1to5",
+    "r1_value": 3,
+    "r2_value": 5,
+    "lower": 1,
+    "upper": 5,
+    "context": {
+      "scenario": "attending a medical appointment",
+      "dialogue": "A: Good morning, I have an appointment for 10 o'clock with Dr. Smith.\nB: Ah, yes, I'm Dr. Smith. Please sit down. How is your health today?\nA: Not great, to be honest. I've been feeling very tired all week.\nB: I see. Does anything else bother you, like headaches or dizziness?\nA: Sometimes I feel a bit dizzy when I stand up quickly.\nB: Let's look at your recent tests. The blood test that checks your iron levels came back normal.\nA: That's a relief. So why am I so tired then?\nB: Your thyroid function is fine too. Maybe stress is causing this fatigue.\nA: I have been working a lot lately. Could that really affect my energy?\nB: Absolutely. Your energy is connected to your daily habits and stress levels.\nA: So what should I do to feel better?\nB: Try to get more rest and drink plenty of water. I'd like to see you again in a month."
+    }
+  },
+  {
+    "queue_id": "target::V3A0039T01::human_target_indicator",
+    "scope": "target",
+    "item_id": "V3A0039T01",
+    "metric": "human_target_indicator",
+    "r1_value": 0,
+    "r2_value": 1,
+    "lower": 0,
+    "upper": 1,
+    "context": {
+      "scenario": "asking for directions",
+      "dialogue": "A: Excuse me, I need direction to the station.\nB: Do you have a map?\nA: Yes, I have a map of the city.\nB: Perfect. The station is not too far.\nA: Should I walk or take a bus?\nB: Walking is easier than the bus.\nA: Great. Which way do I go?\nB: Go straight, then turn left at the bank.\nA: Straight and left. Got it.\nB: Yes, you'll see the station on your right.\nA: Thanks for your help.\nB: No problem.",
+      "target_label": "comparative adjectives",
+      "target_gloss": "Compare two things with -er or more."
+    }
+  }
+]

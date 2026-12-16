@@ -1,0 +1,43 @@
+experiment_id: deepseek_mode_selection_v1
+seed: 20260710
+max_workers: 2
+require_clean_git: true
+runs_dir: runs/dev-mode-selection
+results_dir: results/dev-mode-selection
+
+# Two fixed prompts per condition. Each condition includes one A2 and one B1
+# profile, while the ten prompts cover every authored scenario twice.
+prompts:
+  - {profile: P1, scenario: ordering at a cafe, condition: cefr_only, index: 0}
+  - {profile: P2, scenario: checking into a hotel, condition: cefr_only, index: 0}
+  - {profile: P4, scenario: asking for directions, condition: profile_prompt, index: 0}
+  - {profile: P3, scenario: a job interview small-talk, condition: profile_prompt, index: 0}
+  - {profile: P1, scenario: renting an apartment, condition: target_list, index: 0}
+  - {profile: P2, scenario: ordering at a cafe, condition: target_list, index: 0}
+  - {profile: P4, scenario: checking into a hotel, condition: full_kg, index: 0}
+  - {profile: P3, scenario: asking for directions, condition: full_kg, index: 0}
+  - {profile: P1, scenario: a job interview small-talk, condition: wrong_profile, index: 0}
+  - {profile: P2, scenario: renting an apartment, condition: wrong_profile, index: 0}
+
+modes:
+  thinking:
+    thinking: enabled
+    reasoning_effort: high
+    max_tokens: 8192
+    temperature: null
+    top_p: null
+    timeout_seconds: 300
+    max_attempts: 5
+  nonthinking:
+    thinking: disabled
+    reasoning_effort: null
+    max_tokens: 8192
+    temperature: 0.7
+    top_p: 1.0
+    timeout_seconds: 300
+    max_attempts: 5
+
+selection_rule:
+  ordinal_noninferiority_margin: -0.5
+  correct_natural_rate_margin: -0.05
+  tie_breaker: thinking

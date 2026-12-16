@@ -1,0 +1,4 @@
+target_kind,analysis_role,reference_definition,interpretation,n,true_positive,false_positive,false_negative,true_negative,precision,recall,f1,raw_agreement
+overall,automatic_occurrence_vs_combined_human_proxy,combined_correct_and_natural,proxy_concordance_not_matcher_error,480,223,22,13,222,0.9102040816326531,0.9449152542372882,0.9272349272349272,0.9270833333333334
+lexical,automatic_occurrence_vs_combined_human_proxy,combined_correct_and_natural,proxy_concordance_not_matcher_error,320,174,1,5,140,0.9942857142857143,0.9720670391061452,0.983050847457627,0.98125
+grammatical,automatic_occurrence_vs_combined_human_proxy,combined_correct_and_natural,proxy_concordance_not_matcher_error,160,49,21,8,82,0.7,0.8596491228070176,0.7716535433070866,0.81875

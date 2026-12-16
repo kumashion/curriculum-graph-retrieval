@@ -1,0 +1,27 @@
+{
+  "schema_version": 1,
+  "status": "approved",
+  "experiment_id": "english_personalization_v3",
+  "approved_at": "2026-07-11T20:50:04.579050+00:00",
+  "approved_by": "project-author",
+  "decision_note": "Pilot r3 passed strict machine validation and the predeclared 160-dialogue content-quality gate.",
+  "full_config_path": "experiments/config-v3.yaml",
+  "full_config_sha256": "6c2619156a81be8b757db2e46e41337e7c935edf0f8b46e1cea5b3df60c86d12",
+  "pilot_config_path": "experiments/config-v3-pilot.yaml",
+  "pilot_config_sha256": "0ee6430ad5b1c84e5ae653259e0c76bab58b816eeb1ebd556a5144e3116ab82e",
+  "pilot_validation_path": "results/v3-pilot-r3/pilot_validation.json",
+  "pilot_validation_sha256": "b255175dbbf11b2ad63f071e8cf70e7309c16c350cf06d47ee24592542eced68",
+  "quality_decision_path": "paper_output/v3_pilot_quality_decision.json",
+  "quality_decision_sha256": "cedee80bf30ac7811921f3de3e36efbe1fd77b01ee4da41a1d18f831a6f2aec9",
+  "quality_decision_summary": {
+    "schema_version": 1,
+    "status": "approved",
+    "content_quality_passed": true,
+    "experiment_id": "english_personalization_v3_pilot_r3",
+    "approved_by": "project-development-review",
+    "dialogues_reviewed": 160,
+    "config_sha256": "0ee6430ad5b1c84e5ae653259e0c76bab58b816eeb1ebd556a5144e3116ab82e",
+    "pilot_validation_sha256": "b255175dbbf11b2ad63f071e8cf70e7309c16c350cf06d47ee24592542eced68",
+    "run_record_manifest_sha256": "f2fad439e0d72532281dd1e1333e47a516d837652ce8d02065ec3bd9d4604e96"
+  }
+}

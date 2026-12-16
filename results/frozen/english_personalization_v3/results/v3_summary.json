@@ -1,0 +1,207 @@
+{
+  "schema_version": 4,
+  "experiment_id": "english_personalization_v3",
+  "stage": "full",
+  "row_count": 800,
+  "expected_row_count": 800,
+  "exact_12_turn_rate": 1.0,
+  "relaxed_10to14_alternating_rate": 1.0,
+  "format_gate_pass": true,
+  "condition_rows": [
+    {
+      "condition": "cefr_only",
+      "metric": "format_exact_12_turn",
+      "n": 400,
+      "mean": 1.0
+    },
+    {
+      "condition": "cefr_only",
+      "metric": "format_relaxed_10to14_alternating",
+      "n": 400,
+      "mean": 1.0
+    },
+    {
+      "condition": "cefr_only",
+      "metric": "same_cefr_counterfactual_selectivity",
+      "n": 400,
+      "mean": 0.006666666666666666
+    },
+    {
+      "condition": "cefr_only",
+      "metric": "intended_frontier_recall",
+      "n": 400,
+      "mean": 0.33499999999999996
+    },
+    {
+      "condition": "cefr_only",
+      "metric": "counterfactual_frontier_recall",
+      "n": 400,
+      "mean": 0.3283333333333333
+    },
+    {
+      "condition": "cefr_only",
+      "metric": "visible_target_recall",
+      "n": 0,
+      "mean": null
+    },
+    {
+      "condition": "cefr_only",
+      "metric": "in_level_rate_lower_bound",
+      "n": 400,
+      "mean": 0.8887684001846108
+    },
+    {
+      "condition": "cefr_only",
+      "metric": "above_level_violation_rate_upper_bound",
+      "n": 400,
+      "mean": 0.11123159981538924
+    },
+    {
+      "condition": "graph_targets",
+      "metric": "format_exact_12_turn",
+      "n": 400,
+      "mean": 1.0
+    },
+    {
+      "condition": "graph_targets",
+      "metric": "format_relaxed_10to14_alternating",
+      "n": 400,
+      "mean": 1.0
+    },
+    {
+      "condition": "graph_targets",
+      "metric": "same_cefr_counterfactual_selectivity",
+      "n": 400,
+      "mean": 0.5958333333333333
+    },
+    {
+      "condition": "graph_targets",
+      "metric": "intended_frontier_recall",
+      "n": 400,
+      "mean": 0.9333333333333333
+    },
+    {
+      "condition": "graph_targets",
+      "metric": "counterfactual_frontier_recall",
+      "n": 400,
+      "mean": 0.33749999999999997
+    },
+    {
+      "condition": "graph_targets",
+      "metric": "visible_target_recall",
+      "n": 400,
+      "mean": 0.9333333333333333
+    },
+    {
+      "condition": "graph_targets",
+      "metric": "in_level_rate_lower_bound",
+      "n": 400,
+      "mean": 0.8877921342866608
+    },
+    {
+      "condition": "graph_targets",
+      "metric": "above_level_violation_rate_upper_bound",
+      "n": 400,
+      "mean": 0.11220786571333921
+    }
+  ],
+  "automatic_comparisons": [
+    {
+      "contrast": "graph_targets_minus_cefr_only",
+      "metric": "same_cefr_counterfactual_selectivity",
+      "first_condition": "graph_targets",
+      "second_condition": "cefr_only",
+      "mean_difference_first_minus_second": 0.5891666666666667,
+      "cluster_bootstrap_ci95_low": 0.4866666666666667,
+      "cluster_bootstrap_ci95_high": 0.6866666666666668,
+      "cluster_count": 40,
+      "pair_cluster_count": 4,
+      "scenario_cluster_count": 10,
+      "bootstrap_design": "crossed_pair_and_scenario_cluster_resampling",
+      "bootstrap_iterations": 10000,
+      "seed": 20260710,
+      "analysis_role": "secondary_automatic"
+    },
+    {
+      "contrast": "graph_targets_minus_cefr_only",
+      "metric": "in_level_rate_lower_bound",
+      "first_condition": "graph_targets",
+      "second_condition": "cefr_only",
+      "mean_difference_first_minus_second": -0.0009762658979499628,
+      "cluster_bootstrap_ci95_low": -0.018110410441487697,
+      "cluster_bootstrap_ci95_high": 0.01909446246779053,
+      "cluster_count": 40,
+      "pair_cluster_count": 4,
+      "scenario_cluster_count": 10,
+      "bootstrap_design": "crossed_pair_and_scenario_cluster_resampling",
+      "bootstrap_iterations": 10000,
+      "seed": 20260710,
+      "analysis_role": "secondary_automatic"
+    }
+  ],
+  "accepted_exact_12_turn_rate": 1.0,
+  "attempt_level_output_contract_rate": 0.9489916963226572,
+  "attempt_level_output_contract_rate_by_condition": {
+    "cefr_only": 0.9433962264150944,
+    "graph_targets": 0.954653937947494
+  },
+  "format_gate_scope": "persisted_outputs_after_retry",
+  "attempt_level_output_contract_role": "diagnostic_no_automatic_threshold",
+  "retry_audit": {
+    "by_condition": {
+      "cefr_only": {
+        "record_count": 400,
+        "attempt_count_total": 424,
+        "attempt_count_max": 3,
+        "records_with_retry_count": 23,
+        "content_validation_failure_count": 24,
+        "other_retryable_failure_count": 0,
+        "retry_counts": {
+          "content_contract": 24,
+          "finish_reason_length": 0,
+          "finish_reason_other": 0,
+          "empty_content": 0,
+          "provider_or_timeout": 0
+        },
+        "finish_reason_length_count": 0,
+        "attempt_level_output_contract_rate": 0.9433962264150944
+      },
+      "graph_targets": {
+        "record_count": 400,
+        "attempt_count_total": 419,
+        "attempt_count_max": 3,
+        "records_with_retry_count": 18,
+        "content_validation_failure_count": 19,
+        "other_retryable_failure_count": 0,
+        "retry_counts": {
+          "content_contract": 19,
+          "finish_reason_length": 0,
+          "finish_reason_other": 0,
+          "empty_content": 0,
+          "provider_or_timeout": 0
+        },
+        "finish_reason_length_count": 0,
+        "attempt_level_output_contract_rate": 0.954653937947494
+      }
+    },
+    "all": {
+      "record_count": 800,
+      "attempt_count_total": 843,
+      "attempt_count_max": 3,
+      "records_with_retry_count": 41,
+      "content_validation_failure_count": 43,
+      "other_retryable_failure_count": 0,
+      "retry_counts": {
+        "content_contract": 43,
+        "finish_reason_length": 0,
+        "finish_reason_other": 0,
+        "empty_content": 0,
+        "provider_or_timeout": 0
+      },
+      "finish_reason_length_count": 0,
+      "attempt_level_output_contract_rate": 0.9489916963226572
+    }
+  },
+  "truncation_gate_pass": true,
+  "run_record_manifest_sha256": "7448a9b8f814fdb9748578cbeaa5a4c52805837a10f661dfb22d87447f8c2f39"
+}

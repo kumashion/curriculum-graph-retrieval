@@ -1,0 +1,116 @@
+{
+  "schema_version": 1,
+  "experiment_id": "english_personalization_v3",
+  "analysis_role": "runtime_cache_and_duplicate_diagnostic",
+  "record_count": 800,
+  "response_id_duplicates": {
+    "duplicate_excess_count": 0,
+    "duplicate_group_count": 0,
+    "max_multiplicity": 1
+  },
+  "exact_dialogue_duplicates": {
+    "duplicate_excess_count": 0,
+    "duplicate_group_count": 0,
+    "max_multiplicity": 1
+  },
+  "normalized_dialogue_duplicates": {
+    "duplicate_excess_count": 0,
+    "duplicate_group_count": 0,
+    "max_multiplicity": 1
+  },
+  "prompt_hash_group_count": 100,
+  "max_records_per_prompt_hash": 20,
+  "within_prompt_exact_duplicate_excess_count": 0,
+  "cache_accounting_failure_count": 0,
+  "cache_accounting_failure_response_ids": [],
+  "cached_prompt_tokens": {
+    "mean": 512.0,
+    "min": 512.0,
+    "max": 512.0
+  },
+  "retry_counts": {
+    "content_contract": 43,
+    "empty_content": 0,
+    "finish_reason_length": 0,
+    "finish_reason_other": 0,
+    "provider_or_timeout": 0
+  },
+  "finish_reasons": {
+    "stop": 800
+  },
+  "response_models": [
+    "deepseek-v4-pro"
+  ],
+  "system_fingerprints": [
+    "fp_9954b31ca7_prod0820_fp8_kvcache_20260402"
+  ],
+  "elapsed_reasoning_token_pearson_r": 0.909072855727028,
+  "chronological_quartiles": [
+    {
+      "segment": 1,
+      "chronological_positions": [
+        1,
+        200
+      ],
+      "n": 200,
+      "mean_elapsed_seconds": 15.848640000002343,
+      "median_elapsed_seconds": 13.093499999959022,
+      "mean_reasoning_tokens": 960.06,
+      "mean_completion_tokens": 1101.79,
+      "mean_cached_prompt_tokens": 512.0,
+      "min_cached_prompt_tokens": 512.0,
+      "max_cached_prompt_tokens": 512.0
+    },
+    {
+      "segment": 2,
+      "chronological_positions": [
+        201,
+        400
+      ],
+      "n": 200,
+      "mean_elapsed_seconds": 18.080840000000897,
+      "median_elapsed_seconds": 16.07850000000326,
+      "mean_reasoning_tokens": 1120.995,
+      "mean_completion_tokens": 1262.705,
+      "mean_cached_prompt_tokens": 512.0,
+      "min_cached_prompt_tokens": 512.0,
+      "max_cached_prompt_tokens": 512.0
+    },
+    {
+      "segment": 3,
+      "chronological_positions": [
+        401,
+        600
+      ],
+      "n": 200,
+      "mean_elapsed_seconds": 17.07906499999808,
+      "median_elapsed_seconds": 14.422000000078697,
+      "mean_reasoning_tokens": 977.505,
+      "mean_completion_tokens": 1151.42,
+      "mean_cached_prompt_tokens": 512.0,
+      "min_cached_prompt_tokens": 512.0,
+      "max_cached_prompt_tokens": 512.0
+    },
+    {
+      "segment": 4,
+      "chronological_positions": [
+        601,
+        800
+      ],
+      "n": 200,
+      "mean_elapsed_seconds": 17.96163500000257,
+      "median_elapsed_seconds": 14.53149999998277,
+      "mean_reasoning_tokens": 1012.49,
+      "mean_completion_tokens": 1185.965,
+      "mean_cached_prompt_tokens": 512.0,
+      "min_cached_prompt_tokens": 512.0,
+      "max_cached_prompt_tokens": 512.0
+    }
+  ],
+  "status": "passed",
+  "config_sha256": "6c2619156a81be8b757db2e46e41337e7c935edf0f8b46e1cea5b3df60c86d12",
+  "run_record_manifest_sha256": "7448a9b8f814fdb9748578cbeaa5a4c52805837a10f661dfb22d87447f8c2f39",
+  "raw_csv_sha256": "d19d50ba9fbb67a8208eb7961bfdb2a2e72169eecee6ce96d562fe466669367d",
+  "run_metadata_sha256": "cd8c660c556ea74660dbc2b2583f86efd98ff6a8fdc423d70b15ba4fc31c9236",
+  "audit_source_sha256": "745fdb6ce4fd035bb0122700ef621cf6144c3631f1de7298a5a2637a17f1387d"
+}

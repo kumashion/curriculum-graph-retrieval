@@ -1,0 +1,20 @@
+{
+  "schema_version": 1,
+  "status": "locked",
+  "model_selection_record_status": "LOCKED",
+  "experiment_id": "deepseek_mode_selection_v1",
+  "generator_model": "provider-model-version",
+  "endpoint": "https://api.provider.example/v1",
+  "mode_selection_config_sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "model_selection_record_sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "selected_mode": "thinking",
+  "selected_generation": {
+    "thinking": "enabled",
+    "reasoning_effort": "high",
+    "temperature": null,
+    "top_p": null,
+    "max_tokens": 8192,
+    "timeout_seconds": 300,
+    "max_attempts": 5
+  }
+}

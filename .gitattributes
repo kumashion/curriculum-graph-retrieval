@@ -1,0 +1,7 @@
+# Store and check out every file byte for byte, on every platform.
+# The run metadata, decision locks and MANIFEST.json record SHA-256 hashes of
+# code, data and evidence files, and those files mix LF and CRLF line endings
+# exactly as they were when the experiment ran. Any end-of-line conversion
+# (for example Git for Windows' default core.autocrlf=true) would break the
+# hash checks.
+* -text

@@ -1,0 +1,44 @@
+{
+  "schema_version": 1,
+  "status": "passed",
+  "experiment_id": "english_personalization_v2_pilot_r2",
+  "config_sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "mode_selection_lock_sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "expected_calls": 200,
+  "completed_calls": 200,
+  "error_count": 0,
+  "shared_provenance_context_count": 1,
+  "shared_provenance_context": {
+    "model_name": "provider-model-version",
+    "endpoint": "https://api.provider.example/v1",
+    "generation": {
+      "thinking": "enabled",
+      "reasoning_effort": "high",
+      "temperature": null,
+      "top_p": null,
+      "max_tokens": 8192,
+      "timeout_seconds": 300,
+      "max_attempts": 5
+    },
+    "config_sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+    "git_revision": "0000000000000000000000000000000000000000",
+    "source_sha256": {
+      "generation/generate.py": "0000000000000000000000000000000000000000000000000000000000000000"
+    }
+  },
+  "shared_provenance_context_sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "unique_run_fingerprint_count": 200,
+  "run_metadata_sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "raw_csv_sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "raw_row_count": 200,
+  "record_manifest_sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "format_adherence": {
+    "required_rate": 0.95,
+    "adherent_count": 200,
+    "rate": 1.0,
+    "passed": true,
+    "turn_count_min": 10,
+    "turn_count_max": 14,
+    "pattern": "10-14 non-empty lines, beginning with A and alternating A:/B:"
+  }
+}

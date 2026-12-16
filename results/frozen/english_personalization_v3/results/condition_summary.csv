@@ -1,0 +1,17 @@
+condition,metric,n,mean
+cefr_only,format_exact_12_turn,400,1.0
+cefr_only,format_relaxed_10to14_alternating,400,1.0
+cefr_only,same_cefr_counterfactual_selectivity,400,0.006666666666666666
+cefr_only,intended_frontier_recall,400,0.33499999999999996
+cefr_only,counterfactual_frontier_recall,400,0.3283333333333333
+cefr_only,visible_target_recall,0,
+cefr_only,in_level_rate_lower_bound,400,0.8887684001846108
+cefr_only,above_level_violation_rate_upper_bound,400,0.11123159981538924
+graph_targets,format_exact_12_turn,400,1.0
+graph_targets,format_relaxed_10to14_alternating,400,1.0
+graph_targets,same_cefr_counterfactual_selectivity,400,0.5958333333333333
+graph_targets,intended_frontier_recall,400,0.9333333333333333
+graph_targets,counterfactual_frontier_recall,400,0.33749999999999997
+graph_targets,visible_target_recall,400,0.9333333333333333
+graph_targets,in_level_rate_lower_bound,400,0.8877921342866608
+graph_targets,above_level_violation_rate_upper_bound,400,0.11220786571333921

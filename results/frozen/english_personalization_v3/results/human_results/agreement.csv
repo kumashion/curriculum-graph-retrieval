@@ -1,0 +1,6 @@
+scope,metric,n,raw_agreement,within_one_agreement,quadratic_weighted_kappa,qwk_bootstrap_ci95_low,qwk_bootstrap_ci95_high,bootstrap_iterations,cohen_kappa,gwet_ac1,positive_rate
+output,naturalness_rating_1to5,80,0.6625,1.0,0.28759894459102886,0.0,0.5169530887134232,5000,,,
+output,coherence_rating_1to5,80,0.95,1.0,0.3191489361702128,0.0,0.7938144329896906,5000,,,
+output,scenario_fit_rating_1to5,80,1.0,1.0,nan,,,5000,,,
+output,level_appropriateness_rating_1to5,80,0.825,0.9875,0.0,0.0,0.0,5000,,,
+target,human_target_indicator,480,0.9979166666666667,,,,,,0.9958324650968952,0.9958342192849611,0.49270833333333336

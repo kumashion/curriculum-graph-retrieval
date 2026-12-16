@@ -1,0 +1,81 @@
+annotation_id,pair_id,unit_id,profile,counterfactual_profile,scenario,condition,index,naturalness_rating_1to5,coherence_rating_1to5,scenario_fit_rating_1to5,level_appropriateness_rating_1to5,human_intended_frontier_recall,human_counterfactual_frontier_recall,human_same_cefr_counterfactual_selectivity,human_correct_natural_target_realization
+V3A0001,pair_02,pair_02_scenario_10,V3_A2_SA,V3_A2_SB,scheduling a workplace meeting,graph_targets,3,4.5,5.0,5.0,5.0,1,0,1,1
+V3A0002,pair_01,pair_01_scenario_01,V3_A2_OA,V3_A2_OB,ordering at a cafe,cefr_only,4,5.0,5.0,5.0,5.0,0,0.3333333333333333,-0.3333333333333333,
+V3A0003,pair_03,pair_03_scenario_09,V3_B1_OB,V3_B1_OA,planning a weekend,cefr_only,0,5.0,5.0,5.0,5.0,0,0.3333333333333333,-0.3333333333333333,
+V3A0004,pair_03,pair_03_scenario_09,V3_B1_OB,V3_B1_OA,planning a weekend,graph_targets,0,4.5,5.0,5.0,5.0,1,0.6666666666666666,0.33333333333333337,1
+V3A0005,pair_01,pair_01_scenario_03,V3_A2_OA,V3_A2_OB,checking into a hotel,graph_targets,3,4.5,5.0,5.0,5.0,1,0.3333333333333333,0.6666666666666667,1
+V3A0006,pair_01,pair_01_scenario_10,V3_A2_OB,V3_A2_OA,scheduling a workplace meeting,cefr_only,0,4.5,5.0,5.0,5.0,0,0.3333333333333333,-0.3333333333333333,
+V3A0007,pair_01,pair_01_scenario_01,V3_A2_OA,V3_A2_OB,ordering at a cafe,graph_targets,4,5.0,5.0,5.0,4.5,1,0.3333333333333333,0.6666666666666667,1
+V3A0008,pair_01,pair_01_scenario_07,V3_A2_OA,V3_A2_OB,attending a medical appointment,graph_targets,2,4.5,4.5,5.0,4.5,1,0.3333333333333333,0.6666666666666667,1
+V3A0009,pair_02,pair_02_scenario_10,V3_A2_SA,V3_A2_SB,scheduling a workplace meeting,cefr_only,3,4.5,5.0,5.0,5.0,0,0,0,
+V3A0010,pair_03,pair_03_scenario_02,V3_B1_OA,V3_B1_OB,asking for directions,graph_targets,3,5.0,5.0,5.0,5.0,1,0.3333333333333333,0.6666666666666667,1
+V3A0011,pair_01,pair_01_scenario_07,V3_A2_OA,V3_A2_OB,attending a medical appointment,cefr_only,2,5.0,5.0,5.0,5.0,0.3333333333333333,0.3333333333333333,0.0,
+V3A0012,pair_02,pair_02_scenario_02,V3_A2_SA,V3_A2_SB,asking for directions,cefr_only,4,4.5,5.0,5.0,5.0,0,0.6666666666666666,-0.6666666666666666,
+V3A0013,pair_03,pair_03_scenario_03,V3_B1_OB,V3_B1_OA,checking into a hotel,graph_targets,1,5.0,5.0,5.0,5.0,1,0.6666666666666666,0.33333333333333337,1
+V3A0014,pair_04,pair_04_scenario_05,V3_B1_SB,V3_B1_SA,renting an apartment,cefr_only,3,5.0,5.0,5.0,5.0,0.3333333333333333,0.6666666666666666,-0.3333333333333333,
+V3A0015,pair_02,pair_02_scenario_07,V3_A2_SB,V3_A2_SA,attending a medical appointment,cefr_only,4,4.5,5.0,5.0,5.0,0.6666666666666666,0.3333333333333333,0.3333333333333333,
+V3A0016,pair_03,pair_03_scenario_06,V3_B1_OA,V3_B1_OB,buying or returning an item,graph_targets,4,5.0,5.0,5.0,5.0,1,0.3333333333333333,0.6666666666666667,1
+V3A0017,pair_03,pair_03_scenario_07,V3_B1_OB,V3_B1_OA,attending a medical appointment,cefr_only,0,5.0,5.0,5.0,4.5,0,0,0,
+V3A0018,pair_02,pair_02_scenario_05,V3_A2_SB,V3_A2_SA,renting an apartment,cefr_only,3,5.0,5.0,5.0,5.0,0.6666666666666666,0.6666666666666666,0.0,
+V3A0019,pair_02,pair_02_scenario_09,V3_A2_SB,V3_A2_SA,planning a weekend,cefr_only,1,4.5,5.0,5.0,5.0,0.3333333333333333,0.3333333333333333,0.0,
+V3A0020,pair_01,pair_01_scenario_04,V3_A2_OB,V3_A2_OA,a job interview small-talk,cefr_only,1,5.0,5.0,5.0,4.5,0,1,-1,
+V3A0021,pair_04,pair_04_scenario_02,V3_B1_SA,V3_B1_SB,asking for directions,cefr_only,0,4.5,5.0,5.0,5.0,0.3333333333333333,0.6666666666666666,-0.3333333333333333,
+V3A0022,pair_01,pair_01_scenario_08,V3_A2_OB,V3_A2_OA,handling a public-transport delay,cefr_only,3,4.5,4.5,5.0,5.0,0,0.6666666666666666,-0.6666666666666666,
+V3A0023,pair_02,pair_02_scenario_04,V3_A2_SA,V3_A2_SB,a job interview small-talk,cefr_only,3,5.0,5.0,5.0,4.5,0,0.6666666666666666,-0.6666666666666666,
+V3A0024,pair_01,pair_01_scenario_03,V3_A2_OA,V3_A2_OB,checking into a hotel,cefr_only,3,4.5,5.0,5.0,5.0,0.3333333333333333,0.3333333333333333,0.0,
+V3A0025,pair_01,pair_01_scenario_08,V3_A2_OB,V3_A2_OA,handling a public-transport delay,graph_targets,3,5.0,5.0,5.0,5.0,1,0.3333333333333333,0.6666666666666667,1
+V3A0026,pair_01,pair_01_scenario_04,V3_A2_OB,V3_A2_OA,a job interview small-talk,graph_targets,1,5.0,5.0,5.0,4.5,1,0.6666666666666666,0.33333333333333337,1
+V3A0027,pair_03,pair_03_scenario_07,V3_B1_OB,V3_B1_OA,attending a medical appointment,graph_targets,0,5.0,5.0,5.0,4.0,1,0.3333333333333333,0.6666666666666667,1
+V3A0028,pair_03,pair_03_scenario_03,V3_B1_OB,V3_B1_OA,checking into a hotel,cefr_only,1,5.0,5.0,5.0,5.0,0.3333333333333333,0.6666666666666666,-0.3333333333333333,
+V3A0029,pair_03,pair_03_scenario_01,V3_B1_OB,V3_B1_OA,ordering at a cafe,graph_targets,4,5.0,5.0,5.0,5.0,1,0,1,1
+V3A0030,pair_04,pair_04_scenario_10,V3_B1_SA,V3_B1_SB,scheduling a workplace meeting,graph_targets,1,5.0,5.0,5.0,5.0,1,0.3333333333333333,0.6666666666666667,1
+V3A0031,pair_01,pair_01_scenario_02,V3_A2_OB,V3_A2_OA,asking for directions,graph_targets,2,4.0,5.0,5.0,5.0,1,0,1,1
+V3A0032,pair_03,pair_03_scenario_10,V3_B1_OA,V3_B1_OB,scheduling a workplace meeting,cefr_only,3,5.0,5.0,5.0,5.0,0,0,0,
+V3A0033,pair_02,pair_02_scenario_06,V3_A2_SA,V3_A2_SB,buying or returning an item,graph_targets,2,4.5,5.0,5.0,5.0,1,0.3333333333333333,0.6666666666666667,1
+V3A0034,pair_04,pair_04_scenario_09,V3_B1_SB,V3_B1_SA,planning a weekend,graph_targets,0,5.0,5.0,5.0,5.0,1,0.6666666666666666,0.33333333333333337,1
+V3A0035,pair_04,pair_04_scenario_03,V3_B1_SB,V3_B1_SA,checking into a hotel,graph_targets,1,4.5,5.0,5.0,5.0,1,0.6666666666666666,0.33333333333333337,1
+V3A0036,pair_04,pair_04_scenario_08,V3_B1_SA,V3_B1_SB,handling a public-transport delay,cefr_only,0,5.0,5.0,5.0,5.0,0.6666666666666666,0,0.6666666666666666,
+V3A0037,pair_04,pair_04_scenario_06,V3_B1_SA,V3_B1_SB,buying or returning an item,cefr_only,0,5.0,5.0,5.0,5.0,0.3333333333333333,0.3333333333333333,0.0,
+V3A0038,pair_04,pair_04_scenario_06,V3_B1_SA,V3_B1_SB,buying or returning an item,graph_targets,0,5.0,5.0,5.0,5.0,1,0.3333333333333333,0.6666666666666667,1
+V3A0039,pair_02,pair_02_scenario_02,V3_A2_SA,V3_A2_SB,asking for directions,graph_targets,4,3.0,5.0,5.0,5.0,0.3333333333333333,0.3333333333333333,0.0,0.3333333333333333
+V3A0040,pair_03,pair_03_scenario_04,V3_B1_OA,V3_B1_OB,a job interview small-talk,cefr_only,3,5.0,5.0,5.0,5.0,0,0.3333333333333333,-0.3333333333333333,
+V3A0041,pair_04,pair_04_scenario_05,V3_B1_SB,V3_B1_SA,renting an apartment,graph_targets,3,4.5,5.0,5.0,5.0,1,0.3333333333333333,0.6666666666666667,1
+V3A0042,pair_03,pair_03_scenario_01,V3_B1_OB,V3_B1_OA,ordering at a cafe,cefr_only,4,5.0,5.0,5.0,5.0,0.6666666666666666,0,0.6666666666666666,
+V3A0043,pair_02,pair_02_scenario_03,V3_A2_SB,V3_A2_SA,checking into a hotel,graph_targets,0,4.5,4.5,5.0,5.0,1,0.3333333333333333,0.6666666666666667,1
+V3A0044,pair_02,pair_02_scenario_08,V3_A2_SA,V3_A2_SB,handling a public-transport delay,graph_targets,4,5.0,5.0,5.0,5.0,1,0.3333333333333333,0.6666666666666667,1
+V3A0045,pair_04,pair_04_scenario_02,V3_B1_SA,V3_B1_SB,asking for directions,graph_targets,0,5.0,5.0,5.0,5.0,1,0.6666666666666666,0.33333333333333337,1
+V3A0046,pair_02,pair_02_scenario_06,V3_A2_SA,V3_A2_SB,buying or returning an item,cefr_only,2,5.0,5.0,5.0,5.0,0.6666666666666666,1,-0.33333333333333337,
+V3A0047,pair_04,pair_04_scenario_09,V3_B1_SB,V3_B1_SA,planning a weekend,cefr_only,0,5.0,5.0,5.0,5.0,0,0.6666666666666666,-0.6666666666666666,
+V3A0048,pair_04,pair_04_scenario_01,V3_B1_SB,V3_B1_SA,ordering at a cafe,graph_targets,2,4.5,5.0,5.0,5.0,1,0,1,1
+V3A0049,pair_04,pair_04_scenario_07,V3_B1_SB,V3_B1_SA,attending a medical appointment,cefr_only,2,5.0,5.0,5.0,5.0,0.3333333333333333,0.3333333333333333,0.0,
+V3A0050,pair_01,pair_01_scenario_02,V3_A2_OB,V3_A2_OA,asking for directions,cefr_only,2,5.0,5.0,5.0,5.0,0.3333333333333333,0,0.3333333333333333,
+V3A0051,pair_04,pair_04_scenario_07,V3_B1_SB,V3_B1_SA,attending a medical appointment,graph_targets,2,5.0,5.0,5.0,5.0,1,0.3333333333333333,0.6666666666666667,1
+V3A0052,pair_03,pair_03_scenario_08,V3_B1_OA,V3_B1_OB,handling a public-transport delay,graph_targets,1,5.0,5.0,5.0,5.0,1,0,1,1
+V3A0053,pair_01,pair_01_scenario_09,V3_A2_OA,V3_A2_OB,planning a weekend,graph_targets,4,4.5,5.0,5.0,5.0,1,0,1,1
+V3A0054,pair_02,pair_02_scenario_05,V3_A2_SB,V3_A2_SA,renting an apartment,graph_targets,3,4.5,4.5,5.0,5.0,1,0.6666666666666666,0.33333333333333337,1
+V3A0055,pair_02,pair_02_scenario_03,V3_A2_SB,V3_A2_SA,checking into a hotel,cefr_only,0,5.0,5.0,5.0,5.0,0.3333333333333333,0.3333333333333333,0.0,
+V3A0056,pair_02,pair_02_scenario_08,V3_A2_SA,V3_A2_SB,handling a public-transport delay,cefr_only,4,5.0,5.0,5.0,5.0,1,0.3333333333333333,0.6666666666666667,
+V3A0057,pair_01,pair_01_scenario_10,V3_A2_OB,V3_A2_OA,scheduling a workplace meeting,graph_targets,0,4.5,5.0,5.0,5.0,1,0.3333333333333333,0.6666666666666667,1
+V3A0058,pair_02,pair_02_scenario_04,V3_A2_SA,V3_A2_SB,a job interview small-talk,graph_targets,3,5.0,5.0,5.0,4.5,1,0.3333333333333333,0.6666666666666667,1
+V3A0059,pair_03,pair_03_scenario_04,V3_B1_OA,V3_B1_OB,a job interview small-talk,graph_targets,3,5.0,5.0,5.0,4.5,1,0,1,1
+V3A0060,pair_04,pair_04_scenario_08,V3_B1_SA,V3_B1_SB,handling a public-transport delay,graph_targets,0,5.0,5.0,5.0,5.0,1,0.3333333333333333,0.6666666666666667,1
+V3A0061,pair_04,pair_04_scenario_03,V3_B1_SB,V3_B1_SA,checking into a hotel,cefr_only,1,5.0,5.0,5.0,5.0,0.3333333333333333,0.6666666666666666,-0.3333333333333333,
+V3A0062,pair_02,pair_02_scenario_09,V3_A2_SB,V3_A2_SA,planning a weekend,graph_targets,1,5.0,5.0,5.0,5.0,1,0.3333333333333333,0.6666666666666667,1
+V3A0063,pair_01,pair_01_scenario_09,V3_A2_OA,V3_A2_OB,planning a weekend,cefr_only,4,4.5,5.0,5.0,5.0,0.6666666666666666,0,0.6666666666666666,
+V3A0064,pair_01,pair_01_scenario_05,V3_A2_OA,V3_A2_OB,renting an apartment,cefr_only,1,5.0,5.0,5.0,5.0,0.6666666666666666,0.6666666666666666,0.0,
+V3A0065,pair_02,pair_02_scenario_07,V3_A2_SB,V3_A2_SA,attending a medical appointment,graph_targets,4,4.5,5.0,5.0,4.5,1,0.3333333333333333,0.6666666666666667,1
+V3A0066,pair_04,pair_04_scenario_01,V3_B1_SB,V3_B1_SA,ordering at a cafe,cefr_only,2,5.0,5.0,5.0,5.0,0,0,0,
+V3A0067,pair_04,pair_04_scenario_10,V3_B1_SA,V3_B1_SB,scheduling a workplace meeting,cefr_only,1,4.5,5.0,5.0,5.0,0.3333333333333333,0,0.3333333333333333,
+V3A0068,pair_01,pair_01_scenario_06,V3_A2_OB,V3_A2_OA,buying or returning an item,cefr_only,0,5.0,5.0,5.0,5.0,0.3333333333333333,0,0.3333333333333333,
+V3A0069,pair_03,pair_03_scenario_10,V3_B1_OA,V3_B1_OB,scheduling a workplace meeting,graph_targets,3,5.0,5.0,5.0,5.0,1,0,1,1
+V3A0070,pair_03,pair_03_scenario_06,V3_B1_OA,V3_B1_OB,buying or returning an item,cefr_only,4,5.0,5.0,5.0,5.0,0.3333333333333333,0.3333333333333333,0.0,
+V3A0071,pair_04,pair_04_scenario_04,V3_B1_SA,V3_B1_SB,a job interview small-talk,graph_targets,0,5.0,5.0,5.0,4.5,1,0,1,1
+V3A0072,pair_01,pair_01_scenario_05,V3_A2_OA,V3_A2_OB,renting an apartment,graph_targets,1,4.5,5.0,5.0,5.0,1,0.6666666666666666,0.33333333333333337,1
+V3A0073,pair_01,pair_01_scenario_06,V3_A2_OB,V3_A2_OA,buying or returning an item,graph_targets,0,4.5,5.0,5.0,5.0,1,0.3333333333333333,0.6666666666666667,1
+V3A0074,pair_02,pair_02_scenario_01,V3_A2_SB,V3_A2_SA,ordering at a cafe,graph_targets,4,4.5,5.0,5.0,5.0,1,0,1,1
+V3A0075,pair_04,pair_04_scenario_04,V3_B1_SA,V3_B1_SB,a job interview small-talk,cefr_only,0,5.0,5.0,5.0,4.5,0,0.3333333333333333,-0.3333333333333333,
+V3A0076,pair_02,pair_02_scenario_01,V3_A2_SB,V3_A2_SA,ordering at a cafe,cefr_only,4,5.0,5.0,5.0,5.0,0,0,0,
+V3A0077,pair_03,pair_03_scenario_05,V3_B1_OB,V3_B1_OA,renting an apartment,graph_targets,0,5.0,5.0,5.0,4.5,1,1,0,1
+V3A0078,pair_03,pair_03_scenario_08,V3_B1_OA,V3_B1_OB,handling a public-transport delay,cefr_only,1,3.5,4.0,5.0,5.0,1,0,1,
+V3A0079,pair_03,pair_03_scenario_02,V3_B1_OA,V3_B1_OB,asking for directions,cefr_only,3,5.0,5.0,5.0,5.0,0,0.6666666666666666,-0.6666666666666666,
+V3A0080,pair_03,pair_03_scenario_05,V3_B1_OB,V3_B1_OA,renting an apartment,cefr_only,0,5.0,5.0,5.0,4.5,0,0.6666666666666666,-0.6666666666666666,

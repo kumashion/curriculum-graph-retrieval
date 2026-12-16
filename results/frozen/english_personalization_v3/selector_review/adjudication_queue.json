@@ -1,0 +1,11 @@
+{
+  "schema_version": 1,
+  "review_type": "v3_frontier_selector_comparison",
+  "reviewers": [
+    "R1",
+    "R2"
+  ],
+  "queue_count": 0,
+  "items": [],
+  "immutable_sha256": "f89fd73655f28416c33b26be5e4a01cb1d0c9c6a5a8774059dca9bc4e13c4ed6"
+}

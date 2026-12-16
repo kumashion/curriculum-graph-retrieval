@@ -1,0 +1,10 @@
+{
+  "schema_version": 1,
+  "status": "approved",
+  "pilot_experiment_id": "english_personalization_v2_pilot_r2",
+  "pilot_config_sha256": "cae3a1af2e595c0ea715278184d8cf34e4aa9ddd0d11981c7de430852fdabd5e",
+  "pilot_validation_sha256": "4a735122b8d6be7dcd088a94af920d99c2096f017288f007596a43c29c097b4e",
+  "mode_selection_lock_sha256": "309bf1a2ac94e1a2eecf75a3ab43ceac5f4c2f0cd3e1470fb673da480db3c1ca",
+  "approved_by": "SC1",
+  "approved_at_utc": "2026-07-10T17:17:45Z"
+}

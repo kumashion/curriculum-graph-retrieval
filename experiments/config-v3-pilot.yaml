@@ -1,0 +1,46 @@
+experiment_id: english_personalization_v3_pilot_r3
+stage: pilot
+seed: 20260710
+profiles: [V3_A2_OA, V3_A2_OB, V3_A2_SA, V3_A2_SB, V3_B1_OA, V3_B1_OB, V3_B1_SA, V3_B1_SB]
+scenarios:
+  - ordering at a cafe
+  - asking for directions
+  - checking into a hotel
+  - a job interview small-talk
+  - renting an apartment
+  - buying or returning an item
+  - attending a medical appointment
+  - handling a public-transport delay
+  - planning a weekend
+  - scheduling a workplace meeting
+conditions: [cefr_only, graph_targets]
+n_per_cell: 1
+expected_calls: 160
+max_workers: 2
+require_clean_git: true
+strict_generation_provenance: true
+human_evaluation_required: false
+mode_selection_lock_required: true
+mode_selection_lock_path: paper_output/model_selection_lock.json
+mode_selection_config_path: experiments/config-model-selection.yaml
+mode_selection_record_path: paper_output/MODEL_SELECTION.md
+generation:
+  thinking: enabled
+  reasoning_effort: high
+  temperature: null
+  top_p: null
+  max_tokens: 8192
+  timeout_seconds: 300
+  max_attempts: 5
+output_contract:
+  schema_version: 2
+  nonempty_turn_count: 12
+  speaker_labels: [A, B]
+  first_speaker: A
+  alternate_speakers: true
+  allow_blank_lines: false
+  output_only_dialogue: true
+  preserve_raw_model_text: true
+  normalize_apostrophes_in_review_display: true
+runs_dir: runs/v3-pilot-r3
+results_raw: results/v3-pilot-r3/raw.csv

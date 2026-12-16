@@ -1,0 +1,35 @@
+experiment_id: english_personalization_v2
+profiles: [P1, P4, P2, P3]
+scenarios:
+  - ordering at a cafe
+  - asking for directions
+  - checking into a hotel
+  - a job interview small-talk
+  - renting an apartment
+conditions: [cefr_only, profile_prompt, target_list, full_kg, wrong_profile]
+n_per_cell: 10
+max_workers: 4
+require_clean_git: true
+strict_generation_provenance: true
+human_evaluation_required: true
+frontier_review_required: true
+frontier_review_dir: results/frontier_review
+mode_selection_lock_required: true
+mode_selection_lock_path: paper_output/model_selection_lock.json
+mode_selection_config_path: experiments/config-model-selection.yaml
+mode_selection_record_path: paper_output/MODEL_SELECTION.md
+pilot_approval_required: true
+pilot_approval_path: paper_output/pilot_approval.json
+pilot_config_path: experiments/config-pilot.yaml
+pilot_validation_path: results/pilot-v2-r2/pilot_validation.json
+generation:
+  thinking: enabled
+  reasoning_effort: high
+  temperature: null
+  top_p: null
+  max_tokens: 8192
+  timeout_seconds: 300
+  max_attempts: 5
+# Keep the full v2 grid isolated from legacy v1 records and the pilot run.
+runs_dir: runs/full-v2
+results_raw: results/full-v2/raw.csv

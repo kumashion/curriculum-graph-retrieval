@@ -1,0 +1,38 @@
+{
+  "schema_version": 1,
+  "review_type": "v3_frontier_selector_comparison",
+  "seed": 20260710,
+  "hash_algorithm": "sha256",
+  "freeze_ready": true,
+  "summary_sha256": "b6c4195476125af7d3658ba70c0d0f573aed746ca627fd53d85ae6cdc74bbcc7",
+  "input_artifacts": {
+    "export_manifest_sha256": "246302a027ce06e10180aff8f0a89e953794783d56e69c9c18516bf70472c142",
+    "private_key_sha256": "6860abc6c9bb2c3778fd665fe954ea3f9eac0574ae2f398d20c7f92d14494f8d",
+    "completed_review_sha256": {
+      "R1": "b2bf63f7845aa4d29e33735057dd6eae732a8435d185395c679c57c345594d99",
+      "R2": "69bf003b97946a5a987a9a7d10f937722f2ff0a0d873f16bb187322c1f43788e"
+    },
+    "adjudication_sha256": null,
+    "round2_completion_validation_sha256": "fb459da4fd29b560987eb1b5b0cc165d727cb12d9d5aa0111dad751066296ea1",
+    "round2_safety_queue_sha256": "6167e876e94eb30a3f8ec71bf38bb3e2bb608c66725cca10130603623111e0ac",
+    "round2_safety_confirmation_sha256": null
+  },
+  "analysis_artifacts": {
+    "summary": {
+      "path": "summary.json",
+      "sha256": "b6c4195476125af7d3658ba70c0d0f573aed746ca627fd53d85ae6cdc74bbcc7"
+    },
+    "queue": {
+      "path": "adjudication_queue.json",
+      "sha256": "bdc9bd9523c1ceb01af08955f7108562ee3e405ea3f7ed08e5509c8090d7a967"
+    },
+    "detail": {
+      "path": "detail.json",
+      "sha256": "8c39fa1f80cdf90bec84b49f230dd314b782e4a4ef87d811afddcf4a38666039"
+    },
+    "adjudication_app": {
+      "path": "adjudication.html",
+      "sha256": "530097ea50ffe680131ef50063d6938e9954b7fc7f794de0e4684b474ce97db3"
+    }
+  }
+}

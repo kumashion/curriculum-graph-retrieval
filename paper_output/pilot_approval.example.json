@@ -1,0 +1,10 @@
+{
+  "schema_version": 1,
+  "status": "approved",
+  "pilot_experiment_id": "english_personalization_v2_pilot_r2",
+  "pilot_config_sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "pilot_validation_sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "mode_selection_lock_sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "approved_by": "coordinator-pseudonym",
+  "approved_at_utc": "2026-07-10T00:00:00Z"
+}

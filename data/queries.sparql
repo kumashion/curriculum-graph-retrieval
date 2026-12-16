@@ -1,0 +1,16 @@
+PREFIX rage: <https://github.com/kumashion/curriculum-graph-retrieval/blob/main/data/graph.json#>
+PREFIX rdfs: <http://www.w3.org/2000/01/rdf-schema#>
+
+# B1 lexical constructions
+SELECT ?item ?label WHERE {
+  ?item rage:kind "lexical" ;
+        rage:cefr "B1" ;
+        rdfs:label ?label .
+}
+LIMIT 20
+
+# Prerequisites for passive
+SELECT ?target ?label WHERE {
+  rage:gram/passive rage:prerequisite ?target .
+  ?target rdfs:label ?label .
+}

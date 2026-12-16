@@ -1,0 +1,71 @@
+{
+  "schema_version": 1,
+  "experiment_id": "deepseek_mode_selection_v1",
+  "development_only": true,
+  "paper_evidence": false,
+  "seed": 20260710,
+  "run": {
+    "git_revision": "cb5c4926cd33bde8802c015f29d9003d0bb8783e",
+    "started_at_utc": "2026-07-10T12:37:19.008896Z",
+    "completed_at_utc": "2026-07-10T12:40:16.968912Z",
+    "generator_model": "deepseek-v4-pro",
+    "endpoint": "https://api.deepseek.com",
+    "system_fingerprint": "fp_9954b31ca7_prod0820_fp8_kvcache_20260402",
+    "calls": 20,
+    "completed_calls": 20,
+    "hard_failures": 0,
+    "finish_reason_stop": 20,
+    "single_attempt_calls": 20
+  },
+  "review": {
+    "reviewer_id": "DEV1",
+    "reviewer_role": "trained non-expert development reviewer",
+    "output_rows": 20,
+    "target_rows": 44,
+    "format_violations": 0,
+    "content_or_provenance_violations": 0
+  },
+  "mode_metrics": {
+    "thinking": {
+      "mean_guardrail_score": 4.6,
+      "format_adherence_rate": 1.0,
+      "correct_natural_target_rate": 0.8181818181818182
+    },
+    "nonthinking": {
+      "mean_guardrail_score": 4.475,
+      "format_adherence_rate": 1.0,
+      "correct_natural_target_rate": 0.7727272727272727
+    }
+  },
+  "thinking_minus_nonthinking": {
+    "mean_guardrail_score": 0.125,
+    "correct_natural_target_rate": 0.045454545454545525,
+    "format_adherence_rate": 0.0
+  },
+  "selection_rule": {
+    "ordinal_noninferiority_margin": -0.5,
+    "correct_natural_rate_margin": -0.05,
+    "tie_breaker": "thinking"
+  },
+  "selected_mode": "thinking",
+  "selected_generation": {
+    "thinking": "enabled",
+    "reasoning_effort": "high",
+    "temperature": null,
+    "top_p": null,
+    "max_tokens": 8192,
+    "timeout_seconds": 300,
+    "max_attempts": 5
+  },
+  "decision_timestamp_utc": "2026-07-10T14:55:44.198657Z",
+  "evidence_sha256": {
+    "results/dev-mode-selection/run_summary.json": "263ff0de52e257ddc7f01781df58dc55a8c5cf1e9e1dd7c95a0842c2dd48de7f",
+    "results/dev-mode-selection/selection_summary.json": "ccad60a4ce0feefffb7888f5b87ee33a7b9188c0e0d1011806ff83acca0966bb",
+    "results/dev-mode-selection/mode_summary.csv": "71e52834f5842c7be1410c76c8c8fddaea04bce1a8c7e7dd981733893ae85a1d",
+    "results/dev-mode-selection/review/dev_outputs.csv": "c68db5cd9171ce825bc01ccc5671a5f9d7a211f898a4dce355aee94859165474",
+    "results/dev-mode-selection/review/dev_targets.csv": "9d8670dca7228937b9537c16d111895e4b91c8d231c04a558b42c8bf96a40608",
+    "results/dev-mode-selection/review/private_output_key.csv": "85094c4f8ee1dcb075a94e663bfb6a5652b5bac602f81127ba770538f2810e01",
+    "results/dev-mode-selection/review/private_target_key.csv": "f68fd6e9d609388605c484597f7c4a44962441a2d95cd820f9a2c85acdf06a97"
+  },
+  "post_run_evaluator_note": "Commit f8ca290 added apostrophe normalization only to automatic evaluation and blinded display. It did not change the raw dialogues, provider request parameters, prompt source, or human mode-selection outcomes."
+}

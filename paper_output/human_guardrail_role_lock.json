@@ -1,0 +1,86 @@
+{
+  "schema_version": 1,
+  "status": "LOCKED",
+  "locked_on": "2026-07-11",
+  "decision_basis": "post-rating, pre-adjudication, pre-effect-analysis conservative claim restriction based only on first-pass agreement",
+  "decision_type": "roles_may_only_be_restricted_not_promoted",
+  "adjudicated_human_effects_inspected": false,
+  "experiment_id": "english_personalization_v2",
+  "sampled_outputs": 100,
+  "sampled_target_decisions_per_reviewer": 790,
+  "completed_workbook_sha256": {
+    "R1": "875081258bffac9b4a87eefd8fbc37745f1f20de5e8189f4de994b9138aec69e",
+    "R2": "b5877dcbfcea13eb9a6931ed794cf94d0e458fb458c358d769c57743464f6cc0"
+  },
+  "annotation_inputs": {
+    "reviewer_R1/annotation_outputs.csv": "b549640a36a2d86941e10c845ae90232ac48832047e9b2cfd9d0e6273f333785",
+    "reviewer_R1/annotation_targets.csv": "cfa8ea61a337c59a6abf8d2983af50b30d13af7fd165559af93980f55f26cc97",
+    "reviewer_R2/annotation_outputs.csv": "e772efa5a04905e20954a394510d16faef272345f191ef6351027610b7c4cbe2",
+    "reviewer_R2/annotation_targets.csv": "fd1de03cce41a796c5716c5a928e7fae7e74782c4eeefdf13db41572a7775db2",
+    "private/annotation_manifest.json": "352e9ab4e936119d7188d1947abb53f76c0bfe110de19f061eed463e9174c2d7",
+    "private/annotation_key.csv": "68203fc6013298905091ba6f04589b1cef9a020e37ab4dc260b0062c557ab03a"
+  },
+  "ordinal_agreement_gate": {
+    "statistic": "quadratic_weighted_cohen_kappa",
+    "threshold": 0.6,
+    "bootstrap_iterations": 2000,
+    "seed": 20260710
+  },
+  "guardrail_noninferiority_margin_points": -0.5,
+  "agreement_csv_sha256": "556e67f2e62079a2722874635b844128aeb95b093bd337dcdbdb20ae659250f3",
+  "ordinal_metrics": {
+    "naturalness_rating_1to5": {
+      "quadratic_weighted_kappa": 0.6330005871990605,
+      "calibration_release_role": "guardrail_candidate",
+      "claim_role": "guardrail"
+    },
+    "coherence_rating_1to5": {
+      "quadratic_weighted_kappa": 0.5390070921985817,
+      "calibration_release_role": "exploratory",
+      "claim_role": "exploratory"
+    },
+    "scenario_fit_rating_1to5": {
+      "quadratic_weighted_kappa": 0.5833333333333334,
+      "calibration_release_role": "guardrail_candidate",
+      "claim_role": "exploratory"
+    },
+    "level_appropriateness_rating_1to5": {
+      "quadratic_weighted_kappa": -0.01925254813137034,
+      "calibration_release_role": "exploratory",
+      "claim_role": "exploratory"
+    }
+  },
+  "target_agreement_gate": {
+    "statistic": "gwet_ac1",
+    "threshold": 0.8
+  },
+  "target_metrics": {
+    "realized": {
+      "raw_agreement": 0.9974683544303797,
+      "cohen_kappa": 0.994708711202797,
+      "gwet_ac1": 0.9951458995139755
+    },
+    "correct": {
+      "raw_agreement": 0.9974683544303797,
+      "cohen_kappa": 0.994708711202797,
+      "gwet_ac1": 0.9951458995139755
+    },
+    "natural": {
+      "raw_agreement": 0.9949367088607595,
+      "cohen_kappa": 0.9894405496260751,
+      "gwet_ac1": 0.9902724334308142
+    },
+    "human_target_indicator": {
+      "raw_agreement": 0.9949367088607595,
+      "cohen_kappa": 0.9894405496260751,
+      "gwet_ac1": 0.9902724334308142
+    }
+  },
+  "target_binary_role": "confirmatory_outcome_input",
+  "notes": [
+    "This is a conservative protocol amendment made after independent ratings but before adjudication or any adjudicated-human condition-effect analysis.",
+    "The amendment may downgrade a calibration-authorized role but may not promote a calibration-exploratory metric.",
+    "Exploratory ordinal metrics remain collected and adjudicated but cannot support a non-inferiority or no-quality-cost claim.",
+    "Output-level Naturalness and target-level binary natural are distinct outcomes."
+  ]
+}

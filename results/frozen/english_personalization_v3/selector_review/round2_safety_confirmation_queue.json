@@ -1,0 +1,9 @@
+{
+  "schema_version": 1,
+  "review_type": "v3_frontier_selector_comparison",
+  "review_round": 2,
+  "purpose": "Audit agreed graph ratings of 1-2 that did not enter the disagreement queue. Preserve scores and record whether an implementation defect exists.",
+  "items": [],
+  "queue_count": 0,
+  "immutable_sha256": "3968355bace65c1b7c9cb7cabee05a5c3526796fedb8a50b0995e7c40eaf13b5"
+}

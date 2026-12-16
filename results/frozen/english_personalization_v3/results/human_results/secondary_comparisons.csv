@@ -1,0 +1,4 @@
+contrast,metric,mean_difference_first_minus_second,cluster_bootstrap_ci95_low,cluster_bootstrap_ci95_high,cluster_count,pair_cluster_count,scenario_cluster_count,bootstrap_design,bootstrap_iterations,seed,analysis_role,claim_role,evidence_gate,decision_rule
+graph_targets_minus_cefr_only,coherence_rating_1to5,0.0,-0.1,0.15,40,4,10,crossed_pair_and_scenario_cluster_resampling,10000,7430265974057568340,secondary,exploratory,False,none_exploratory
+graph_targets_minus_cefr_only,scenario_fit_rating_1to5,0.0,0.0,0.0,40,4,10,crossed_pair_and_scenario_cluster_resampling,10000,678690205244177064,secondary,exploratory,False,none_exploratory
+graph_targets_minus_cefr_only,level_appropriateness_rating_1to5,-0.0625,-0.175,0.0,40,4,10,crossed_pair_and_scenario_cluster_resampling,10000,1185913501520553293,secondary,exploratory,False,none_exploratory

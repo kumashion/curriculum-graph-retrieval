@@ -1,0 +1,50 @@
+cff-version: 1.2.0
+message: "If you use this code or data, please cite the paper given under preferred-citation."
+type: software
+title: "Code and data for: Prerequisite-Aware Curriculum-Graph Retrieval for Personalized Language Practice"
+authors:
+  - family-names: Xiong
+    given-names: Shuangding
+  - family-names: Kan
+    given-names: Siyuan
+  - family-names: Xu
+    given-names: Jiawen
+  - family-names: Lepage
+    given-names: Yves
+license:
+  - MIT
+  - CC-BY-4.0
+  - CC-BY-SA-4.0
+repository-code: "https://github.com/kumashion/curriculum-graph-retrieval"
+keywords:
+  - retrieval-augmented generation
+  - knowledge graphs
+  - curriculum graph
+  - language learning
+  - CEFR
+preferred-citation:
+  type: conference-paper
+  title: "Prerequisite-Aware Curriculum-Graph Retrieval for Personalized Language Practice"
+  authors:
+    - family-names: Xiong
+      given-names: Shuangding
+    - family-names: Kan
+      given-names: Siyuan
+    - family-names: Xu
+      given-names: Jiawen
+    - family-names: Lepage
+      given-names: Yves
+  collection-title: "Proceedings of the Third International Workshop on Retrieval-Augmented Generation Enabled by Knowledge Graphs (RAGE-KG 2026)"
+  conference:
+    name: "RAGE-KG 2026"
+    city: Bari
+    country: IT
+  publisher:
+    name: CEUR-WS.org
+  volume: 4312
+  start: 1
+  end: 8
+  year: 2026
+  issn: "1613-0073"
+  doi: "10.83095/ceurws_04312_001"
+  url: "https://ceur-ws.org/Vol-4312/short7.pdf"

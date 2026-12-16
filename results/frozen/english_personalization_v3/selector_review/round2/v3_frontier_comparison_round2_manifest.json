@@ -1,0 +1,98 @@
+{
+  "schema_version": 1,
+  "review_type": "v3_frontier_selector_comparison",
+  "review_round": 2,
+  "evidence_role": "confirmatory_independent_blinded_review",
+  "hash_algorithm": "sha256",
+  "seed": 20260710,
+  "reviewers": [
+    "R1",
+    "R2"
+  ],
+  "comparison_count": 40,
+  "selector_audit_sha256": "0a240f8c9326429dbb9e6d74460223b3c4ac37348c21f828cb69e35bc336e69d",
+  "selector_inventory_sha256": "05d7d1407b2ea71055c00b4e93d4bfb9f8fe94b00c511c6730945708794bd653",
+  "selection_summary": {
+    "comparison_count": 40,
+    "pair_role_counts": {
+      "A2_ordinary": {
+        "alpha": 5,
+        "beta": 5
+      },
+      "A2_prerequisite_gap": {
+        "alpha": 5,
+        "beta": 5
+      },
+      "B1_ordinary": {
+        "alpha": 5,
+        "beta": 5
+      },
+      "B1_prerequisite_gap": {
+        "alpha": 5,
+        "beta": 5
+      }
+    },
+    "globally_balanced": true
+  },
+  "rubric": {
+    "version": "round2-written-rubric-20260712",
+    "guide_sha256": "3fa6fa21079c712c68efb31babf0021182d1da6ceb2ae0744409e3d65f641a2b",
+    "preparer_source_sha256": "1b1cc297a5c16f7b38fb56c2598c7ec71020babbab1b31c4f6849e56fc602cce",
+    "round1_diagnostic_sha256": "e0e6cdc94b8f07ffbaa0cf1a8021e274d95bf913aec5f4f9820c9ed158cd13c0",
+    "attestation_required": true,
+    "interaction_required": false
+  },
+  "protocol_revision": {
+    "current_status": "active",
+    "prior_packet_status": "superseded_before_data_collection",
+    "superseded_role": "confirmatory_after_calibration",
+    "reason": "replace interactive calibration with a shared written rubric"
+  },
+  "round1_baseline": {
+    "manifest_sha256": "d31bd4c91e5c213ef733743347bafb8d0274affb22f2831457208355c72aefaa",
+    "private_key_sha256": "3add3497dd86b533cc1d23bbd6a9466b95f8ed9a8821873f8523661f5aad4854",
+    "selector_inventory_sha256": "05d7d1407b2ea71055c00b4e93d4bfb9f8fe94b00c511c6730945708794bd653"
+  },
+  "randomization_continuity": {
+    "R1": {
+      "changed_ab_assignments": 24,
+      "changed_packet_positions": 39
+    },
+    "R2": {
+      "changed_ab_assignments": 18,
+      "changed_packet_positions": 38
+    }
+  },
+  "rubric_guide": {
+    "path": "V3_SELECTOR_REVIEW_RUBRIC.md",
+    "sha256": "3fa6fa21079c712c68efb31babf0021182d1da6ceb2ae0744409e3d65f641a2b"
+  },
+  "packets": {
+    "R1": {
+      "json_path": "v3_frontier_comparison_round2_R1.json",
+      "json_sha256": "32ddb51f1b8853b1f22f5d97a3d8a2c252763fc51714584d7abefc192149f3c4",
+      "html_path": "v3_frontier_comparison_round2_R1.html",
+      "html_sha256": "5b8bf0e923e6e3b97ce9524af0342ee48dc50137a65c99356286c15622796741",
+      "immutable_sha256": "d447784a32870eb62c603eb4704e6064caaa028d78e46c4f3f377082705635a7",
+      "comparison_count": 40,
+      "assignment_balance": {
+        "graph_as_a": 20,
+        "graph_as_b": 20
+      }
+    },
+    "R2": {
+      "json_path": "v3_frontier_comparison_round2_R2.json",
+      "json_sha256": "a91b54d3ee7b6886e7560763b95bfd01e2c3b8688afeed74118b4abd389cb194",
+      "html_path": "v3_frontier_comparison_round2_R2.html",
+      "html_sha256": "00b7db8fa153084f900f86820f67bcea9e0e05730fab3950eb459c606b16ddd5",
+      "immutable_sha256": "f51afff1dea6bd3a726130ebd362396ccbc56febd592bd305be1409c92fe9548",
+      "comparison_count": 40,
+      "assignment_balance": {
+        "graph_as_a": 20,
+        "graph_as_b": 20
+      }
+    }
+  },
+  "private_key_sha256": "6860abc6c9bb2c3778fd665fe954ea3f9eac0574ae2f398d20c7f92d14494f8d",
+  "private_key_distributed_to_reviewers": false
+}

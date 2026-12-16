@@ -1,0 +1,58 @@
+{
+  "schema_version": 1,
+  "experiment_id": "english_personalization_v3",
+  "instrument_format": "canonical_plain_markdown",
+  "instrument_version": "v3-dialogue-review-plain-1",
+  "target_judgment": {
+    "field": "human_target_indicator",
+    "type": "binary",
+    "positive_definition": "present_correct_and_natural_in_context",
+    "component_judgments_collected": false
+  },
+  "reviewer_attestation_required": false,
+  "verification_scope": {
+    "raw_review_to_condition_mapping_requires_private_key": true,
+    "published_adjudicated_outcomes_include_unblinded_mapping": true,
+    "aggregate_statistics_recomputable_from_published_outcomes": true
+  },
+  "reviewer_ids": [
+    "R1",
+    "R2"
+  ],
+  "reviewed_item_count_per_reviewer": 80,
+  "reviewed_target_count_per_reviewer": 480,
+  "review_templates": {
+    "R1": "14e5a7826625465a65de3c4aa38473ae12a0c4f036415832b4c90e513f3d6191",
+    "R2": "d399a7f4ae99859926db6c42a285be6646c8965127db9769501c5cbc51008101"
+  },
+  "completed_reviews": {
+    "R1": "389f3ee658a70699af6a0e149c7ab5bbe91d83250016e1b61c18f0d25d44757e",
+    "R2": "a3496b4cdddfe9dbb6e4485aac356e0eeda4eb3e34fffa8b119f927c7ab41877"
+  },
+  "adjudication": {
+    "queue_count": 2,
+    "queue_sha256": "b6db23c4ef44ca8cb09cbc58465d4e12b1654d310dd5b5b013de7a7539b3ec15",
+    "template_sha256": "5342e40c3f44fad53071967780434f8703f64cfc4e68ff553db88a2f8724ebf2",
+    "completed_sha256": "228f2bbe51280356c42502dc5fd6af04403d67e9e8b0c46852d0e5cfaec1b4e3"
+  },
+  "internal_provenance_binding": {
+    "config_sha256": "6c2619156a81be8b757db2e46e41337e7c935edf0f8b46e1cea5b3df60c86d12",
+    "annotation_manifest_sha256": "6022fc688939527a9d91d79252f8cc79c62cc1c9ccb117dfca21d150b8b98885",
+    "annotation_key_sha256": "50efe6847b8a0bf402bf9df7d2bf67222ddd9833739d424d41d4ac659625ddad",
+    "review_packet_file_sha256": {
+      "R1": "3fe804903b45604427a0767228dee067a7aa6428c405bc2e0b13ec681d22f379",
+      "R2": "6398e8b32ce3c091f5293aa553ae7b42f2bb707427d468852959c2150068e299"
+    },
+    "review_packet_payload_sha256": {
+      "R1": "b8ff4b4ba1b71b7689ca3818fa03b5655d26741ac4a41e33728431b511c3d1ed",
+      "R2": "e0ed9f8048412da5da178c9f5001c6aa83746653e15b01e4164c33dc5f9ab062"
+    }
+  },
+  "source_git_revision": "10ee8abb869faf8b83ac40c79480f74021e1c0df",
+  "source_sha256": {
+    "experiments/analyze_annotations_v3.py": "6f0dec8d609ce7e47bce136fd22db9b5c4e12ef3b136d0a3f26d56971f4ba883",
+    "experiments/export_annotations_v3.py": "eff773f5f89b906f876417f8fd1fa1ce0e6563b777c8b7e7687b1393a552849f",
+    "experiments/analyze_annotations.py": "01224b6cb220946962bd40548ba9633fb0acdc041ec402c6db4e893c4c9a49d4",
+    "experiments/review_markdown_v3.py": "7112d4b5a5d78a3ab8a8158c4a832d53a577908847ef4b3560fb08ea70a4f9bd"
+  }
+}

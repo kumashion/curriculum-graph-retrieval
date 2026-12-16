@@ -1,0 +1,78 @@
+{
+  "schema_version": 4,
+  "experiment_id": "english_personalization_v3",
+  "seed": 20260710,
+  "analysis_complete": true,
+  "review_source_format": "canonical_plain_markdown",
+  "review_source_version": "v3-dialogue-review-plain-1",
+  "plain_review_dir": "results/v3-full/plain_dialogue_review",
+  "reviewer_ids": [
+    "R1",
+    "R2"
+  ],
+  "sampled_profile_pair_scenario_units": 40,
+  "sampled_outputs": 80,
+  "sampled_target_decisions": 480,
+  "agreement_row_count": 5,
+  "adjudication_queue_count": 2,
+  "unresolved_adjudication_count": 0,
+  "human_outcome_count": 80,
+  "human_target_decision_count": 480,
+  "human_condition_summary_count": 15,
+  "confirmatory_comparison_count": 2,
+  "secondary_comparison_count": 3,
+  "automatic_proxy_comparison_count": 3,
+  "headline_gate_count": 2,
+  "naturalness_qwk": 0.28759894459102886,
+  "naturalness_qwk_gate": 0.6,
+  "target_indicator_ac1": 0.9958342192849611,
+  "target_indicator_ac1_gate": 0.8,
+  "reviewer_agreement_benchmarks_met": false,
+  "reviewer_repeat_review_required": false,
+  "counterfactual_selectivity_gate_pass": true,
+  "naturalness_noninferiority_gate_pass": true,
+  "evidence_gate_pass": true,
+  "annotation_manifest_sha256": "6022fc688939527a9d91d79252f8cc79c62cc1c9ccb117dfca21d150b8b98885",
+  "annotation_key_sha256": "50efe6847b8a0bf402bf9df7d2bf67222ddd9833739d424d41d4ac659625ddad",
+  "review_templates": {
+    "R1": "14e5a7826625465a65de3c4aa38473ae12a0c4f036415832b4c90e513f3d6191",
+    "R2": "d399a7f4ae99859926db6c42a285be6646c8965127db9769501c5cbc51008101"
+  },
+  "completed_reviews": {
+    "R1": "389f3ee658a70699af6a0e149c7ab5bbe91d83250016e1b61c18f0d25d44757e",
+    "R2": "a3496b4cdddfe9dbb6e4485aac356e0eeda4eb3e34fffa8b119f927c7ab41877"
+  },
+  "review_manifest_sha256": "5d74dd48ad64af7b6b4d993bf67f91fc0ae9fe33b30c809026905406d775f7cb",
+  "adjudication_queue_sha256": "b6db23c4ef44ca8cb09cbc58465d4e12b1654d310dd5b5b013de7a7539b3ec15",
+  "adjudication_sha256": "228f2bbe51280356c42502dc5fd6af04403d67e9e8b0c46852d0e5cfaec1b4e3",
+  "config_sha256": "6c2619156a81be8b757db2e46e41337e7c935edf0f8b46e1cea5b3df60c86d12",
+  "analysis_git_revision": "10ee8abb869faf8b83ac40c79480f74021e1c0df",
+  "analysis_source_sha256": {
+    "experiments/analyze_annotations_v3.py": "6f0dec8d609ce7e47bce136fd22db9b5c4e12ef3b136d0a3f26d56971f4ba883",
+    "experiments/export_annotations_v3.py": "eff773f5f89b906f876417f8fd1fa1ce0e6563b777c8b7e7687b1393a552849f",
+    "experiments/analyze_annotations.py": "01224b6cb220946962bd40548ba9633fb0acdc041ec402c6db4e893c4c9a49d4",
+    "experiments/review_markdown_v3.py": "7112d4b5a5d78a3ab8a8158c4a832d53a577908847ef4b3560fb08ea70a4f9bd"
+  },
+  "human_artifact_counts": {
+    "agreement.csv": 5,
+    "adjudication_queue.json": 2,
+    "human_outcomes.csv": 80,
+    "human_target_decisions.csv": 480,
+    "human_condition_summary.csv": 15,
+    "confirmatory_comparisons.csv": 2,
+    "secondary_comparisons.csv": 3,
+    "automatic_proxy_comparison.csv": 3,
+    "review_manifest.json": 1
+  },
+  "human_artifacts": {
+    "agreement.csv": "d29f5bdd02f8fcb7f4515e3baf05dba6e884b6bbe8630cde85e9c83893140094",
+    "adjudication_queue.json": "8b0786200d92b622579adb85e17259795845a35a7cef35fd3d7eba11c1a5c5d5",
+    "human_outcomes.csv": "ef09070494a3117e4f0ba36aa5640c49eca287406507d9c7d5c5d41bfedd2c16",
+    "human_target_decisions.csv": "077cf1a0c764ea014607daa0478acfb1bbd242cbffb7c7e57afcb6a27a785358",
+    "human_condition_summary.csv": "fe88915b6150de6721316bc527d1f1d9ea15b045a1087e70173744fd9405b19b",
+    "confirmatory_comparisons.csv": "c75372b17670530b0b583d673e470d8c4ae95615582806b33431058aa12c156c",
+    "secondary_comparisons.csv": "db2069f2925612539ace2e0d1da382296c65d85957938a4537e0ab85e048a947",
+    "automatic_proxy_comparison.csv": "e1eb2b2cbfbfa27a85eb04e8bd6532a10cb6a4fc4eeda934b34540aa257fec21",
+    "review_manifest.json": "5d74dd48ad64af7b6b4d993bf67f91fc0ae9fe33b30c809026905406d775f7cb"
+  }
+}
